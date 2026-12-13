@@ -1,50 +1,21 @@
-# Test report — Rebel Livery Studio Mobile v0.1.0
+# v0.4.0 — Aircraft Graphics Studio verification report
 
-## Release status
+## Host tests
 
-Source build candidate. No APK was compiled or installed in this environment. Android runtime and Galaxy A16 performance must be verified before release.
+Final command: `REBEL_NUMPY_ONLY=1 F22_TEST_GLB=/mnt/data/f-22_raptor_-_fighter_jet_-_free.glb DESKTOP_V100_ZIP=/mnt/data/Rebel_Livery_Studio_v1.0.0.zip python -m pytest -q`.
 
-## Executed results
+**277 passed in 61.74 seconds (exit code 0)** on host Python 3.13. This includes 268 inherited tests and nine additional graphics tests. The optional actual F-22 and exact desktop v1.0.0 source fixtures were supplied locally. These external fixtures are not bundled; tests requiring them skip if omitted in GitHub Actions. An initial run found two optional desktop-patch failures caused by the Android numerical import. The patch was corrected to use desktop SciPy and both tests passed, followed by the full successful rerun.
 
-Command: `REBEL_NUMPY_ONLY=1 F22_TEST_GLB=/path/to/original/f22.glb python -m pytest -vv`
+New coverage: transparent rendering, persistent image-cache hit, custom camera and background, camera/export profile persistence, original vs modified material maps, imported base/normal images, scalar PBR changes, protected target rejection, pure PBR edit preserving base texture, .livery roundtrip, desktop material-layer interchange, asset ZIP manifest and GLB checks, cancel/no partial output, image-size limits, actual F-22 photo. Existing project, artwork, marking, weathering, production and engine tests pass. JavaScript module syntax, unique HTML IDs and literal control references, Node viewer scheduler and sample tests passed. Android instrumentation has been expanded with a synthetic GLB fixture and authenticated import/material/photo/PNG/source preservation checks; it is supplied but not executed here.
 
-**248 passed in 42.25 seconds.** The final run included all 236 inherited desktop tests and 12 mobile-specific tests. No failures or skips in that run. The host interpreter was CPython 3.13 with NumPy 2.3.5, Pillow 12.3.0 and SciPy 1.17.0; this is not the pinned Android dependency environment. SciPy was disabled for engine execution and used only where tests compare against reference operations. Android build pins Python 3.12, NumPy 1.26.2 and Pillow 11.0.0. GitHub Actions uses the pinned host dependencies; that job has not yet run.
+## Actual F-22 host demonstration
 
-| Check | Result |
-|---|---|
-| Original v1.0.0 regression tests including real F-22 tests | 236 passed |
-| Catalog counts (52/50/20/12) | Passed |
-| Memory cap decisions | Passed |
-| NumPy exact 2-nearest-neighbor query vs SciPy | Passed |
-| NumPy nearest/bilinear interpolation vs SciPy | Passed |
-| Radius-limited UV padding vs SciPy distance transform | Passed |
-| All 20 signature previews | Passed |
-| Authenticated API, unauthorized and foreign-origin requests rejected, static assets and pattern preview | Passed |
-| Profile limit validation | Passed |
-| Desktop v2 project checksum verification | Passed |
-| Actual F-22 import, assisted selection, spatial bake, GLB download, geometry validation, project roundtrip, restart recovery | Passed |
-| Two-material mobile API bake and protected radome rejection/preservation | Passed |
-| Cooperative mobile cancellation and retained revision | Passed |
-| JavaScript module syntax (mobile.js, viewer.js, camo-sample.js) | Passed |
-| Python source compilation | Passed |
-| Chromium mobile browser smoke | Blocked: `net::ERR_BLOCKED_BY_ADMINISTRATOR` before page loaded |
-| Gradle wrapper JAR download | Blocked: container DNS/network unavailable |
-| Actual Gradle/AGP/Kotlin APK compilation | Not executed: no Android SDK/Gradle distribution |
-| Embedded CPython 3.12 ARM64 native wheel loading | Not executed |
-| Android instrumentation, SAF import/export, sharing, gestures, device rotation | Not executed |
-| Galaxy A16 performance, native WebGL, memory and 16 KiB-page compatibility | Not executed |
+The actual source GLB was read through the mobile source validator, painted with a blue-grey solid layer and explicit roughness 0.45 / metallic 0.18, then exported at a 1024px texture resolution. Three camera views at 512px, card artwork, blueprint, contact sheet, per-material maps and GLB produced a ZIP with 19 entries (9,003,536 bytes). Elapsed time was 8.63 seconds; peak process RSS was approximately 287.3 MiB on this host (including imports and preparation). ZIP integrity and GLB structural validation passed; all excluded meshes and source SHA-256 were unchanged. The demonstration is not an Android benchmark. No third-party aircraft model is included in the source archive. Generated sample card/contact images are separately supplied under the original model's CC BY-NC-SA 4.0 license; see ATTRIBUTION.md.
 
-## Real F-22 mobile workflow
+## Remaining validation / limits
 
-The original licensed F-22 fixture was imported into the authenticated mobile HTTP API using a simulated 4096 MiB RAM / 2000 MiB available device. The analysis selected material 0 / mesh 0 and excluded the remaining meshes. A Digital Splinter design with two gray colors, Military Matte finish and Top projection was baked at 1024px. The completed GLB passed the inherited structural/geometry validator. All seven other original meshes were unchanged and original source bytes were unchanged. The embedded-source desktop v2 `.livery` project round-tripped with the same layers and SHA-256; a newly created server recovered the saved revision. The original fixture is not included in the source ZIP. Attribution is in ATTRIBUTION.md. Shared UV behavior remains a limitation.
-
-The cancellation test used a deterministic injected checkpoint runner, and the real inherited raster cancellation test passed. This establishes cooperative cancellation logic but not timing on a phone.
-
-## Packaging and remaining work
-
-- Gradle wrapper launch scripts/properties plus a checksum-verified first-run JAR bootstrap. The wrapper JAR binary is not included due to unavailable download; the CI builds/downloads it and uploads it as a separate artifact. This is not a fully offline build toolchain.
-- GitHub Actions debug APK workflow and optional x86_64 emulator instrumentation workflow are included and unexecuted.
-- Browser smoke script, Android instrumentation smoke, and detailed Galaxy A16 acceptance plan are included.
-- Full SciPy binary integration is optional and unverified. The standard Android build uses the tested NumPy alternatives. Exact visual parity is not guaranteed for all texture patterns and UV tie cases.
-- Desktop source engines retained, but mobile UI intentionally excludes desktop batch production, manual decals, UV repacking, advanced material maps, Blender photography and 4K/8K exports.
-- The APK runtime requires current Android System WebView and compatible ARM64 native libraries. No claim of successful install, hardware performance, or support for all A16 RAM/OS variants is made.
+- Android SDK and native ARM64 device were unavailable here: v0.4.0 APK compilation, Kotlin compilation, Android instrumentation, native PNG/ZIP save/share and Galaxy A16 physical performance are not verified. GitHub workflow retains the successful SDK path fix. Gradle wrapper bootstrap is unchanged.
+- Chromium smoke test again failed before UI execution with `net::ERR_BLOCKED_BY_ADMINISTRATOR` on localhost; no bypass attempted. No claim of tested touch controls or on-device screenshots.
+- CPU photography is approximate orthographic rendering, with simplified environment backdrops and diffuse shading; no full PBR lighting or engineering-accurate drawings. Verify material appearance in a PBR-capable viewer. New material editing uses mesh/material selection with validated targets; no per-pixel semantic protection. Normal strength requires existing source normal map or import in same layer. Material overrides apply after paint/finish and are not opacity blended. Existing UV/geometry limitations remain.
+- 2048px photos are device-dependent; high-resolution material bakes may be rejected by aggregate map budgets. Graphics cancellation is cooperative. CPU render triangle limits and bounded caches are heuristic safeguards; real phone performance may differ substantially. App process must remain alive. No actual A16 timings or GPU benchmark claimed; physical acceptance plan included.
+- The version-2 schema is retained. Extended `materialEdit` and `wearOnly` layers need current mobile engine or optional patched desktop v1.0.0; older engines may render them incorrectly. The compatibility patch provides engine support, not desktop UI editing. Preserve originals and export baked GLB for older applications. Debug APK signing continuity is not guaranteed.

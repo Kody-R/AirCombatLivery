@@ -29,9 +29,22 @@ class EngineSmokeTest {
         }
         assertEquals(403,fetch("api/config",false).first)
         val config=JSONObject(fetch("api/config",true).second)
+        assertEquals("0.4.0",config.getString("mobileVersion"))
+        val library=JSONObject(fetch("api/library",true).second)
+        assertTrue(library.getJSONObject("preferences").has("fps"))
         assertEquals(52,config.getJSONArray("patterns").length())
         assertEquals(50,config.getJSONObject("palettes").length())
         assertEquals(20,config.getJSONObject("signatures").length())
+        assertEquals(39,config.getJSONArray("markings").length())
+        assertEquals(6,config.getJSONObject("wearPresets").length())
+        assertEquals(7,config.getJSONArray("photoViews").length())
+        assertEquals(4,config.getJSONArray("materialMaps").length())
+        assertTrue(JSONObject(fetch("api/graphics/library",true).second).has("exports"))
+        assertTrue(JSONObject(fetch("api/artwork",true).second).has("packages"))
+        val preview=URL(session.url+"api/marking/preview").openConnection() as HttpURLConnection
+        preview.connectTimeout=10000;preview.readTimeout=20000;preview.requestMethod="POST";preview.doOutput=true
+        preview.setRequestProperty("Cookie","rebel_session=${session.token}");preview.setRequestProperty("Content-Type","application/json")
+        try { preview.outputStream.use { it.write("{\"kind\":\"Custom text\",\"text\":\"RF\"}".toByteArray()) };assertEquals(200,preview.responseCode);assertEquals("image/png",preview.contentType);assertEquals(137,preview.inputStream.use{it.read()}) } finally { preview.disconnect() }
         val activity=instrumentation.startActivitySync(Intent(context,MainActivity::class.java).addFlags(Intent.FLAG_ACTIVITY_NEW_TASK))
         try {
             val deadline=System.currentTimeMillis()+90000
@@ -41,11 +54,48 @@ class EngineSmokeTest {
                 instrumentation.runOnMainSync {
                     fun locate(v:android.view.View):WebView? {if(v is WebView)return v;if(v is ViewGroup)for(i in 0 until v.childCount)locate(v.getChildAt(i))?.let{return it};return null}
                     val w=locate(activity.window.decorView)
-                    if(w==null)latch.countDown()else w.evaluateJavascript("document.getElementById('status')?.textContent?.includes('Ready') || false"){ready=it=="true";latch.countDown()}
+                    if(w==null)latch.countDown()else w.evaluateJavascript("(/Ready|Recovered/.test(document.getElementById('status')?.textContent || ''))"){ready=it=="true";latch.countDown()}
                 }
                 latch.await(3,TimeUnit.SECONDS);Thread.sleep(250)
             }
             assertTrue("WebView should load authenticated mobile workspace",ready)
+            val controls=CountDownLatch(1)
+            var editorReady=false
+            instrumentation.runOnMainSync {
+                fun locate(v:android.view.View):WebView? {if(v is WebView)return v;if(v is ViewGroup)for(i in 0 until v.childCount)locate(v.getChildAt(i))?.let{return it};return null}
+                locate(activity.window.decorView)?.evaluateJavascript("['layerDialog','draftAircraft','paletteGallery','savePrefs','undoBtn','markingStudio','weatherStudio','tapPlacement','markGallery','wearSliders','photoStudio','materialStudio','assetWizard','generateAsset','materialCommit','backgroundFile'].every(id=>!!document.getElementById(id))") { editorReady=it=="true";controls.countDown() } ?: controls.countDown()
+            }
+            assertTrue(controls.await(10,TimeUnit.SECONDS))
+            assertTrue("Mobile editor controls should exist",editorReady)
         } finally { instrumentation.runOnMainSync {activity.finish()} }
     }
+    @Test fun graphicsApiAndAssetDownloads() {
+        val instrumentation=InstrumentationRegistry.getInstrumentation()
+        val session=EngineHost.start(instrumentation.targetContext)
+        fun req(path:String, body:ByteArray?=null, contentType:String="application/json"):ByteArray {
+            val c=URL(session.url+path).openConnection() as HttpURLConnection
+            c.connectTimeout=10000;c.readTimeout=60000;c.setRequestProperty("Cookie","rebel_session=${session.token}")
+            if(body!=null){c.requestMethod="POST";c.doOutput=true;c.setRequestProperty("Content-Type",contentType);c.outputStream.use{it.write(body)}}
+            return try { assertEquals(200,c.responseCode);c.inputStream.use{it.readBytes()} } finally { c.disconnect() }
+        }
+        fun jsonReq(path:String, data:JSONObject)=JSONObject(req(path,data.toString().toByteArray()).decodeToString())
+        val raw=instrumentation.context.assets.open("graphics-fixture.glb").use{it.readBytes()}
+        val imported=JSONObject(req("api/import",raw,"application/octet-stream").decodeToString())
+        val sha=imported.getString("sha256")
+        val layer=JSONObject("""{"sha256":"$sha","chosen":[[0,0]],"options":{"roughness":0.4,"metallic":0.2}}""")
+        val edited=jsonReq("api/material/add",layer);assertTrue(edited.getJSONArray("layers").length()>0)
+        val photo=jsonReq("api/graphics/submit",JSONObject("""{"sha256":"$sha","kind":"photo","source":"current","size":256,"view":"top"}"""))
+        val id=photo.getString("id");val deadline=System.currentTimeMillis()+120000
+        var finished=false
+        while(System.currentTimeMillis()<deadline&&!finished){
+            val jobs=org.json.JSONArray(req("api/jobs").decodeToString())
+            for(i in 0 until jobs.length()){val j=jobs.getJSONObject(i);if(j.getString("id")==id){val status=j.getString("state");assertFalse(j.optString("error"),status=="failed"||status=="cancelled");finished=status=="done"}}
+            if(!finished)Thread.sleep(250)
+        }
+        assertTrue("Photo job completed",finished)
+        val png=req("api/download/asset/$id");assertTrue(png.size>8);assertArrayEquals(byteArrayOf(137.toByte(),80,78,71),png.copyOfRange(0,4))
+        assertArrayEquals(raw,req("api/source"))
+        jsonReq("api/job/dismiss",JSONObject().put("id",id))
+    }
+
 }

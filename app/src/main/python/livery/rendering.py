@@ -9,7 +9,7 @@ from .engine import png
 
 VIEWS={'three-quarter':(42,25),'front':(0,0),'rear':(180,0),'left':(-90,0),'right':(90,0),'top':(0,90),'bottom':(0,-90)}
 class Preview:
-    def __init__(self,glb):
+    def __init__(self,glb,texture_cap=2048):
         self.scene=Scene(glb);self.parts=[];d=glb.doc;images={}
         for _,p,positions,ids in self.scene.parts:
             mat=d.get('materials',[])[p['material']] if 'material' in p else {};pb=mat.get('pbrMetallicRoughness',{});ti=pb.get('baseColorTexture',{});uv=None;tex=None;sampler={};factor=np.array(pb.get('baseColorFactor',[1,1,1,1]),float);factor[:3]=np.where(factor[:3]<=.0031308,12.92*factor[:3],1.055*factor[:3]**(1/2.4)-.055)
@@ -18,19 +18,22 @@ class Preview:
                 t=d['textures'][ti['index']];idx=t.get('source');sampler=d.get('samplers',[])[t['sampler']] if 'sampler' in t else {}
                 if idx is not None:
                     if idx not in images:
-                        im=glb.image(idx);im.thumbnail((2048,2048));images[idx]=np.asarray(im)
+                        im=glb.image(idx);im.thumbnail((texture_cap,texture_cap));images[idx]=np.asarray(im)
                     tex=images[idx];uv=accessor(glb,p['attributes'][key]).astype(float);angle=ext.get('rotation',0);uv=(uv*np.array(ext.get('scale',[1,1])))@np.array([[math.cos(angle),math.sin(angle)],[-math.sin(angle),math.cos(angle)]])+np.array(ext.get('offset',[0,0]))
             self.parts.append((self.scene.normalized(positions),ids,uv,tex,factor,mat,sampler))
-    def render(self,view='three-quarter',size=320,forward='+Z',environment='transparent',photo=None):
+    def render(self,view='three-quarter',size=320,forward='+Z',environment='transparent',photo=None,*,lighting=None,composition=None,checkpoint=None):
         if not 96<=size<=2048:raise ValueError('Render size must be 96–2048')
         if forward not in ('+X','-X','+Z','-Z'):raise ValueError('Invalid forward axis')
         az,el=VIEWS[view] if isinstance(view,str) else view
         a,e=np.deg2rad([az+{'+Z':0,'-Z':180,'+X':90,'-X':-90}[forward],el]);direction=np.array([np.sin(a)*np.cos(e),np.sin(e),np.cos(a)*np.cos(e)]);right=np.array([np.cos(a),0,-np.sin(a)]);up=np.cross(direction,right)
-        w=int(size);h=max(96,int(size*.75));scale=min(w,h)*.83;pixels=np.zeros((h,w,4),np.uint8);depth=np.full((h,w),-np.inf,np.float32);light=np.array([-.35,.8,.48]);light/=np.linalg.norm(light)
+        lighting=lighting or {};composition=composition or {};checkpoint=checkpoint or (lambda:None)
+        w=int(size);h=max(96,int(size*.75));scale=min(w,h)*.83*composition.get('zoom',1);pixels=np.zeros((h,w,4),np.uint8);depth=np.full((h,w),-np.inf,np.float32);light=np.array(lighting.get('direction',[-.35,.8,.48]),float);light/=np.linalg.norm(light)
         def wrap(x,mode):return np.clip(x,0,.999999) if mode==33071 else np.minimum(1-np.abs(x%2-1),.999999) if mode==33648 else x%1
         for pos,ids,uv,tex,factor,mat,sampler in self.parts:
-            screen=np.column_stack((w/2+(pos@right)*scale,h/2-(pos@up)*scale,pos@direction));tri=screen[ids];lo=np.maximum(np.floor(tri[:,:,:2].min(1)).astype(int),0);hi=np.minimum(np.ceil(tri[:,:,:2].max(1)).astype(int),[w-1,h-1]);norm=np.cross(pos[ids[:,1]]-pos[ids[:,0]],pos[ids[:,2]]-pos[ids[:,0]]);norm/=np.maximum(np.linalg.norm(norm,axis=1)[:,None],1e-12);norm*=np.where(norm@direction<0,-1,1)[:,None];shade=.46+.54*np.maximum(0,norm@light)
-            for i in np.flatnonzero(np.all(hi>=lo,axis=1)):
+            screen=np.column_stack((w*(.5+composition.get('x',0))+(pos@right)*scale,h*(.5+composition.get('y',0))-(pos@up)*scale,pos@direction));tri=screen[ids];lo=np.maximum(np.floor(tri[:,:,:2].min(1)).astype(int),0);hi=np.minimum(np.ceil(tri[:,:,:2].max(1)).astype(int),[w-1,h-1]);norm=np.cross(pos[ids[:,1]]-pos[ids[:,0]],pos[ids[:,2]]-pos[ids[:,0]]);norm/=np.maximum(np.linalg.norm(norm,axis=1)[:,None],1e-12);norm*=np.where(norm@direction<0,-1,1)[:,None];ambient=lighting.get('ambient',.46);shade=(ambient+(1-ambient)*np.maximum(0,norm@light))*lighting.get('exposure',1)
+            checkpoint()
+            for step,i in enumerate(np.flatnonzero(np.all(hi>=lo,axis=1))):
+                if step%128==0:checkpoint()
                 a,b,c=tri[i];den=(b[1]-c[1])*(a[0]-c[0])+(c[0]-b[0])*(a[1]-c[1]);
                 if abs(den)<1e-8:continue
                 x0,y0=lo[i];x1,y1=hi[i];y,x=np.ogrid[y0:y1+1,x0:x1+1];u=((b[1]-c[1])*(x+.5-c[0])+(c[0]-b[0])*(y+.5-c[1]))/den;v=((c[1]-a[1])*(x+.5-c[0])+(a[0]-c[0])*(y+.5-c[1]))/den;t=1-u-v;z=u*a[2]+v*b[2]+t*c[2];sl=(slice(y0,y1+1),slice(x0,x1+1));valid=(u>=-1e-6)&(v>=-1e-6)&(t>=-1e-6)&(z>depth[sl]);

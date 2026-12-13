@@ -84,7 +84,8 @@ def diagnostics():
     return {'platform':platform.platform(),'python':platform.python_version(),'memory':mem,'cpu_count':os.cpu_count(),'blender':shutil.which('blender'),'ffmpeg':shutil.which('ffmpeg'),'preview':'WebGL2 on client; CPU fallback'}
 
 
-def blueprint(g,size=1920,forward='+Z'):
+def blueprint(g,size=1920,forward='+Z',checkpoint=None):
+    checkpoint=checkpoint or (lambda:None)
     if not 320<=size<=8192:raise ValueError('Invalid blueprint width')
     scene=Scene(g); w=size;h=round(w*.65);im=Image.new('RGB',(w,h),'#12283d');d=ImageDraw.Draw(im);grid=max(16,w//40)
     for x in range(0,w,grid):d.line((x,0,x,h),fill='#203f58')
@@ -94,7 +95,8 @@ def blueprint(g,size=1920,forward='+Z'):
         x=(j+.5)*w/3;y=h*.48;scale=w*.29
         for _,p,pos,ids in scene.parts:
             q=scene.normalized(pos)[:,list(ax)]*scale;q[:,0]+=x;q[:,1]=y-q[:,1]
-            for tri in ids:
+            for i,tri in enumerate(ids):
+                if i%256==0:checkpoint()
                 a=[tuple(v) for v in q[tri]];d.line(a+[a[0]],fill='#7bb0cf',width=max(1,w//2400))
         d.text((int(x-w/7),int(h*.84)),name.upper(),font=ImageFont.load_default(size=max(12,w//80)),fill='#d2eaf8')
     d.text((w//35,h//30),'ORTHOGRAPHIC / MODEL GEOMETRY',font=ImageFont.load_default(size=max(14,w//60)),fill='white');return im

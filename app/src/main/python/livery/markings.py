@@ -86,7 +86,7 @@ def vector(x,name):
     if a.shape!=(3,) or not np.isfinite(a).all():raise ValueError('Invalid decal '+name)
     return a
 
-def project_decal(image, xyz, normals, spec, forward='+Z'):
+def project_decal(image, xyz, normals, spec, forward='+Z', checkpoint=None):
     p=vector(spec['point'],'point');n=vector(spec['normal'],'normal');right=vector(spec['right'],'right');n/=max(np.linalg.norm(n),1e-12);right-=n*np.dot(right,n);right/=max(np.linalg.norm(right),1e-12)
     if np.linalg.norm(n)<.9 or np.linalg.norm(right)<.9:raise ValueError('Invalid decal orientation')
     width=float(spec.get('width',.12));rotation=float(spec.get('rotation',0));depth=float(spec.get('depth',.025));opacity=float(spec.get('opacity',100))/100
@@ -94,18 +94,36 @@ def project_decal(image, xyz, normals, spec, forward='+Z'):
     im=np.asarray(image.convert('RGBA'));h,w=im.shape[:2];height=width*h/w;result=np.zeros(xyz.shape[:2]+(4,),np.uint8)
     axis=2 if forward.endswith('X') else 0;reflect=np.ones(3);reflect[axis]=-1
     for center,normal,r in [(p,n,right)]+([(p*reflect,n*reflect,-right*reflect)] if spec.get('mirror') else []):
-        up=np.cross(normal,r);angle=math.radians(rotation);r,up=r*math.cos(angle)+up*math.sin(angle),up*math.cos(angle)-r*math.sin(angle);delta=xyz-center
-        u=delta@r/width+.5;v=.5-delta@up/height;z=delta@normal;valid=(u>=0)&(u<1)&(v>=0)&(v<1)&(np.abs(z)<=depth)&((normals@normal)>.20)
-        sampled=im[np.clip((v*h).astype(int),0,h-1),np.clip((u*w).astype(int),0,w-1)].copy();sampled[:,:,3]=np.uint8(sampled[:,:,3]*valid*opacity+.5);replace=sampled[:,:,3]>result[:,:,3];result[replace]=sampled[replace]
+        up=np.cross(normal,r);angle=math.radians(rotation);r,up=r*math.cos(angle)+up*math.sin(angle),up*math.cos(angle)-r*math.sin(angle)
+        # Bound temporary projection arrays, and permit cooperative cancellation.
+        for start in range(0,xyz.shape[0],128):
+            if checkpoint:checkpoint()
+            sl=slice(start,start+128);delta=xyz[sl]-center;tile=result[sl]
+            u=delta@r/width+.5;v=.5-delta@up/height;z=delta@normal;valid=(u>=0)&(u<1)&(v>=0)&(v<1)&(np.abs(z)<=depth)&((normals[sl]@normal)>.20)
+            sampled=im[np.clip((v*h).astype(int),0,h-1),np.clip((u*w).astype(int),0,w-1)].copy();sampled[:,:,3]=np.uint8(sampled[:,:,3]*valid*opacity+.5);replace=sampled[:,:,3]>tile[:,:,3];tile[replace]=sampled[replace]
     return Image.fromarray(result)
 
 def weather(image,original,settings):
     """Cosmetic, texture-space approximation; no physical material claims."""
-    a=np.asarray(image).astype(np.float32).copy();h,w=a.shape[:2];o=np.asarray(original.convert('L').resize((w,h)),np.float32);rng=np.random.default_rng(int(settings.get('seed',42)));noise=rng.random((h,w));panel=np.abs(o-np.asarray(original.convert('L').filter(ImageFilter.GaussianBlur(2)),np.float32));
+    a=np.array(image,dtype=np.float32);h,w=a.shape[:2];gray=original.convert('L').resize((w,h));o=np.asarray(gray,np.float32);rng=np.random.default_rng(int(settings.get('seed',42)));noise=rng.random((h,w));panel=np.abs(o-np.asarray(gray.filter(ImageFilter.GaussianBlur(2)),np.float32));
     for k in ('panel','chips','stain'):
         v=float(settings.get(k,0));
         if not 0<=v<=100:raise ValueError('Wear values must be 0–100')
     panel_weight=np.clip(panel/35,0,1)*float(settings.get('panel',0))/100;a[:,:,:3]*=1-.42*panel_weight[:,:,None]
     chip=(noise>1-float(settings.get('chips',0))*.0015)&(panel>6);a[:,:,:3][chip]=a[:,:,:3][chip]*.25+np.array([135,132,124])*.75
-    y,x=np.mgrid[0:h,0:w];stain=np.exp(-((x/w-.5)/.18)**2)*np.clip((y/h-.45)*1.8,0,1)*float(settings.get('stain',0))/100;a[:,:,:3]*=1-.55*stain[:,:,None]
+    y,x=np.ogrid[0:h,0:w];stain=np.exp(-((x/w-.5)/.18)**2)*np.clip((y/h-.45)*1.8,0,1)*float(settings.get('stain',0))/100;a[:,:,:3]*=1-.55*stain[:,:,None]
+    # Additional optional wear controls, deterministic and alpha preserving.
+    values={k:float(settings.get(k,0)) for k in ('fade','grime','scratches')}
+    if not all(np.isfinite(v) and 0<=v<=100 for v in values.values()):raise ValueError('Wear values must be 0–100')
+    rgb=a[:,:,:3]
+    if values['fade']:
+        f=values['fade']/100*.36;rgb[:]=rgb*(1-f)+(rgb.mean(2,keepdims=True)*.65+85)*f
+    if values['grime']:
+        cloud=Image.fromarray(np.uint8(rng.random((32,32))*255)).resize((w,h),Image.Resampling.BILINEAR)
+        rgb[:]*=1-(np.asarray(cloud,dtype=np.float32)/255*values['grime']/100*.55)[:,:,None]
+    if values['scratches']:
+        lines=Image.new('L',(w,h));draw=ImageDraw.Draw(lines)
+        for _ in range(int(values['scratches']*max(w,h)/512*2)):
+            x0=int(rng.integers(w));y0=int(rng.integers(h));length=int(rng.integers(2,max(3,w//28)));draw.line((x0,y0,x0+length,y0+int(rng.integers(-2,3))),fill=int(rng.integers(45,170)),width=1)
+        mix=np.asarray(lines,dtype=np.float32)[:,:,None]/255;rgb[:]=rgb*(1-mix)+170*mix
     return Image.fromarray(np.uint8(np.clip(a,0,255)))

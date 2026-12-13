@@ -20,15 +20,15 @@ class BakeQueue:
                 self.jobs.pop(k); (self.root/(k+'.json')).unlink(missing_ok=True);(self.root/(k+'.glb')).unlink(missing_ok=True)
         # Never evict a live job, and retain recent completed jobs for download.
         if len(self.jobs)>=12: raise ValueError('Job history full; dismiss completed jobs before submitting more.')
-    def submit(self, model, layers, decoder, name='Aircraft', include_previews=True):
+    def submit(self, model, layers, decoder, name='Aircraft', include_previews=True, runner=None):
         with self.lock:
             if self.closed: raise ValueError('Bake queue is closed')
             self._prune()
             if sum(v['state'] in ('queued','running','cancelling') for v in self.jobs.values())>=3: raise ValueError('Bake queue full (three jobs). Cancel or finish a job first.')
             k=uuid.uuid4().hex; self.jobs[k]={'id':k,'name':str(name)[:180],'state':'queued','stage':'Queued','progress':0,'updated':time.time(),'cancel':threading.Event()}
-            self.pool.submit(self._run,k,model,copy.deepcopy(layers),decoder,bool(include_previews))
+            self.pool.submit(self._run,k,model,copy.deepcopy(layers),decoder,bool(include_previews),runner)
             return self.status(k)
-    def _run(self,k,model,layers,decoder,include_previews):
+    def _run(self,k,model,layers,decoder,include_previews,runner=None):
         def update(stage,progress):
             with self.lock:
                 j=self.jobs[k]
@@ -38,7 +38,7 @@ class BakeQueue:
         path=self.root/(k+'.json');glbpath=self.root/(k+'.glb')
         try:
             update('Preparing paint targets',2)
-            output,previews,reports=self.runner(model,layers,decoder,progress=update)
+            output,previews,reports=(runner or self.runner)(model,layers,decoder,progress=update)
             update('Validating GLB',92); validation=validate_export(GLB(output),model)
             update('Writing result',97)
             if include_previews:

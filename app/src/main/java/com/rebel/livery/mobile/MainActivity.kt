@@ -32,7 +32,7 @@ internal object EngineHost {
     @Volatile private var session: Session? = null
     @Synchronized fun start(context: Context): Session {
         session?.let { return it }
-        val web = File(context.filesDir, "web-0.1.0").apply { mkdirs() }
+        val web = File(context.filesDir, "web-0.4.0").apply { mkdirs() }
         listOf("index.html", "mobile.js", "mobile.css", "viewer.js", "camo-sample.js").forEach { name ->
             context.assets.open("web/$name").use { source -> File(web, name).outputStream().use { source.copyTo(it) } }
         }
@@ -117,7 +117,7 @@ class MainActivity : Activity() {
         w.webChromeClient=object:WebChromeClient() {
             override fun onShowFileChooser(view:WebView,callback:ValueCallback<Array<Uri>>,params:FileChooserParams):Boolean {
                 picker?.onReceiveValue(null);picker=callback
-                val intent=Intent(Intent.ACTION_OPEN_DOCUMENT).apply { addCategory(Intent.CATEGORY_OPENABLE);type="*/*";addFlags(Intent.FLAG_GRANT_READ_URI_PERMISSION) }
+                val intent=Intent(Intent.ACTION_OPEN_DOCUMENT).apply { addCategory(Intent.CATEGORY_OPENABLE);type=when { params.acceptTypes.any { it == "image/jpeg" || it == "image/webp" } -> "image/*"; params.acceptTypes.any { it == "image/png" } -> "image/png"; else -> "*/*" };addFlags(Intent.FLAG_GRANT_READ_URI_PERMISSION) }
                 try { startActivityForResult(intent,pickRequest) } catch(e:Exception) { picker?.onReceiveValue(null);picker=null;toast("No document picker available") }
                 return true
             }
@@ -132,9 +132,15 @@ class MainActivity : Activity() {
     private fun status(message:String,error:Boolean=false) { web?.evaluateJavascript("window.rebelNativeStatus?.(${JSONObject.quote(message)},$error)",null);if(error)toast(message) }
     inner class Bridge {
         @JavascriptInterface fun memory():String=EngineHost.memory(applicationContext).toString()
+        @Suppress("DEPRECATION")
+        @JavascriptInterface fun fullscreen(enabled:Boolean) {
+            runOnUiThread { if(!isDestroyed) window.decorView.systemUiVisibility = if(enabled)
+                View.SYSTEM_UI_FLAG_IMMERSIVE_STICKY or View.SYSTEM_UI_FLAG_FULLSCREEN or View.SYSTEM_UI_FLAG_HIDE_NAVIGATION
+                else 0 }
+        }
         @JavascriptInterface fun transfer(kind:String,id:String,name:String,share:Boolean) {
-            if(kind !in listOf("job","project") || !id.matches(Regex("[0-9a-f]{32}")))return
-            val suffix=if(kind=="job")".glb" else ".livery"
+            if(kind !in listOf("job","project","png","zip") || !id.matches(Regex("[0-9a-f]{32}")))return
+            val suffix=when(kind){"job"->".glb";"project"->".livery";"png"->".png";else->".zip"}
             val safe=name.removeSuffix(suffix).replace(Regex("[^A-Za-z0-9 _.-]"),"_").trim('.',' ').take(90).ifEmpty { "aircraft" }+suffix
             runOnUiThread { if(!isDestroyed)prepareTransfer(kind,id,safe,share) }
         }
@@ -142,16 +148,18 @@ class MainActivity : Activity() {
     private fun prepareTransfer(kind:String,id:String,name:String,share:Boolean) {
         if(transferBusy){toast("Finish the current save first");return}
         val s=session ?: return;transferBusy=true;status("Preparing export…")
-        val mime=if(kind=="job")"model/gltf-binary" else "application/json"
+        val mime=when(kind){"job"->"model/gltf-binary";"project"->"application/json";"png"->"image/png";else->"application/zip"}
+        val route=if(kind=="png"||kind=="zip")"asset" else kind
         io.execute {
             var result:File?=null
             try {
                 val dir=File(cacheDir,"shared").apply { mkdirs() };dir.listFiles()?.filter { System.currentTimeMillis()-it.lastModified()>86400000 }?.forEach { it.delete() }
                 val file=File(dir,"${System.currentTimeMillis()}-$name");result=file
-                val conn=URL(s.url+"api/download/$kind/$id").openConnection() as HttpURLConnection
+                val conn=URL(s.url+"api/download/$route/$id").openConnection() as HttpURLConnection
                 conn.instanceFollowRedirects=false;conn.connectTimeout=10000;conn.readTimeout=60000;conn.setRequestProperty("Cookie","rebel_session=${s.token}")
                 try { if(conn.responseCode!=200)throw IOException("Export unavailable (${conn.responseCode})")
-                    conn.inputStream.use { source -> file.outputStream().use { dest -> val buffer=ByteArray(64*1024);var total=0L;while(true){val n=source.read(buffer);if(n<0)break;total+=n;if(total>maxTransfer)throw IOException("Export exceeds mobile file budget");dest.write(buffer,0,n)} } }
+                    if(conn.contentType?.substringBefore(';')!=mime)throw IOException("Unexpected export type")
+                    conn.inputStream.use { source -> file.outputStream().use { dest -> val buffer=ByteArray(64*1024);var total=0L;while(true){val n=source.read(buffer);if(n<0)break;total+=n;if(total>maxTransfer)throw IOException("Export exceeds mobile file budget");dest.write(buffer,0,n)};if(total==0L)throw IOException("Empty export response") } }
                 } finally { conn.disconnect() }
                 runOnUiThread { if(isDestroyed){file.delete();return@runOnUiThread};try {
                     if(share){val uri=FileProvider.getUriForFile(this,"$packageName.files",file);val intent=Intent(Intent.ACTION_SEND).apply{type=mime;putExtra(Intent.EXTRA_STREAM,uri);clipData=ClipData.newRawUri(name,uri);addFlags(Intent.FLAG_GRANT_READ_URI_PERMISSION)};startActivity(Intent.createChooser(intent,"Share aircraft"));transferBusy=false;status("Export prepared for sharing")}

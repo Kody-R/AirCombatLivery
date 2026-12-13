@@ -27,5 +27,15 @@
     "server.py"
   ],
   "new_engine_module": "numeric.py",
-  "mobile_entrypoint": "mobile_server.py"
+  "mobile_entrypoint": "mobile_server.py",
+  "mobileFoundation": "0.2.0",
+  "mobileFoundationSHA256": "ea0fe81d37244d3475d1b6f50a27ac31dc639934f367a7616ab4f9b68a16353d",
+  "mobileRelease": "0.3.0",
+  "mobileExtendedModules": [
+    "livery/advanced.py",
+    "livery/markings.py",
+    "mobile_server.py",
+    "mobile_design.py",
+    "mobile_livery.py"
+  ]
 }

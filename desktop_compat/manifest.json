@@ -1,0 +1,11 @@
+{
+  "advanced.py": {
+    "originalSHA256": "7eaa6295253e8d8207fe2872d1d7b964a05db8b98ef969c71f90f0b6b4c19fce",
+    "patchedSHA256": "f184c10a05421c744ec922bda154e48de5b4108ab1866b2027e9546d5e14519b",
+    "previousSHA256": "5c4a859c685e89cf2a514af42f25ea1a07425c55d6919faba551d40e6e77ac82"
+  },
+  "markings.py": {
+    "originalSHA256": "e3cccb42dc8dcbfcf91830da4614822c4554a113ab0333504760f0be132e6638",
+    "patchedSHA256": "3625fcafb360b087ddcf2e5bbf2a154e3737ea4e88c77f49fe5e9e05146abcaf"
+  }
+}

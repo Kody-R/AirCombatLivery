@@ -158,14 +158,32 @@ def bake(glb,layers,decode_image=lambda x:None,scene=None,progress=None):
     total=sum(len(inds) for _,inds in merged);done=0
     for (mat,inds),meshes in merged.items():
         progress("Preparing material group",5+int(80*done/total))
-        selected=[validated[i] for i in inds];last=selected[-1][1];finish=next((s['finish'] for _,s in reversed(selected) if s['finish']!='Original'),'Original');last={**last,'finish':finish};orig=original_image(glb,mat,last);size=orig.size;result=orig.copy();coords=coverage=normals=None;report={};decal_reports=[];need_normals=any(l.get('mode')=='Triplanar' or l.get('decal') for l,_ in selected)
+        selected=[validated[i] for i in inds];last=selected[-1][1];finish=next((s['finish'] for _,s in reversed(selected) if s['finish']!='Original'),'Original');last={**last,'finish':finish};orig=original_image(glb,mat,last);size=orig.size;result=orig.copy();coords=coverage=normals=None;report={};decal_reports=[];material_edits=[];painted=False;pat=orig.convert('RGB');need_normals=any(l.get('mode')=='Triplanar' or l.get('decal') for l,_ in selected)
         for layer,s in selected:
             pct=5+int(80*done/total);progress('Baking '+str(layer.get('name','paint layer')),pct);done+=1
+            if layer.get('materialEdit') is not None:
+                opts=layer['materialEdit'];material_edits.append(opts)
+                if layer.get('imported') or layer.get('adjustment'):
+                    replacement=decode_image(layer.get('imported'));colored=replacement.convert('RGBA').resize(size,Image.Resampling.LANCZOS) if replacement is not None else result.copy()
+                    adj=layer.get('adjustment',{});vals=[float(adj.get(k,1)) for k in ('brightness','contrast','saturation')]
+                    if not all(np.isfinite(v) and 0<=v<=3 for v in vals):raise ValueError('Invalid material adjustment')
+                    for cls,val in zip((ImageEnhance.Brightness,ImageEnhance.Contrast,ImageEnhance.Color),vals):colored=cls(colored).enhance(val)
+                    colored.putalpha(result.getchannel('A'));result=Image.blend(result,colored,s['opacity']/100);pat=result.convert('RGB');painted=True
+                continue
+            painted=True
             mode=layer.get('mode','UV');zone=layer.get('zone','All');spatial=mode!='UV' or zone!='All' or bool(layer.get('decal'))
             if spatial and max(size)>4096:raise ValueError('Spatial baking is limited to 4096; use UV mode for 8192')
             if spatial and coords is None:
                 if scene is None:scene=Scene(glb)
                 raster=scene.raster(mat,meshes,size,padding=1 if glb.doc.get('asset',{}).get('extras',{}).get('rebelRepack',{}).get('material')==mat else 4,with_normals=need_normals,checkpoint=lambda:progress("Rasterizing UV coverage",pct));coords,coverage,report=raster[:3];normals=raster[3] if need_normals else None
+            if layer.get('wearOnly'):
+                # Independent cosmetic overlay: operate on accumulated paint, never replace it.
+                colored=weather(result,orig,{**layer.get('wear',{}),'seed':s['seed']})
+                am=np.full((size[1],size[0]),s['opacity']*2.55,np.float32)
+                if spatial:am*=coverage*zone_mask(scene,coords,zone,layer)
+                mask=decode_image(layer.get('mask'))
+                if mask is not None:am*=np.asarray(mask.convert('L').resize(size),np.float32)/255
+                result=Image.composite(colored,result,Image.fromarray(np.uint8(np.clip(am,0,255)+.00001)));pat=colored.convert('RGB');continue
             if layer.get('adjustment'):
                 adj=layer['adjustment']; vals=[float(adj.get(k,1)) for k in ('brightness','contrast','saturation')]
                 if not all(np.isfinite(v) and 0<=v<=3 for v in vals):raise ValueError('Adjustment values must be 0–3')
@@ -178,7 +196,7 @@ def bake(glb,layers,decode_image=lambda x:None,scene=None,progress=None):
                     am=Image.fromarray(np.uint8(np.asarray(am,np.float32)*coverage*zone_mask(scene,coords,zone,layer)))
                 result=Image.composite(colored,result,am);pat=colored.convert('RGB');continue
             if layer.get('decal'):
-                decal=layer['decal'];im=decode_image(decal.get('image')) if decal.get('image') else artwork(decal['art']);pat=project_decal(im,coords,normals,decal,layer.get('forward','+Z'));alpha=np.asarray(pat.getchannel('A'),np.float32)*coverage
+                decal=layer['decal'];im=decode_image(decal.get('image')) if decal.get('image') else artwork(decal['art']);pat=project_decal(im,coords,normals,decal,layer.get('forward','+Z'),checkpoint=lambda:progress('Projecting decal tiles',pct));alpha=np.asarray(pat.getchannel('A'),np.float32)*coverage
                 mask=decode_image(layer.get('mask'))
                 if mask is not None:alpha*=np.asarray(mask.convert('L').resize(size,Image.Resampling.LANCZOS),np.float32)/255
                 decal_reports.append({'kind':decal.get('art',{}).get('kind','Imported'),'text':decal.get('art',{}).get('text',''),'painted_texels':int(np.count_nonzero(alpha>=1))});colored=pat.copy();colored.putalpha(result.getchannel('A'));result=Image.composite(colored,result,Image.fromarray(np.uint8(alpha)));continue
@@ -198,6 +216,22 @@ def bake(glb,layers,decode_image=lambda x:None,scene=None,progress=None):
             if layer.get('wear'):colored=weather(colored,orig,{**layer['wear'],'seed':s['seed']})
             result=Image.composite(colored,result,Image.fromarray(np.uint8(np.clip(alpha,0,1)*255+.5)))
         progress("Encoding material group",5+int(80*done/total))
-        out,t,p=current.paint(mat,last,meshes,prepared=(result,pat));current=GLB(out);reports.append({'material':mat,'meshes':meshes,**report,**({'decals':decal_reports} if decal_reports else {})});previews.append((t,p))
+        if painted or finish!='Original':
+            out,t,p=current.paint(mat,last,meshes,prepared=(result,pat));current=GLB(out)
+        else:t,p=png(result),png(pat)
+        if material_edits:
+            from .graphics import edit_material
+            # The original primitive index is stable even when a prior paint operation cloned its material.
+            pi=next(i for i,pr in enumerate(glb.doc['meshes'][meshes[0]]['primitives']) if pr.get('material')==mat)
+            target=current.doc['meshes'][meshes[0]]['primitives'][pi]['material']
+            opts={}
+            for edit in material_edits:
+                for key,value in edit.items():
+                    if key in ('roughness','metallic'):opts.pop(key+'_image',None)
+                    if key in ('roughness_image','metallic_image'):opts.pop(key.removesuffix('_image'),None)
+                    opts[key]=value
+            if opts:
+                progress('Editing material maps',5+int(80*done/total));out,_=edit_material(current,target,meshes,{**opts,'resolution':last['resolution']},decode_image);current=GLB(out)
+        reports.append({'material':mat,'meshes':meshes,**report,**({'decals':decal_reports} if decal_reports else {})});previews.append((t,p))
     d=copy.deepcopy(current.doc);d['asset'].setdefault('extras',{})['rebelLivery']={'version':'1.0.0','modified':'Layered camouflage and markings','groups':reports,'layer_count':len(validated)}
     return encode(d,current.binary,current.other),previews,reports

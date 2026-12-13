@@ -1,23 +1,49 @@
-# Build and install — Rebel Livery Studio Mobile v0.1.0
+# Build and install — Rebel Livery Studio Mobile v0.4.0
+
+## Update an existing AirCombatLivery checkout from Termux
+
+First export/share important `.livery` projects from the installed app. Keep the current APK until the update installs. The application ID remains `com.rebel.livery.mobile`, versionCode increases to 4. GitHub-hosted debug builds may be signed by different debug keys. If Android reports a signature mismatch, do not uninstall until you have exported your projects: uninstalling removes the private app library.
+
+Download the v0.4.0 ZIP to Android Downloads. From Termux:
+
+```bash
+cd ~/Rebel_Livery_Studio_Mobile_v0.1.0
+git status --short
+git pull --ff-only origin main
+unzip -q ~/storage/downloads/Rebel_Livery_Studio_Mobile_v0.4.0.zip -d ~/rebel-update-v040
+cp -a ~/rebel-update-v040/Rebel_Livery_Studio_Mobile_v0.4.0/. .
+git diff --stat
+git add -A
+git commit -m "Rebel Livery Studio Mobile v0.4.0"
+git push origin main
+```
+
+Run on a clean checkout; stop if pull fails or if you have uncommitted changes. This copies dotfiles, including the corrected workflow, without replacing `.git`. If the update folder already exists, use a new empty extraction directory. No `git init` or change of remote is necessary. Download the new APK from the successful Actions run. New workflow uses the runner SDK path from the verified v0.1.0 fix, not `setup-android@v3`.
+
+## Material layers, graphics and desktop interchange
+
+Projects remain version 2 `.livery` with the original embedded GLB and source checksum. v0.4.0 adds `materialEdit` alongside the v0.3.0 `wearOnly` extension. The optional desktop source patch in `desktop_compat/` now supports both. Older engines may incorrectly rebake these extended layers; use a baked GLB if exchanging with an unpatched desktop or older mobile version. The patch accepts the exact original desktop v1.0.0 engine or the exact v0.3.0 desktop patch with original backups. Do not overwrite your desktop source manually. Imported base-color and PBR maps are embedded in project layers. Photography presets and backgrounds live in the private app library, not inside `.livery` projects.
+
+Open **Photography** or **Materials** in the aircraft editing panel. Use **Game asset wizard** in Export for ZIP generation. Preview the current committed aircraft, not an uncommitted draft. CPU photography uses approximate diffuse shading; PBR maps are included in the GLB but not physically simulated by the CPU photographer. See README and the device checklist for limits.
 
 ## Recommended: GitHub Actions
 
 The ZIP contains Android Studio source, not an APK. The most straightforward way to produce an APK is GitHub Actions.
 
-1. Extract the ZIP. Open the inner `Rebel_Livery_Studio_Mobile_v0.1.0` directory (the one containing `settings.gradle.kts`).
+1. Extract the ZIP. Open the inner `Rebel_Livery_Studio_Mobile_v0.4.0` directory (the one containing `settings.gradle.kts`).
 2. Create a GitHub repository. Upload **all** files from that directory, including `.github/workflows/` and `gradle/wrapper/`. If using git from PowerShell:
 
    ```powershell
    git init
    git add .
-   git commit -m "Rebel Livery Studio Mobile v0.1.0"
+   git commit -m "Rebel Livery Studio Mobile v0.4.0"
    git branch -M main
    git remote add origin https://github.com/YOUR-USERNAME/YOUR-REPO.git
    git push -u origin main
    ```
 
 3. In GitHub, go to Actions → Build ARM64 Android APK → Run workflow. Pushes to main/master also start the build. No repository secret is required for the debug APK.
-4. Once green, open the run summary and download **Rebel-Livery-Studio-Mobile-v0.1.0-arm64-debug** under Artifacts. Extract the downloaded artifact and copy `app-debug.apk` to the phone.
+4. Once green, open the run summary and download **Rebel-Livery-Studio-Mobile-v0.4.0-arm64-debug** under Artifacts. Extract the downloaded artifact and copy `app-debug.apk` to the phone.
 5. Open it through Files. If Android requests permission to install unknown apps from Files, enable it for that app temporarily, then install. Android may display a warning for a debug-signed APK; only install the artifact you built from this source.
 6. Turn off Wi-Fi/mobile data to test true offline operation. The app starts an embedded local server automatically.
 
@@ -69,7 +95,7 @@ $env:F22_TEST_GLB='C:\path\to\your\original\f-22.glb'
 py -3.12 -m pytest -q
 ```
 
-The external F-22 fixture is optional; four real-model tests skip if absent. The model is not redistributed in the source ZIP. Node.js is required by the inherited sample-renderer test. The Android build workflow runs the tests with the NumPy fallback; its host test dependencies include SciPy only to compare outputs and test inherited behavior.
+The external F-22 fixture is optional; real-model tests skip if absent. The model is not redistributed in the source ZIP. Node.js is required by the inherited sample-renderer test. The Android build workflow runs the tests with the NumPy fallback; its host test dependencies include SciPy only to compare outputs and test inherited behavior.
 
 Optional Chromium test (requires Playwright and a Chromium installation):
 
@@ -85,7 +111,7 @@ Optional on-device instrumentation (ARM64 device connected):
 .\gradlew.bat :app:connectedDebugAndroidTest
 ```
 
-For an x86_64 Android emulator build use `-Pemulator`, or manually run **Android emulator runtime smoke** in GitHub Actions. Emulator smoke does not replace physical ARM64/A16 testing. The runtime test starts embedded Python, checks authentication, and verifies the WebView home screen initializes.
+For an x86_64 Android emulator build use `-Pemulator`, or manually run **Android emulator runtime smoke** in GitHub Actions. Emulator smoke does not replace physical ARM64/A16 testing. The runtime test starts embedded Python, checks authentication, and verifies the WebView home screen initializes. It also imports a bundled synthetic test GLB, applies a material layer, renders a PNG and checks source preservation.
 
 ## Troubleshooting
 
