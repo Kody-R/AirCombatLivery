@@ -1,0 +1,68 @@
+[
+  {
+    "name": "Solari gray",
+    "material": 4,
+    "meshes": [
+      0
+    ],
+    "settings": {
+      "pattern": "Splinter",
+      "colors": [
+        "#a4adb4",
+        "#7a858f",
+        "#505e6c"
+      ],
+      "detail": 65,
+      "finish": "Military Matte",
+      "resolution": 2048
+    },
+    "mode": "Triplanar",
+    "zone": "All",
+    "forward": "+X"
+  },
+  {
+    "name": "Solari wing insignia",
+    "material": 4,
+    "meshes": [
+      0
+    ],
+    "settings": {
+      "pattern": "Solid",
+      "colors": [
+        "#999999"
+      ],
+      "resolution": 2048
+    },
+    "mode": "UV",
+    "zone": "All",
+    "forward": "+X",
+    "decal": {
+      "point": [
+        -0.22,
+        -0.02197109904125342,
+        0.23
+      ],
+      "normal": [
+        -0.07908297677758011,
+        0.9963810421568021,
+        0.031156084711042097
+      ],
+      "right": [
+        0,
+        0,
+        1
+      ],
+      "width": 0.13,
+      "depth": 0.018,
+      "mirror": true,
+      "art": {
+        "kind": "Solari crest",
+        "fg": "#c2c5c4",
+        "bg": "#444d55",
+        "accent": "#8d969c",
+        "text": "14",
+        "low": false
+      }
+    }
+  }
+]

@@ -1,0 +1,4 @@
+[
+  {"name":"Upper aggressor","enabled":true,"material":0,"meshes":[0],"settings":{"pattern":"Splinter","colors":["#777f84","#455b75","#a1b4be"],"seed":45,"resolution":1024,"detail":75},"mode":"Top","zone":"Upper","forward":"+X","split":0,"stretch":100,"symmetry":false,"strokes":[]},
+  {"name":"Lower gray","enabled":true,"material":0,"meshes":[0],"settings":{"pattern":"Solid","colors":["#a6acb1"],"resolution":1024,"detail":75},"mode":"Top","zone":"Lower","forward":"+X","split":0,"stretch":100,"symmetry":false,"strokes":[]}
+]

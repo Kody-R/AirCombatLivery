@@ -1,0 +1,8 @@
+{
+  "name": "Solari 14th F-22 template",
+  "target": {"material": 0, "meshes": [0], "forward": "+X"},
+  "resolution": 2048,
+  "repack": true,
+  "layers": [{"mode": "Triplanar", "zone": "All"}],
+  "decals": [{"art": {"kind": "Custom emblem", "shape": "Shield", "symbol": "Compass", "text": "14TH", "motto": "ALWAYS READY", "fg": "#bac2c8", "bg": "#4b5761", "accent": "#9ba8ad", "low": true}, "anchor": "upper-left-wing", "width": 0.11, "depth": 0.025, "mirror": true}]
+}

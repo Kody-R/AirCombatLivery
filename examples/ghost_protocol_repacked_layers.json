@@ -1,0 +1,51 @@
+[
+  {
+    "name": "Ghost Protocol upper",
+    "material": 4,
+    "meshes": [
+      0
+    ],
+    "settings": {
+      "pattern": "Quantum Fragment",
+      "colors": [
+        "#969da3",
+        "#858d95",
+        "#747e87",
+        "#626d77"
+      ],
+      "scale": 72,
+      "rotation": 0,
+      "seed": 60,
+      "finish": "Military Matte",
+      "contrast": 80,
+      "secondary": "Hexagonal",
+      "secondary_scale": 36,
+      "secondary_opacity": 22,
+      "blend": "Nested",
+      "resolution": 2048,
+      "detail": 65
+    },
+    "mode": "Triplanar",
+    "zone": "Upper",
+    "forward": "+X"
+  },
+  {
+    "name": "Lower airframe",
+    "material": 4,
+    "meshes": [
+      0
+    ],
+    "settings": {
+      "pattern": "Solid",
+      "colors": [
+        "#a4a9ae"
+      ],
+      "finish": "Military Matte",
+      "resolution": 2048,
+      "detail": 65
+    },
+    "mode": "Triplanar",
+    "zone": "Lower",
+    "forward": "+X"
+  }
+]

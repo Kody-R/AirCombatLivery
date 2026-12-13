@@ -1,0 +1,31 @@
+{
+  "desktop_release": "1.0.0",
+  "desktop_zip_sha256": "a62dc028e53eb522711c61388db33b8e1af98da29b1212225c5a8d7393db7460",
+  "identical_engine_modules": [
+    "__init__.py",
+    "assist.py",
+    "blender_render.py",
+    "catalog.py",
+    "charts.py",
+    "engine.py",
+    "fleet.py",
+    "graphics.py",
+    "graphics_api.py",
+    "jobs.py",
+    "markings.py",
+    "preview_cache.py",
+    "production.py",
+    "release.py",
+    "rendering.py",
+    "repack.py",
+    "workflows.py",
+    "workspace.py"
+  ],
+  "modified_engine_modules": [
+    "advanced.py",
+    "lab.py",
+    "server.py"
+  ],
+  "new_engine_module": "numeric.py",
+  "mobile_entrypoint": "mobile_server.py"
+}
