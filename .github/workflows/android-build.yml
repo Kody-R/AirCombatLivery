@@ -29,6 +29,8 @@ jobs:
       - name: Validate frontend syntax
         run: |
           for f in app/src/main/assets/web/*.js; do node --input-type=module --check < "$f"; done
+      - name: Setup Android SDK
+        uses: android-actions/setup-android@v3
       - name: Install Android SDK packages
         run: sdkmanager 'platforms;android-35' 'build-tools;35.0.0'
       - name: Bootstrap pinned Gradle wrapper and build APK
