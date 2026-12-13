@@ -1,0 +1,21 @@
+# v0.4.0 — Aircraft Graphics Studio verification report
+
+## Host tests
+
+Final command: `REBEL_NUMPY_ONLY=1 F22_TEST_GLB=/mnt/data/f-22_raptor_-_fighter_jet_-_free.glb DESKTOP_V100_ZIP=/mnt/data/Rebel_Livery_Studio_v1.0.0.zip python -m pytest -q`.
+
+**277 passed in 61.74 seconds (exit code 0)** on host Python 3.13. This includes 268 inherited tests and nine additional graphics tests. The optional actual F-22 and exact desktop v1.0.0 source fixtures were supplied locally. These external fixtures are not bundled; tests requiring them skip if omitted in GitHub Actions. An initial run found two optional desktop-patch failures caused by the Android numerical import. The patch was corrected to use desktop SciPy and both tests passed, followed by the full successful rerun.
+
+New coverage: transparent rendering, persistent image-cache hit, custom camera and background, camera/export profile persistence, original vs modified material maps, imported base/normal images, scalar PBR changes, protected target rejection, pure PBR edit preserving base texture, .livery roundtrip, desktop material-layer interchange, asset ZIP manifest and GLB checks, cancel/no partial output, image-size limits, actual F-22 photo. Existing project, artwork, marking, weathering, production and engine tests pass. JavaScript module syntax, unique HTML IDs and literal control references, Node viewer scheduler and sample tests passed. Android instrumentation has been expanded with a synthetic GLB fixture and authenticated import/material/photo/PNG/source preservation checks; it is supplied but not executed here.
+
+## Actual F-22 host demonstration
+
+The actual source GLB was read through the mobile source validator, painted with a blue-grey solid layer and explicit roughness 0.45 / metallic 0.18, then exported at a 1024px texture resolution. Three camera views at 512px, card artwork, blueprint, contact sheet, per-material maps and GLB produced a ZIP with 19 entries (9,003,536 bytes). Elapsed time was 8.63 seconds; peak process RSS was approximately 287.3 MiB on this host (including imports and preparation). ZIP integrity and GLB structural validation passed; all excluded meshes and source SHA-256 were unchanged. The demonstration is not an Android benchmark. No third-party aircraft model is included in the source archive. Generated sample card/contact images are separately supplied under the original model's CC BY-NC-SA 4.0 license; see ATTRIBUTION.md.
+
+## Remaining validation / limits
+
+- Android SDK and native ARM64 device were unavailable here: v0.4.0 APK compilation, Kotlin compilation, Android instrumentation, native PNG/ZIP save/share and Galaxy A16 physical performance are not verified. GitHub workflow retains the successful SDK path fix. Gradle wrapper bootstrap is unchanged.
+- Chromium smoke test again failed before UI execution with `net::ERR_BLOCKED_BY_ADMINISTRATOR` on localhost; no bypass attempted. No claim of tested touch controls or on-device screenshots.
+- CPU photography is approximate orthographic rendering, with simplified environment backdrops and diffuse shading; no full PBR lighting or engineering-accurate drawings. Verify material appearance in a PBR-capable viewer. New material editing uses mesh/material selection with validated targets; no per-pixel semantic protection. Normal strength requires existing source normal map or import in same layer. Material overrides apply after paint/finish and are not opacity blended. Existing UV/geometry limitations remain.
+- 2048px photos are device-dependent; high-resolution material bakes may be rejected by aggregate map budgets. Graphics cancellation is cooperative. CPU render triangle limits and bounded caches are heuristic safeguards; real phone performance may differ substantially. App process must remain alive. No actual A16 timings or GPU benchmark claimed; physical acceptance plan included.
+- The version-2 schema is retained. Extended `materialEdit` and `wearOnly` layers need current mobile engine or optional patched desktop v1.0.0; older engines may render them incorrectly. The compatibility patch provides engine support, not desktop UI editing. Preserve originals and export baked GLB for older applications. Debug APK signing continuity is not guaranteed.

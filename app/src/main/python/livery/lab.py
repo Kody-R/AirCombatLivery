@@ -3,6 +3,7 @@ import numpy as np
 from PIL import Image,ImageFilter,ImageDraw,ImageFont
 from .numeric import map_coordinates, cKDTree
 from .catalog import FAMILIES,FINISHES
+from .showcase import field as showcase_field, REVISED, ARTISTIC
 NEW_PATTERNS=sum(FAMILIES.values(),[])
 BLENDS=['Overlay','Intersection','Alternating','Accents','Nested','Multiply']
 LAB_DEFAULT={'secondary':'None','secondary_scale':55,'secondary_softness':0,'secondary_opacity':35,'secondary_colors':None,'secondary_weights':None,'blend':'Overlay','complexity':50,'secondary_complexity':50,'size_variation':0,'directional_stretch':100,'contrast':100,'desaturation':0,'field_applied':0,'weathering':0,'gradient':0,'low_visibility':0}
@@ -86,6 +87,7 @@ def generate_lab(size,s,legacy,imported=None):
     if max(size)>1536 and imported is None:
         reduced=tuple(max(1,round(x*1536/max(size))) for x in size);return generate_lab(reduced,s,legacy).resize(size,Image.Resampling.BILINEAR)
     def one(s,im=None):
+        if s['pattern'] in REVISED+ARTISTIC and im is None:return showcase_field(size,s)
         if s['pattern'] in NEW_PATTERNS and im is None:return field_pattern(size,s)
         ss=dict(s);ss['scale']=int(np.clip(ss['scale']*(1.2-ss['complexity']*.004),5,100))
         p=legacy(size,ss,im)

@@ -158,9 +158,14 @@ def bake(glb,layers,decode_image=lambda x:None,scene=None,progress=None):
     total=sum(len(inds) for _,inds in merged);done=0
     for (mat,inds),meshes in merged.items():
         progress("Preparing material group",5+int(80*done/total))
-        selected=[validated[i] for i in inds];last=selected[-1][1];finish=next((s['finish'] for _,s in reversed(selected) if s['finish']!='Original'),'Original');last={**last,'finish':finish};orig=original_image(glb,mat,last);size=orig.size;result=orig.copy();coords=coverage=normals=None;report={};decal_reports=[];material_edits=[];painted=False;pat=orig.convert('RGB');need_normals=any(l.get('mode')=='Triplanar' or l.get('decal') for l,_ in selected)
+        selected=[validated[i] for i in inds];last=selected[-1][1];finish=next((s['finish'] for _,s in reversed(selected) if s['finish']!='Original'),'Original');last={**last,'finish':finish};orig=original_image(glb,mat,last);size=orig.size;result=orig.copy();coords=coverage=normals=None;report={};decal_reports=[];material_edits=[];effect_edit=None;painted=False;pat=orig.convert('RGB');need_normals=any(l.get('mode')=='Triplanar' or l.get('decal') for l,_ in selected)
         for layer,s in selected:
             pct=5+int(80*done/total);progress('Baking '+str(layer.get('name','paint layer')),pct);done+=1
+            if layer.get('specialEffect') is not None:
+                from .effects import textures
+                if s['opacity']<=0:continue
+                if layer.get('mode','UV')!='UV' or layer.get('zone','All')!='All':raise ValueError('Effects require UV-space layers')
+                pat,em=textures(size,layer['specialEffect'],lambda:progress('Baking effect texture tiles',pct));colored=pat.convert('RGBA');colored.putalpha(result.getchannel('A'));result=Image.blend(result,colored,s['opacity']/100);painted=True;effect_edit=(layer['specialEffect'],em,s['opacity']/100);continue
             if layer.get('materialEdit') is not None:
                 opts=layer['materialEdit'];material_edits.append(opts)
                 if layer.get('imported') or layer.get('adjustment'):
@@ -219,6 +224,11 @@ def bake(glb,layers,decode_image=lambda x:None,scene=None,progress=None):
         if painted or finish!='Original':
             out,t,p=current.paint(mat,last,meshes,prepared=(result,pat));current=GLB(out)
         else:t,p=png(result),png(pat)
+        if effect_edit is not None:
+            from .effects import attach
+            pi=next(i for i,pr in enumerate(glb.doc['meshes'][meshes[0]]['primitives']) if pr.get('material')==mat)
+            target=current.doc['meshes'][meshes[0]]['primitives'][pi]['material']
+            progress('Encoding effect material and emissive map',5+int(80*done/total));out,_=attach(current,target,meshes,*effect_edit,checkpoint=lambda:progress('Encoding workshop maps',5+int(80*done/total)));current=GLB(out)
         if material_edits:
             from .graphics import edit_material
             # The original primitive index is stable even when a prior paint operation cloned its material.

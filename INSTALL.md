@@ -1,122 +1,54 @@
-# Build and install — Rebel Livery Studio Mobile v0.4.0
+# Install / update Rebel Livery Studio Mobile v0.7.0
 
-## Update an existing AirCombatLivery checkout from Termux
+This is source, not a precompiled APK. The existing `AirCombatLivery` GitHub repo can continue building ARM64. Preserve important `.livery` projects by exporting them first, especially before uninstalling any previous APK. GitHub debug signing keys can change; signature mismatch requires a compatible signing key or uninstall/reinstall (private data deleted).
 
-First export/share important `.livery` projects from the installed app. Keep the current APK until the update installs. The application ID remains `com.rebel.livery.mobile`, versionCode increases to 4. GitHub-hosted debug builds may be signed by different debug keys. If Android reports a signature mismatch, do not uninstall until you have exported your projects: uninstalling removes the private app library.
+## Termux update (existing repository)
 
-Download the v0.4.0 ZIP to Android Downloads. From Termux:
+Download `Rebel_Livery_Studio_Mobile_v0.7.0.zip` into Downloads. Use your existing clone (adjust directory only if you renamed it):
 
 ```bash
 cd ~/Rebel_Livery_Studio_Mobile_v0.1.0
 git status --short
 git pull --ff-only origin main
-unzip -q ~/storage/downloads/Rebel_Livery_Studio_Mobile_v0.4.0.zip -d ~/rebel-update-v040
-cp -a ~/rebel-update-v040/Rebel_Livery_Studio_Mobile_v0.4.0/. .
-git diff --stat
+```
+
+Proceed only if the working tree is clean and pull succeeds. Then:
+
+```bash
+unzip -q ~/storage/downloads/Rebel_Livery_Studio_Mobile_v0.7.0.zip -d ~/rebel-update-v070
+cp -a ~/rebel-update-v070/Rebel_Livery_Studio_Mobile_v0.7.0/. .
 git add -A
-git commit -m "Rebel Livery Studio Mobile v0.4.0"
+git commit -m "Rebel Livery Studio Mobile v0.7.0"
 git push origin main
 ```
 
-Run on a clean checkout; stop if pull fails or if you have uncommitted changes. This copies dotfiles, including the corrected workflow, without replacing `.git`. If the update folder already exists, use a new empty extraction directory. No `git init` or change of remote is necessary. Download the new APK from the successful Actions run. New workflow uses the runner SDK path from the verified v0.1.0 fix, not `setup-android@v3`.
+Open https://github.com/kody-r/AirCombatLivery/actions and select Build ARM64 Android APK. Download `Rebel-Livery-Studio-Mobile-v0.7.0-arm64-debug` after successful compilation, extract app-debug.apk, install with Android Files. App ID remains `com.rebel.livery.mobile`; versionCode 8. On initial clone use `git clone` or the original upload instructions in INSTALL_v0.4.1.md. Workflow retains `echo "/usr/local/lib/android/sdk/cmdline-tools/latest/bin" >> "$GITHUB_PATH"` (avoids obsolete SDK tools action). GitHub downloads build dependencies; app itself processes offline.
 
-## Material layers, graphics and desktop interchange
+## Local Android Studio build
 
-Projects remain version 2 `.livery` with the original embedded GLB and source checksum. v0.4.0 adds `materialEdit` alongside the v0.3.0 `wearOnly` extension. The optional desktop source patch in `desktop_compat/` now supports both. Older engines may incorrectly rebake these extended layers; use a baked GLB if exchanging with an unpatched desktop or older mobile version. The patch accepts the exact original desktop v1.0.0 engine or the exact v0.3.0 desktop patch with original backups. Do not overwrite your desktop source manually. Imported base-color and PBR maps are embedded in project layers. Photography presets and backgrounds live in the private app library, not inside `.livery` projects.
+JDK 17, Android SDK API 35/build-tools 35.0.0, Python 3.12, Gradle 8.9, AGP 8.7.3, Chaquopy 17.2.0. Extract inner project folder. Use Android Studio or `./gradlew :app:assembleDebug` (Windows `gradlew.bat :app:assembleDebug`). Wrapper bootstrap retrieves checksum-verified official JAR if missing; online access needed on first build. Default ARM64 ABI; optional x86_64 emulator via `-Pemulator`. NumPy/Pillow bundled with Python; default SciPy replacement remains. APK expected at `app/build/outputs/apk/debug/app-debug.apk`. See historical INSTALL for more troubleshooting details.
 
-Open **Photography** or **Materials** in the aircraft editing panel. Use **Game asset wizard** in Export for ZIP generation. Preview the current committed aircraft, not an uncommitted draft. CPU photography uses approximate diffuse shading; PBR maps are included in the GLB but not physically simulated by the CPU photographer. See README and the device checklist for limits.
+## New rendering controls
 
-## Recommended: GitHub Actions
+From Settings > Rendering Studio, choose a reflection environment, rotation, strength and exposure, then Save interface settings. Begin with Studio, .8, 0 degrees, 1.0, 30 FPS and 75% scale. Bloom and animated emissive preview are off by default. Bloom requires floating-point framebuffer support and is unavailable in low-memory or battery mode. Animation pauses in the background or under reduced motion. Diagnostics shows the selected/fallback path; if the GPU cannot support bloom, ordinary rendering still works. For photo output, Photography > Lighting and composition > Reflection studio lighting / Highlight glow uses a separate CPU approximation. Transparent PNGs never gain exterior glow. These settings do not change the actual GLB textures or project layers.
 
-The ZIP contains Android Studio source, not an APK. The most straightforward way to produce an APK is GitHub Actions.
+## Test on phone
 
-1. Extract the ZIP. Open the inner `Rebel_Livery_Studio_Mobile_v0.4.0` directory (the one containing `settings.gradle.kts`).
-2. Create a GitHub repository. Upload **all** files from that directory, including `.github/workflows/` and `gradle/wrapper/`. If using git from PowerShell:
+Enable airplane mode and import original GLB. Open Special Effects, select Neon Circuit, preview (does not save), then Add effect layer. Bake final, save GLB, compare source. Export Emissive map from Materials and generate collector ZIP from Photography. Try Mirror Gold, Mirror Silver and Oil Slick; inspect the final GLB in a renderer supporting the material extensions. Start Balanced or Lite. Record actual performance and Android/WebView versions. Follow docs/GALAXY_A16_TEST_PLAN.md. The new APK and native UI are not verified in the source build environment.
 
-   ```powershell
-   git init
-   git add .
-   git commit -m "Rebel Livery Studio Mobile v0.4.0"
-   git branch -M main
-   git remote add origin https://github.com/YOUR-USERNAME/YOUR-REPO.git
-   git push -u origin main
-   ```
+## Desktop patch
 
-3. In GitHub, go to Actions → Build ARM64 Android APK → Run workflow. Pushes to main/master also start the build. No repository secret is required for the debug APK.
-4. Once green, open the run summary and download **Rebel-Livery-Studio-Mobile-v0.4.0-arm64-debug** under Artifacts. Extract the downloaded artifact and copy `app-debug.apk` to the phone.
-5. Open it through Files. If Android requests permission to install unknown apps from Files, enable it for that app temporarily, then install. Android may display a warning for a debug-signed APK; only install the artifact you built from this source.
-6. Turn off Wi-Fi/mobile data to test true offline operation. The app starts an embedded local server automatically.
+With exact desktop v1.0.0 closed, run `py -3.12 desktop_compat\install_patch.py "C:\path\to\rebel_livery_studio_v1.0.0"`. The installer verifies checksums and keeps the original backups. Original v1.0.0 and prior supported engine patches can be upgraded. This adds bake support only; use baked GLBs in older versions. See desktop_compat/README.md.
 
-The CI also uploads the checksum-verified `gradle-wrapper.jar` separately. Place it in `gradle/wrapper/` if you want to commit the official binary to your repository. **The supplied ZIP contains wrapper scripts/properties and a verified bootstrap script, not the wrapper JAR** (network access was unavailable during artifact creation). On the first online build, bootstrap_wrapper.py downloads the exact official Gradle 8.9 wrapper JAR and checks its published SHA-256; the wrapper then downloads and verifies the Gradle distribution. Do not substitute an untrusted wrapper JAR.
+## Advanced Skin Workshop
 
-## Local Windows / Android Studio build
+1. Import a GLB, select eligible surfaces, and open **Effects → Advanced Skin Workshop** (expand the panel).
+2. Select a primary effect. Choose a relief, depth, frequency and blend. Select up to two optional secondary effects and set their individual weights. The secondary effects are blended sequentially (first, then second).
+3. For custom textures choose an image channel, then Import map. Use PNG/JPEG/WebP images up to 1024px and 2 MiB raw per file. Set emissive intensity above zero if an imported emissive map should glow. An imported normal map replaces the generated relief normal for that layer. Roughness and metallic maps use grayscale values; imported maps override that channel.
+4. Draw a white illumination mask on the black UV canvas, use Erase to remove selected glow, then tap **Use drawn mask**. Threshold and invert adjust the resulting mask; Import map can also load a mask. UV placement depends on model UVs, not 3D touch picking.
+5. Preview a draft before adding or editing the layer; final export uses the existing bake pipeline. Workshop normal and imported PBR maps are capped at 1024px, while base color/emissive maps respect the 512/1024/2048 mobile profiles. If a job exceeds budget, use Lite or Balanced.
+6. Enter a skin name, collection and rarity and tap Save collector skin. Load saved designs from the gallery. Export collection saves a `.rebel-skins.json` through the native Android picker. Import collection merges matching collection/name entries and replaces the matching saved design. These files contain settings and embedded map data, not source aircraft. Import only trusted files. Existing effect presets are available separately.
+7. Photography Studio → Card layout → Collection rarity generates a rarity-colored card for the current baked model. If multiple active materials have different collection tags, the first tagged material by index determines the card. Export the normal and emissive maps using the existing Materials/asset package wizard.
+8. Settings → Rendering Studio: enable animated emissive preview and select Pulse, Plasma, Circuit, Spectrum or Lava. Set speed, direction and intensity. Animation modulates the emissive regions in the viewport; it does not move geometry or export animated textures. Android system power saver, app battery saver, low memory and reduced-motion policy suspend aircraft animation. Animated sphere preview remains a simple pulse.
 
-- JDK 17 (Android Studio's embedded JDK may work if it is version 17; set JAVA_HOME accordingly).
-- Python 3.12 on PATH (`py -3.12 --version`).
-- Android Studio with Android SDK Platform 35 and Build Tools 35.0.0.
-- Internet for first build; several native Python dependencies are downloaded by Gradle.
-
-Open PowerShell in the project directory:
-
-```powershell
-py -3.12 scripts\bootstrap_wrapper.py
-.\gradlew.bat --version
-.\gradlew.bat :app:assembleDebug
-```
-
-Open this same project directory in Android Studio and Sync Project with Gradle Files. The expected APK is `app\build\outputs\apk\debug\app-debug.apk`.
-
-For Linux, use `chmod +x gradlew`, then `./gradlew :app:assembleDebug`.
-
-If Gradle cannot locate Python, make sure the Python 3.12 executable is on PATH. Chaquopy requires a matching host Python major/minor version. The root build selects AGP 8.7.3, Kotlin 2.0.21, Gradle 8.9, Chaquopy 17.2.0, Android API 24 minimum and target/compile SDK 35. Dependencies are NumPy 1.26.2 and Pillow 11.0.0. SciPy fallback is built in; do not add an incompatible SciPy requirement.
-
-## Test on Galaxy A16
-
-1. Verify device ABI with `adb shell getprop ro.product.cpu.abilist`; this release is ARM64-only by default. Update Android System WebView before testing. API 24 is the declared minimum; current WebView is required for modern JavaScript and WebGL2.
-2. Optional USB install: `adb install -r app/build/outputs/apk/debug/app-debug.apk`. Enable Developer Options and USB Debugging first. Keep a copy of existing project files outside app storage.
-3. Start in Balanced (1024px) if offered, otherwise Lite (512px). Performance (2048px) is only offered with enough detected memory. The selected profile can be temporarily clamped at bake time.
-4. Import a small GLB, verify one-finger orbit, two-finger zoom and pan, rotate the sample, switch lighting, choose a pattern and custom colors. Select surfaces, bake, inspect cockpit/landing gear, save and reopen the exported GLB in a desktop viewer.
-5. Test cancel during baking, rotate the phone, reopen the app, import a desktop `.livery`, save and reopen a project, and share a GLB. See `docs/GALAXY_A16_TEST_PLAN.md` for the acceptance checklist.
-
-### Storage and performance
-
-App data lives in private `filesDir/studio`. Committed project revisions persist until you clear app data or uninstall. A bake result is session-only; save/export it to a location outside the app to keep it. Original imported files are read-only. App backgrounding may allow Android to kill the process, so keep the app open for exports. Exports have cooperative cancellation checkpoints; a long native calculation might not interrupt immediately. Memory caps are conservative heuristics, not a guarantee against low-memory kills.
-
-The default debug keystore is ephemeral on GitHub-hosted runners. A future build may have a different signing certificate; if Android rejects an upgrade due to signature mismatch, **export all important .livery projects before uninstalling**. For routine upgrades, use a consistent private signing key and securely configure signing outside the repository. The source does not include release signing credentials.
-
-## Tests
-
-Host regression tests (including desktop engine compatibility):
-
-```powershell
-py -3.12 -m pip install -r requirements-test.txt
-$env:REBEL_NUMPY_ONLY='1'
-$env:F22_TEST_GLB='C:\path\to\your\original\f-22.glb'
-py -3.12 -m pytest -q
-```
-
-The external F-22 fixture is optional; real-model tests skip if absent. The model is not redistributed in the source ZIP. Node.js is required by the inherited sample-renderer test. The Android build workflow runs the tests with the NumPy fallback; its host test dependencies include SciPy only to compare outputs and test inherited behavior.
-
-Optional Chromium test (requires Playwright and a Chromium installation):
-
-```powershell
-py -3.12 -m pip install playwright
-py -3.12 -m playwright install chromium
-py -3.12 tests\mobile_browser_smoke.py
-```
-
-Optional on-device instrumentation (ARM64 device connected):
-
-```powershell
-.\gradlew.bat :app:connectedDebugAndroidTest
-```
-
-For an x86_64 Android emulator build use `-Pemulator`, or manually run **Android emulator runtime smoke** in GitHub Actions. Emulator smoke does not replace physical ARM64/A16 testing. The runtime test starts embedded Python, checks authentication, and verifies the WebView home screen initializes. It also imports a bundled synthetic test GLB, applies a material layer, renders a PNG and checks source preservation.
-
-## Troubleshooting
-
-- Engine startup fails: inspect `adb logcat` for Python or native-library errors; verify ARM64 ABI and compatible wheel support. Some 16 KiB-page devices may require rebuilt native wheels; the public CPython 3.12 wheels have not been validated here on such devices.
-- `Private application session required`: restart the app and check WebView cookie behavior. Do not expose the local server to the network.
-- No GPU preview: try an updated WebView; CPU fallback may be slow. The bake engine does not require WebGL.
-- Bake fails or Android kills the process: use Lite and a smaller GLB, close memory-heavy apps, reopen saved revisions. Imported originals are not modified.
-- UV overlap or incorrect markings: disable markings, use UV projection or repair UVs in desktop Rebel Livery Studio. Confirm nose direction manually.
+Back up collector collections separately from `.livery` files. Uninstalling the app deletes both from private storage. APK build and native transfer still require verification on Android.

@@ -9,6 +9,7 @@ import android.content.ClipData
 import android.graphics.Color
 import android.net.Uri
 import android.os.Bundle
+import android.os.PowerManager
 import android.view.View
 import android.view.WindowInsets
 import android.webkit.*
@@ -32,7 +33,7 @@ internal object EngineHost {
     @Volatile private var session: Session? = null
     @Synchronized fun start(context: Context): Session {
         session?.let { return it }
-        val web = File(context.filesDir, "web-0.4.0").apply { mkdirs() }
+        val web = File(context.filesDir, "web-0.7.0").apply { mkdirs() }
         listOf("index.html", "mobile.js", "mobile.css", "viewer.js", "camo-sample.js").forEach { name ->
             context.assets.open("web/$name").use { source -> File(web, name).outputStream().use { source.copyTo(it) } }
         }
@@ -48,6 +49,7 @@ internal object EngineHost {
         return JSONObject().put("totalMiB",info.totalMem / 1048576).put("availableMiB",info.availMem / 1048576)
             .put("lowRam",am.isLowRamDevice).put("memoryClassMiB",am.memoryClass).put("device",android.os.Build.MODEL)
             .put("android",android.os.Build.VERSION.SDK_INT)
+            .put("powerSave",(context.getSystemService(Context.POWER_SERVICE) as PowerManager).isPowerSaveMode)
     }
 }
 
@@ -139,8 +141,8 @@ class MainActivity : Activity() {
                 else 0 }
         }
         @JavascriptInterface fun transfer(kind:String,id:String,name:String,share:Boolean) {
-            if(kind !in listOf("job","project","png","zip") || !id.matches(Regex("[0-9a-f]{32}")))return
-            val suffix=when(kind){"job"->".glb";"project"->".livery";"png"->".png";else->".zip"}
+            if(kind !in listOf("job","project","png","zip","collection") || !id.matches(Regex("[0-9a-f]{32}")))return
+            val suffix=when(kind){"job"->".glb";"project"->".livery";"png"->".png";"collection"->".rebel-skins.json";else->".zip"}
             val safe=name.removeSuffix(suffix).replace(Regex("[^A-Za-z0-9 _.-]"),"_").trim('.',' ').take(90).ifEmpty { "aircraft" }+suffix
             runOnUiThread { if(!isDestroyed)prepareTransfer(kind,id,safe,share) }
         }
@@ -148,7 +150,7 @@ class MainActivity : Activity() {
     private fun prepareTransfer(kind:String,id:String,name:String,share:Boolean) {
         if(transferBusy){toast("Finish the current save first");return}
         val s=session ?: return;transferBusy=true;status("Preparing export…")
-        val mime=when(kind){"job"->"model/gltf-binary";"project"->"application/json";"png"->"image/png";else->"application/zip"}
+        val mime=when(kind){"job"->"model/gltf-binary";"project","collection"->"application/json";"png"->"image/png";else->"application/zip"}
         val route=if(kind=="png"||kind=="zip")"asset" else kind
         io.execute {
             var result:File?=null

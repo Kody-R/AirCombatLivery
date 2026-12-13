@@ -20,14 +20,14 @@ export function hitSample(shape,o,d){
  return Number.isFinite(t)?{t,p,n,uv}:null;
 }
 const lights={Studio:[[-.65,.85,1],.34,.77,[1,.98,.94]],Daylight:[[.65,1,.8],.43,.74,[1,.99,.93]],Overcast:[[0,1,1],.72,.31,[.94,.98,1]],'Raking light':[[-1,.15,.27],.23,.91,[1,.98,.94]],Dusk:[[.85,.45,.25],.29,.68,[1,.84,.66]],Unlit:[[0,0,1],1,0,[1,1,1]]};
-const finishes={Original:.76,Matte:.95,Gloss:.22,'Ultra Matte':1,'Military Matte':.92,Satin:.65,'Semi-Gloss':.38,'Metallic Gray':.5,Ceramic:.72,Polymer:.85,'Carbon Composite':.72,'Distressed Matte':.95,'Oxidized Metal':.9,'Factory Fresh':.55,'Sun Bleached':.95};
+const finishes={Original:.76,Matte:.95,Gloss:.22,'Ultra Matte':1,'Military Matte':.92,Satin:.65,'Semi-Gloss':.38,'Metallic Gray':.5,Ceramic:.72,Polymer:.85,'Carbon Composite':.72,'Distressed Matte':.95,'Oxidized Metal':.9,'Factory Fresh':.55,'Sun Bleached':.95,'Polished Plating':.10,'Brushed Plating':.32,'Satin Plating':.48};
 export function renderSample(texture,w,h,{shape='Sphere',light='Studio',yaw=.1,pitch=-.2,finish='Original',opacity=100}={}){
- const out=new Uint8ClampedArray(w*h*4),[world,ambient,direct,tint]=lights[light]||lights.Studio,L=rotate(norm(world),yaw,pitch),V=rotate([0,0,1],yaw,pitch),H=norm(L.map((x,i)=>x+V[i])),d=V.map(x=>-x),r=finishes[finish]??.76,metal=finish==='Metallic Gray'?.55:finish==='Oxidized Metal'?.35:.04,alpha=clamp(opacity/100),scale=Math.min(w,h)/2.65;
+ const out=new Uint8ClampedArray(w*h*4),[world,ambient,direct,tint]=lights[light]||lights.Studio,L=rotate(norm(world),yaw,pitch),V=rotate([0,0,1],yaw,pitch),H=norm(L.map((x,i)=>x+V[i])),d=V.map(x=>-x),r=finishes[finish]??.76,plated=finish.endsWith('Plating'),metal=plated?1:finish==='Metallic Gray'?.55:finish==='Oxidized Metal'?.35:.04,alpha=clamp(opacity/100),scale=Math.min(w,h)/2.65;
  for(let y=0;y<h;y++)for(let x=0;x<w;x++){
   const i=(y*w+x)*4,px=(x-w/2)/scale,py=(h/2-y)/scale,o=rotate([px,py,4],yaw,pitch),hit=hitSample(shape,o,d);
   if(!hit)continue;
   const [u,v]=hit.uv,tx=Math.min(texture.width-1,Math.max(0,Math.floor(u*texture.width))),ty=Math.min(texture.height-1,Math.max(0,Math.floor(v*texture.height))),j=(ty*texture.width+tx)*4,n=hit.n,nd=Math.max(0,dot(n,L)),spec=light==='Unlit'?0:Math.pow(Math.max(0,dot(n,H)),4+Math.pow(1-r,2)*150)*(.035+(1-r)*.5+metal*.1)*direct,shade=ambient+direct*nd;
-  for(let c=0;c<3;c++){let base=texture.data[j+c]*alpha+144*(1-alpha);out[i+c]=clamp(base*shade*tint[c]+255*spec,0,255)}out[i+3]=255;
+  for(let c=0;c<3;c++){let base=texture.data[j+c]*alpha+144*(1-alpha);out[i+c]=clamp(plated&&light!=='Unlit'?base*(.24+.48*nd+.45*Math.pow(Math.max(0,dot(n,H)),2+6*r)+.35*spec)*tint[c]:base*shade*tint[c]+255*spec,0,255)}out[i+3]=255;
  }
  return out;
 }

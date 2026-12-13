@@ -29,16 +29,21 @@ class EngineSmokeTest {
         }
         assertEquals(403,fetch("api/config",false).first)
         val config=JSONObject(fetch("api/config",true).second)
-        assertEquals("0.4.0",config.getString("mobileVersion"))
+        assertEquals("0.7.0",config.getString("mobileVersion"))
         val library=JSONObject(fetch("api/library",true).second)
         assertTrue(library.getJSONObject("preferences").has("fps"))
-        assertEquals(52,config.getJSONArray("patterns").length())
-        assertEquals(50,config.getJSONObject("palettes").length())
-        assertEquals(20,config.getJSONObject("signatures").length())
+        assertTrue(library.getJSONObject("preferences").has("environmentStrength"))
+        assertTrue(library.getJSONObject("preferences").has("bloom"))
+        assertEquals(68,config.getJSONArray("patterns").length())
+        assertEquals(78,config.getJSONObject("palettes").length())
+        assertEquals(50,config.getJSONObject("signatures").length())
         assertEquals(39,config.getJSONArray("markings").length())
         assertEquals(6,config.getJSONObject("wearPresets").length())
         assertEquals(7,config.getJSONArray("photoViews").length())
-        assertEquals(4,config.getJSONArray("materialMaps").length())
+        assertEquals(5,config.getJSONArray("materialMaps").length())
+        assertEquals(30,config.getJSONObject("effectPresets").length())
+        assertEquals(11,config.getJSONArray("workshopReliefs").length())
+        assertEquals(6,config.getJSONArray("workshopRarities").length())
         assertTrue(JSONObject(fetch("api/graphics/library",true).second).has("exports"))
         assertTrue(JSONObject(fetch("api/artwork",true).second).has("packages"))
         val preview=URL(session.url+"api/marking/preview").openConnection() as HttpURLConnection
@@ -63,7 +68,7 @@ class EngineSmokeTest {
             var editorReady=false
             instrumentation.runOnMainSync {
                 fun locate(v:android.view.View):WebView? {if(v is WebView)return v;if(v is ViewGroup)for(i in 0 until v.childCount)locate(v.getChildAt(i))?.let{return it};return null}
-                locate(activity.window.decorView)?.evaluateJavascript("['layerDialog','draftAircraft','paletteGallery','savePrefs','undoBtn','markingStudio','weatherStudio','tapPlacement','markGallery','wearSliders','photoStudio','materialStudio','assetWizard','generateAsset','materialCommit','backgroundFile'].every(id=>!!document.getElementById(id))") { editorReady=it=="true";controls.countDown() } ?: controls.countDown()
+                locate(activity.window.decorView)?.evaluateJavascript("['layerDialog','draftAircraft','paletteGallery','savePrefs','undoBtn','markingStudio','weatherStudio','tapPlacement','markGallery','wearSliders','photoStudio','materialStudio','assetWizard','generateAsset','materialCommit','backgroundFile','effectsStudio','effectGallery','effectCommit','renderEnvironment','renderBloom','renderAnimate','photoStudioLighting','photoBloom','workshopPanel','wsMaskCanvas','wsGallery','renderAnimationMode'].every(id=>!!document.getElementById(id))") { editorReady=it=="true";controls.countDown() } ?: controls.countDown()
             }
             assertTrue(controls.await(10,TimeUnit.SECONDS))
             assertTrue("Mobile editor controls should exist",editorReady)
@@ -84,7 +89,11 @@ class EngineSmokeTest {
         val sha=imported.getString("sha256")
         val layer=JSONObject("""{"sha256":"$sha","chosen":[[0,0]],"options":{"roughness":0.4,"metallic":0.2}}""")
         val edited=jsonReq("api/material/add",layer);assertTrue(edited.getJSONArray("layers").length()>0)
-        val photo=jsonReq("api/graphics/submit",JSONObject("""{"sha256":"$sha","kind":"photo","source":"current","size":256,"view":"top"}"""))
+        val effect=jsonReq("api/effects/add",JSONObject("""{"sha256":"$sha","chosen":[[0,0]],"effect":{"preset":"Neon Circuit","workshop":{"relief":"Carbon fiber","rarity":"Epic","collection":"Test"}}}"""))
+        assertTrue(effect.getJSONArray("layers").getJSONObject(effect.getJSONArray("layers").length()-1).has("specialEffect"))
+        val sample=req("api/effects/preview", """{"effect":{"preset":"Mirror Gold"},"size":128,"shape":"sphere"}""".toByteArray())
+        assertArrayEquals(byteArrayOf(137.toByte(),80,78,71),sample.copyOfRange(0,4))
+        val photo=jsonReq("api/graphics/submit",JSONObject("""{"sha256":"$sha","kind":"photo","source":"current","size":256,"view":"top","studioLighting":true,"photoBloom":0.4}"""))
         val id=photo.getString("id");val deadline=System.currentTimeMillis()+120000
         var finished=false
         while(System.currentTimeMillis()<deadline&&!finished){

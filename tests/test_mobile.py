@@ -12,7 +12,7 @@ from mobile_server import MobileServer, device_cap, project_decode, limited_laye
 ROOT=Path(__file__).resolve().parents[1]
 
 def test_catalog_counts():
-    assert (len(PATTERNS),len(PALETTES),len(SIGNATURES),len(FINISHES))==(52,50,20,12)
+    assert (len(PATTERNS),len(PALETTES),len(SIGNATURES),len(FINISHES))==(68,78,50,15)
 
 def test_device_caps():
     assert device_cap(4096,2000)==1024
@@ -65,7 +65,7 @@ def test_auth_and_assets(server):
     with pytest.raises(urllib.error.HTTPError) as e:c.req('/api/state',headers={'Origin':'https://evil.example'})
     assert e.value.code==403
     assert b'Camouflage Designer' in c.req('/')
-    assert len(c.req('/api/config')['patterns'])==52
+    assert len(c.req('/api/config')['patterns'])==68
     im=Image.open(io.BytesIO(c.req('/api/pattern',{'settings':{'pattern':'Digital'},'size':128})));assert im.size==(128,128)
 
 def test_profile_limits(server):

@@ -1,0 +1,12479 @@
+{
+  "palette_pairs_mean_delta_e76": [
+    [
+      1.1,
+      "Stealth",
+      "Blackout"
+    ],
+    [
+      2.42,
+      "Alpine Stone",
+      "Concrete"
+    ],
+    [
+      2.66,
+      "Urban Night",
+      "Gunmetal"
+    ],
+    [
+      3.41,
+      "North Atlantic",
+      "Slate"
+    ],
+    [
+      3.65,
+      "Blackout",
+      "Graphite"
+    ],
+    [
+      3.69,
+      "Blackout",
+      "Obsidian"
+    ],
+    [
+      3.71,
+      "Stealth",
+      "Graphite"
+    ],
+    [
+      3.76,
+      "Pine Forest",
+      "Swamp"
+    ],
+    [
+      3.84,
+      "Stealth",
+      "Obsidian"
+    ],
+    [
+      3.99,
+      "Industrial Ash",
+      "Urban Ruin"
+    ],
+    [
+      4.12,
+      "Glacier",
+      "Ice Storm"
+    ],
+    [
+      4.13,
+      "Low visibility",
+      "Silver Shadow"
+    ],
+    [
+      4.3,
+      "North Atlantic",
+      "Steelworks"
+    ],
+    [
+      4.31,
+      "Polar Night",
+      "Storm Front"
+    ],
+    [
+      4.49,
+      "Desert",
+      "Sahara"
+    ],
+    [
+      4.77,
+      "Urban Night",
+      "Graphite"
+    ],
+    [
+      4.77,
+      "Woodland",
+      "Pine Forest"
+    ],
+    [
+      4.78,
+      "Steelworks",
+      "Slate"
+    ],
+    [
+      4.82,
+      "Phantom",
+      "Silver Shadow"
+    ],
+    [
+      5.05,
+      "Concrete",
+      "Titanium"
+    ],
+    [
+      5.31,
+      "Polar Night",
+      "Deep Ocean"
+    ],
+    [
+      5.32,
+      "Deep Ocean",
+      "Pacific"
+    ],
+    [
+      5.5,
+      "Polar Night",
+      "Steelworks"
+    ],
+    [
+      5.51,
+      "Alpine Stone",
+      "Titanium"
+    ],
+    [
+      5.58,
+      "Slate",
+      "Gunmetal"
+    ],
+    [
+      5.77,
+      "Carrier Gray",
+      "Silver Shadow"
+    ],
+    [
+      5.84,
+      "Carrier Gray",
+      "Storm Front"
+    ],
+    [
+      5.86,
+      "Desert Night",
+      "Swamp"
+    ],
+    [
+      5.86,
+      "Pacific",
+      "Blue Aggressor"
+    ],
+    [
+      5.86,
+      "Storm Front",
+      "Steelworks"
+    ],
+    [
+      5.93,
+      "Arctic",
+      "Arctic Ghost"
+    ],
+    [
+      6.09,
+      "Winter Forest",
+      "Alpine Stone"
+    ],
+    [
+      6.16,
+      "Graphite",
+      "Gunmetal"
+    ],
+    [
+      6.2,
+      "Boreal",
+      "Dark Olive"
+    ],
+    [
+      6.26,
+      "Woodland",
+      "Swamp"
+    ],
+    [
+      6.38,
+      "Polar Night",
+      "Pacific"
+    ],
+    [
+      6.45,
+      "Burnt Sand",
+      "Autumn Forest"
+    ],
+    [
+      6.49,
+      "Ice Storm",
+      "High Altitude"
+    ],
+    [
+      6.52,
+      "Pacific",
+      "Storm Front"
+    ],
+    [
+      6.58,
+      "Polar Night",
+      "North Atlantic"
+    ],
+    [
+      6.65,
+      "Desert Night",
+      "Urban Ruin"
+    ],
+    [
+      6.73,
+      "Aggressor",
+      "Ice Storm"
+    ],
+    [
+      6.95,
+      "Boreal",
+      "Urban Ruin"
+    ],
+    [
+      6.96,
+      "Boreal",
+      "Industrial Ash"
+    ],
+    [
+      7.01,
+      "Winter Forest",
+      "Concrete"
+    ],
+    [
+      7.05,
+      "Obsidian",
+      "Graphite"
+    ],
+    [
+      7.06,
+      "Deep Ocean",
+      "North Atlantic"
+    ],
+    [
+      7.07,
+      "Oceanic",
+      "Deep Ocean"
+    ],
+    [
+      7.18,
+      "Low visibility",
+      "High Altitude"
+    ],
+    [
+      7.2,
+      "Polar Night",
+      "Slate"
+    ],
+    [
+      7.21,
+      "Alpine Stone",
+      "Urban Ruin"
+    ],
+    [
+      7.28,
+      "Deep Ocean",
+      "Storm Front"
+    ],
+    [
+      7.33,
+      "Desert Night",
+      "Dry Grassland"
+    ],
+    [
+      7.37,
+      "Carrier Gray",
+      "Concrete"
+    ],
+    [
+      7.41,
+      "North Atlantic",
+      "Gunmetal"
+    ],
+    [
+      7.51,
+      "Urban Night",
+      "Slate"
+    ],
+    [
+      7.53,
+      "Desert Night",
+      "Dark Olive"
+    ],
+    [
+      7.54,
+      "Swamp",
+      "Dark Olive"
+    ],
+    [
+      7.54,
+      "Urban Night",
+      "Blackout"
+    ],
+    [
+      7.59,
+      "Vietnam SEA",
+      "Desert Night"
+    ],
+    [
+      7.62,
+      "Desert Night",
+      "Boreal"
+    ],
+    [
+      7.64,
+      "Stealth",
+      "Urban Night"
+    ],
+    [
+      7.68,
+      "Obsidian",
+      "Midnight Blue"
+    ],
+    [
+      7.74,
+      "Arctic Ghost",
+      "Ice Storm"
+    ],
+    [
+      7.74,
+      "Silver Shadow",
+      "Titanium"
+    ],
+    [
+      7.78,
+      "Blackout",
+      "Midnight Blue"
+    ],
+    [
+      7.82,
+      "Arctic Ghost",
+      "Glacier"
+    ],
+    [
+      7.82,
+      "Vietnam SEA",
+      "Dry Grassland"
+    ],
+    [
+      7.93,
+      "Desert Night",
+      "Pine Forest"
+    ],
+    [
+      7.95,
+      "Pine Forest",
+      "Dark Olive"
+    ],
+    [
+      7.97,
+      "Low visibility",
+      "Phantom"
+    ],
+    [
+      8.13,
+      "Industrial Ash",
+      "Dark Olive"
+    ],
+    [
+      8.14,
+      "Carrier Gray",
+      "Phantom"
+    ],
+    [
+      8.14,
+      "Swamp",
+      "Dry Grassland"
+    ],
+    [
+      8.15,
+      "North Atlantic",
+      "Storm Front"
+    ],
+    [
+      8.22,
+      "Pine Forest",
+      "Deep Jungle"
+    ],
+    [
+      8.3,
+      "Red Canyon",
+      "Burnt Sand"
+    ],
+    [
+      8.32,
+      "Stealth",
+      "Midnight Blue"
+    ],
+    [
+      8.33,
+      "Deep Ocean",
+      "Blue Aggressor"
+    ],
+    [
+      8.33,
+      "Pacific",
+      "Carrier Gray"
+    ],
+    [
+      8.42,
+      "Glacier",
+      "High Altitude"
+    ],
+    [
+      8.43,
+      "Urban Ruin",
+      "Dark Olive"
+    ],
+    [
+      8.44,
+      "Deep Ocean",
+      "Steelworks"
+    ],
+    [
+      8.46,
+      "Concrete",
+      "Urban Ruin"
+    ],
+    [
+      8.46,
+      "Storm Front",
+      "Slate"
+    ],
+    [
+      8.47,
+      "Industrial Ash",
+      "Steelworks"
+    ],
+    [
+      8.48,
+      "Alpine Stone",
+      "Industrial Ash"
+    ],
+    [
+      8.49,
+      "Steelworks",
+      "Gunmetal"
+    ],
+    [
+      8.6,
+      "Oceanic",
+      "Polar Night"
+    ],
+    [
+      8.62,
+      "Deep Jungle",
+      "Swamp"
+    ],
+    [
+      8.67,
+      "Woodland",
+      "Deep Jungle"
+    ],
+    [
+      8.74,
+      "Carrier Gray",
+      "Titanium"
+    ],
+    [
+      8.89,
+      "Phantom",
+      "Titanium"
+    ],
+    [
+      8.9,
+      "Deep Ocean",
+      "Slate"
+    ],
+    [
+      8.92,
+      "Low visibility",
+      "Arctic Ghost"
+    ],
+    [
+      8.99,
+      "Graphite",
+      "Midnight Blue"
+    ],
+    [
+      8.99,
+      "Low visibility",
+      "Ice Storm"
+    ],
+    [
+      9.03,
+      "Graphite",
+      "Black Copper"
+    ],
+    [
+      9.04,
+      "Urban Night",
+      "Midnight Blue"
+    ],
+    [
+      9.07,
+      "Vietnam SEA",
+      "Swamp"
+    ],
+    [
+      9.15,
+      "Concrete",
+      "Industrial Ash"
+    ],
+    [
+      9.22,
+      "Desert Night",
+      "Industrial Ash"
+    ],
+    [
+      9.23,
+      "Autumn Forest",
+      "Dry Grassland"
+    ],
+    [
+      9.31,
+      "Blackout",
+      "Gunmetal"
+    ],
+    [
+      9.36,
+      "Red Canyon",
+      "Autumn Forest"
+    ],
+    [
+      9.39,
+      "High Altitude",
+      "Silver Shadow"
+    ],
+    [
+      9.43,
+      "Aggressor",
+      "Arctic Ghost"
+    ],
+    [
+      9.43,
+      "Stealth",
+      "Gunmetal"
+    ],
+    [
+      9.45,
+      "Oceanic",
+      "North Atlantic"
+    ],
+    [
+      9.49,
+      "Stealth",
+      "Black Copper"
+    ],
+    [
+      9.53,
+      "Low visibility",
+      "Glacier"
+    ],
+    [
+      9.53,
+      "North Atlantic",
+      "Urban Night"
+    ],
+    [
+      9.56,
+      "Arctic",
+      "Aggressor"
+    ],
+    [
+      9.58,
+      "Alpine Stone",
+      "Carrier Gray"
+    ],
+    [
+      9.62,
+      "Low visibility",
+      "Carrier Gray"
+    ],
+    [
+      9.62,
+      "Storm Front",
+      "Blue Aggressor"
+    ],
+    [
+      9.64,
+      "Pacific",
+      "Steelworks"
+    ],
+    [
+      9.66,
+      "Pacific",
+      "North Atlantic"
+    ],
+    [
+      9.67,
+      "Ice Storm",
+      "Silver Shadow"
+    ],
+    [
+      9.71,
+      "Aggressor",
+      "Glacier"
+    ],
+    [
+      9.83,
+      "Concrete",
+      "Silver Shadow"
+    ],
+    [
+      9.88,
+      "Polar Night",
+      "Carrier Gray"
+    ],
+    [
+      9.91,
+      "Blackout",
+      "Black Copper"
+    ],
+    [
+      9.95,
+      "Carrier Gray",
+      "Blue Aggressor"
+    ],
+    [
+      9.95,
+      "Low visibility",
+      "Titanium"
+    ],
+    [
+      9.96,
+      "Glacier",
+      "Silver Shadow"
+    ],
+    [
+      10.02,
+      "Sahara",
+      "Burnt Sand"
+    ],
+    [
+      10.04,
+      "Storm Front",
+      "Concrete"
+    ],
+    [
+      10.05,
+      "Polar Night",
+      "Blue Aggressor"
+    ],
+    [
+      10.06,
+      "Arctic",
+      "Carrier Gray"
+    ],
+    [
+      10.15,
+      "Industrial Ash",
+      "Slate"
+    ],
+    [
+      10.26,
+      "Outback",
+      "Autumn Forest"
+    ],
+    [
+      10.27,
+      "Arctic",
+      "Ice Storm"
+    ],
+    [
+      10.28,
+      "Midnight Blue",
+      "Gunmetal"
+    ],
+    [
+      10.28,
+      "Urban Night",
+      "Obsidian"
+    ],
+    [
+      10.29,
+      "Arctic",
+      "Glacier"
+    ],
+    [
+      10.31,
+      "Burnt Sand",
+      "Dry Grassland"
+    ],
+    [
+      10.32,
+      "Vietnam SEA",
+      "Pine Forest"
+    ],
+    [
+      10.38,
+      "Storm Front",
+      "Phantom"
+    ],
+    [
+      10.42,
+      "Carrier Gray",
+      "Steelworks"
+    ],
+    [
+      10.49,
+      "Winter Forest",
+      "Titanium"
+    ],
+    [
+      10.53,
+      "Desert Night",
+      "Alpine Stone"
+    ],
+    [
+      10.6,
+      "Dust Devil",
+      "Titanium"
+    ],
+    [
+      10.62,
+      "Arctic Ghost",
+      "Silver Shadow"
+    ],
+    [
+      10.63,
+      "Urban Night",
+      "Steelworks"
+    ],
+    [
+      10.68,
+      "Deep Jungle",
+      "Dark Olive"
+    ],
+    [
+      10.72,
+      "Boreal",
+      "Alpine Stone"
+    ],
+    [
+      10.73,
+      "Oceanic",
+      "Slate"
+    ],
+    [
+      10.73,
+      "Woodland",
+      "Desert Night"
+    ],
+    [
+      10.94,
+      "Swamp",
+      "Boreal"
+    ],
+    [
+      11.0,
+      "Pine Forest",
+      "Dry Grassland"
+    ],
+    [
+      11.01,
+      "Aggressor",
+      "High Altitude"
+    ],
+    [
+      11.03,
+      "Woodland",
+      "Dark Olive"
+    ],
+    [
+      11.05,
+      "Sahara",
+      "Outback"
+    ],
+    [
+      11.09,
+      "Swamp",
+      "Urban Ruin"
+    ],
+    [
+      11.12,
+      "Oceanic",
+      "Pacific"
+    ],
+    [
+      11.14,
+      "Storm Front",
+      "Silver Shadow"
+    ],
+    [
+      11.16,
+      "North Atlantic",
+      "Industrial Ash"
+    ],
+    [
+      11.17,
+      "Steelworks",
+      "Urban Ruin"
+    ],
+    [
+      11.2,
+      "Concrete",
+      "Steelworks"
+    ],
+    [
+      11.24,
+      "Arctic Ghost",
+      "Carrier Gray"
+    ],
+    [
+      11.27,
+      "Urban Ruin",
+      "Titanium"
+    ],
+    [
+      11.29,
+      "Aggressor",
+      "Blue Aggressor"
+    ],
+    [
+      11.33,
+      "Desert",
+      "Burnt Sand"
+    ],
+    [
+      11.33,
+      "Pine Forest",
+      "Boreal"
+    ],
+    [
+      11.35,
+      "Boreal",
+      "Steelworks"
+    ],
+    [
+      11.43,
+      "Ice Storm",
+      "Carrier Gray"
+    ],
+    [
+      11.46,
+      "Aggressor",
+      "Low visibility"
+    ],
+    [
+      11.46,
+      "Deep Ocean",
+      "Carrier Gray"
+    ],
+    [
+      11.46,
+      "Slate",
+      "Graphite"
+    ],
+    [
+      11.46,
+      "Winter Forest",
+      "Urban Ruin"
+    ],
+    [
+      11.51,
+      "Oceanic",
+      "Steelworks"
+    ],
+    [
+      11.54,
+      "Aggressor",
+      "Carrier Gray"
+    ],
+    [
+      11.55,
+      "Industrial Ash",
+      "Gunmetal"
+    ],
+    [
+      11.55,
+      "Polar Night",
+      "Gunmetal"
+    ],
+    [
+      11.56,
+      "Arctic",
+      "Winter Forest"
+    ],
+    [
+      11.57,
+      "Pacific",
+      "Slate"
+    ],
+    [
+      11.65,
+      "Desert Night",
+      "Deep Jungle"
+    ],
+    [
+      11.69,
+      "Concrete",
+      "Phantom"
+    ],
+    [
+      11.8,
+      "Alpine Stone",
+      "Storm Front"
+    ],
+    [
+      11.82,
+      "Arctic Ghost",
+      "High Altitude"
+    ],
+    [
+      11.83,
+      "Storm Front",
+      "Industrial Ash"
+    ],
+    [
+      11.84,
+      "Pine Forest",
+      "Urban Ruin"
+    ],
+    [
+      11.9,
+      "Alpine Stone",
+      "Silver Shadow"
+    ],
+    [
+      11.92,
+      "Arctic",
+      "Concrete"
+    ],
+    [
+      12.01,
+      "Alpine Stone",
+      "Steelworks"
+    ],
+    [
+      12.08,
+      "Outback",
+      "Burnt Sand"
+    ],
+    [
+      12.11,
+      "Industrial Ash",
+      "Titanium"
+    ],
+    [
+      12.12,
+      "Boreal",
+      "Concrete"
+    ],
+    [
+      12.19,
+      "Obsidian",
+      "Black Copper"
+    ],
+    [
+      12.21,
+      "Urban Night",
+      "Black Copper"
+    ],
+    [
+      12.23,
+      "Obsidian",
+      "Gunmetal"
+    ],
+    [
+      12.25,
+      "Oceanic",
+      "Storm Front"
+    ],
+    [
+      12.33,
+      "Vietnam SEA",
+      "Urban Ruin"
+    ],
+    [
+      12.34,
+      "Desert Night",
+      "Winter Forest"
+    ],
+    [
+      12.36,
+      "Dry Grassland",
+      "Urban Ruin"
+    ],
+    [
+      12.36,
+      "Sahara",
+      "Autumn Forest"
+    ],
+    [
+      12.38,
+      "Aggressor",
+      "Silver Shadow"
+    ],
+    [
+      12.39,
+      "Outback",
+      "Dry Grassland"
+    ],
+    [
+      12.41,
+      "Vietnam SEA",
+      "Dark Olive"
+    ],
+    [
+      12.46,
+      "Low visibility",
+      "Concrete"
+    ],
+    [
+      12.48,
+      "Dust Devil",
+      "Winter Forest"
+    ],
+    [
+      12.52,
+      "Arctic",
+      "Silver Shadow"
+    ],
+    [
+      12.56,
+      "Vietnam SEA",
+      "Deep Jungle"
+    ],
+    [
+      12.6,
+      "Arctic",
+      "Low visibility"
+    ],
+    [
+      12.62,
+      "Desert Night",
+      "Concrete"
+    ],
+    [
+      12.64,
+      "Storm Front",
+      "Titanium"
+    ],
+    [
+      12.65,
+      "Winter Forest",
+      "Carrier Gray"
+    ],
+    [
+      12.69,
+      "Arctic",
+      "Storm Front"
+    ],
+    [
+      12.69,
+      "Dust Devil",
+      "Alpine Stone"
+    ],
+    [
+      12.7,
+      "Boreal",
+      "North Atlantic"
+    ],
+    [
+      12.7,
+      "High Altitude",
+      "Phantom"
+    ],
+    [
+      12.76,
+      "Deep Jungle",
+      "Boreal"
+    ],
+    [
+      12.77,
+      "Arctic Ghost",
+      "Winter Forest"
+    ],
+    [
+      12.78,
+      "North Atlantic",
+      "Carrier Gray"
+    ],
+    [
+      12.82,
+      "Woodland",
+      "Vietnam SEA"
+    ],
+    [
+      12.83,
+      "Oceanic",
+      "Gunmetal"
+    ],
+    [
+      12.86,
+      "Dust Devil",
+      "Concrete"
+    ],
+    [
+      12.89,
+      "Pacific",
+      "Silver Shadow"
+    ],
+    [
+      12.9,
+      "Desert",
+      "Outback"
+    ],
+    [
+      12.9,
+      "Swamp",
+      "Industrial Ash"
+    ],
+    [
+      12.92,
+      "Vietnam SEA",
+      "Outback"
+    ],
+    [
+      12.95,
+      "Boreal",
+      "Slate"
+    ],
+    [
+      12.96,
+      "Winter Forest",
+      "Industrial Ash"
+    ],
+    [
+      12.97,
+      "Glacier",
+      "Carrier Gray"
+    ],
+    [
+      13.08,
+      "Vietnam SEA",
+      "Boreal"
+    ],
+    [
+      13.14,
+      "Slate",
+      "Urban Ruin"
+    ],
+    [
+      13.15,
+      "Polar Night",
+      "Urban Night"
+    ],
+    [
+      13.16,
+      "Ice Storm",
+      "Blue Aggressor"
+    ],
+    [
+      13.17,
+      "Urban Night",
+      "Industrial Ash"
+    ],
+    [
+      13.18,
+      "Black Copper",
+      "Gunmetal"
+    ],
+    [
+      13.18,
+      "Boreal",
+      "Winter Forest"
+    ],
+    [
+      13.26,
+      "Pine Forest",
+      "Industrial Ash"
+    ],
+    [
+      13.26,
+      "Polar Night",
+      "Industrial Ash"
+    ],
+    [
+      13.29,
+      "Alpine Stone",
+      "Phantom"
+    ],
+    [
+      13.29,
+      "Steelworks",
+      "Phantom"
+    ],
+    [
+      13.33,
+      "Black Copper",
+      "Dark Olive"
+    ],
+    [
+      13.33,
+      "Sahara",
+      "Dust Devil"
+    ],
+    [
+      13.37,
+      "Low visibility",
+      "Dust Devil"
+    ],
+    [
+      13.38,
+      "North Atlantic",
+      "Graphite"
+    ],
+    [
+      13.39,
+      "Pacific",
+      "Phantom"
+    ],
+    [
+      13.41,
+      "Arctic Ghost",
+      "Concrete"
+    ],
+    [
+      13.41,
+      "Desert",
+      "Dust Devil"
+    ],
+    [
+      13.43,
+      "Arctic",
+      "Alpine Stone"
+    ],
+    [
+      13.44,
+      "Carrier Gray",
+      "Slate"
+    ],
+    [
+      13.49,
+      "Boreal",
+      "Gunmetal"
+    ],
+    [
+      13.5,
+      "Oceanic",
+      "Blue Aggressor"
+    ],
+    [
+      13.51,
+      "Deep Ocean",
+      "Gunmetal"
+    ],
+    [
+      13.52,
+      "Carrier Gray",
+      "Industrial Ash"
+    ],
+    [
+      13.53,
+      "Dry Grassland",
+      "Dark Olive"
+    ],
+    [
+      13.55,
+      "Oceanic",
+      "Urban Night"
+    ],
+    [
+      13.55,
+      "Polar Night",
+      "Concrete"
+    ],
+    [
+      13.57,
+      "Woodland",
+      "Dry Grassland"
+    ],
+    [
+      13.6,
+      "Desert",
+      "Autumn Forest"
+    ],
+    [
+      13.61,
+      "Carrier Gray",
+      "High Altitude"
+    ],
+    [
+      13.62,
+      "Ice Storm",
+      "Phantom"
+    ],
+    [
+      13.66,
+      "Red Canyon",
+      "Outback"
+    ],
+    [
+      13.69,
+      "Blue Aggressor",
+      "Silver Shadow"
+    ],
+    [
+      13.7,
+      "Desert Night",
+      "Burnt Sand"
+    ],
+    [
+      13.71,
+      "Storm Front",
+      "Urban Ruin"
+    ],
+    [
+      13.72,
+      "Alpine Stone",
+      "Dark Olive"
+    ],
+    [
+      13.72,
+      "Storm Front",
+      "Gunmetal"
+    ],
+    [
+      13.73,
+      "Aggressor",
+      "Pacific"
+    ],
+    [
+      13.73,
+      "Polar Night",
+      "Phantom"
+    ],
+    [
+      13.81,
+      "Arctic Ghost",
+      "Titanium"
+    ],
+    [
+      13.81,
+      "Dry Grassland",
+      "Alpine Stone"
+    ],
+    [
+      13.89,
+      "Desert Night",
+      "Autumn Forest"
+    ],
+    [
+      13.89,
+      "Glacier",
+      "Phantom"
+    ],
+    [
+      13.94,
+      "North Atlantic",
+      "Urban Ruin"
+    ],
+    [
+      13.96,
+      "Pacific",
+      "Concrete"
+    ],
+    [
+      13.96,
+      "Swamp",
+      "Autumn Forest"
+    ],
+    [
+      13.98,
+      "Blue Aggressor",
+      "Steelworks"
+    ],
+    [
+      14.01,
+      "Gunmetal",
+      "Dark Olive"
+    ],
+    [
+      14.06,
+      "Deep Ocean",
+      "Phantom"
+    ],
+    [
+      14.12,
+      "Carrier Gray",
+      "Urban Ruin"
+    ],
+    [
+      14.18,
+      "Boreal",
+      "Dry Grassland"
+    ],
+    [
+      14.18,
+      "Steelworks",
+      "Graphite"
+    ],
+    [
+      14.21,
+      "Vietnam SEA",
+      "Burnt Sand"
+    ],
+    [
+      14.22,
+      "Woodland",
+      "Boreal"
+    ],
+    [
+      14.26,
+      "Dust Devil",
+      "Arctic Ghost"
+    ],
+    [
+      14.28,
+      "Vietnam SEA",
+      "Autumn Forest"
+    ],
+    [
+      14.34,
+      "Low visibility",
+      "Alpine Stone"
+    ],
+    [
+      14.35,
+      "Slate",
+      "Midnight Blue"
+    ],
+    [
+      14.39,
+      "North Atlantic",
+      "Blue Aggressor"
+    ],
+    [
+      14.42,
+      "Dust Devil",
+      "Silver Shadow"
+    ],
+    [
+      14.46,
+      "Steelworks",
+      "Titanium"
+    ],
+    [
+      14.5,
+      "Graphite",
+      "Dark Olive"
+    ],
+    [
+      14.51,
+      "Winter Forest",
+      "Silver Shadow"
+    ],
+    [
+      14.54,
+      "North Atlantic",
+      "Concrete"
+    ],
+    [
+      14.55,
+      "Woodland",
+      "Urban Ruin"
+    ],
+    [
+      14.57,
+      "North Atlantic",
+      "Phantom"
+    ],
+    [
+      14.6,
+      "Woodland",
+      "Black Copper"
+    ],
+    [
+      14.62,
+      "Aggressor",
+      "Storm Front"
+    ],
+    [
+      14.63,
+      "Industrial Ash",
+      "Graphite"
+    ],
+    [
+      14.66,
+      "Arctic",
+      "Titanium"
+    ],
+    [
+      14.71,
+      "Concrete",
+      "Slate"
+    ],
+    [
+      14.74,
+      "Slate",
+      "Blackout"
+    ],
+    [
+      14.75,
+      "Arctic",
+      "Pacific"
+    ],
+    [
+      14.76,
+      "Urban Ruin",
+      "Gunmetal"
+    ],
+    [
+      14.77,
+      "Deep Jungle",
+      "Dry Grassland"
+    ],
+    [
+      14.8,
+      "Ice Storm",
+      "Pacific"
+    ],
+    [
+      14.8,
+      "Steelworks",
+      "Dark Olive"
+    ],
+    [
+      14.81,
+      "Stealth",
+      "Slate"
+    ],
+    [
+      14.87,
+      "Arctic Ghost",
+      "Alpine Stone"
+    ],
+    [
+      14.93,
+      "Boreal",
+      "Titanium"
+    ],
+    [
+      14.95,
+      "Dry Grassland",
+      "Winter Forest"
+    ],
+    [
+      14.99,
+      "Desert Night",
+      "Titanium"
+    ],
+    [
+      15.0,
+      "Slate",
+      "Phantom"
+    ],
+    [
+      15.01,
+      "Slate",
+      "Dark Olive"
+    ],
+    [
+      15.04,
+      "Low visibility",
+      "Storm Front"
+    ],
+    [
+      15.05,
+      "Alpine Stone",
+      "Polar Night"
+    ],
+    [
+      15.07,
+      "Burnt Sand",
+      "Swamp"
+    ],
+    [
+      15.08,
+      "Polar Night",
+      "Silver Shadow"
+    ],
+    [
+      15.1,
+      "Pine Forest",
+      "Black Copper"
+    ],
+    [
+      15.14,
+      "Deep Ocean",
+      "Urban Night"
+    ],
+    [
+      15.16,
+      "Urban Night",
+      "Dark Olive"
+    ],
+    [
+      15.24,
+      "Concrete",
+      "Dark Olive"
+    ],
+    [
+      15.27,
+      "High Altitude",
+      "Blue Aggressor"
+    ],
+    [
+      15.27,
+      "Vietnam SEA",
+      "Alpine Stone"
+    ],
+    [
+      15.29,
+      "Alpine Stone",
+      "North Atlantic"
+    ],
+    [
+      15.29,
+      "Boreal",
+      "Urban Night"
+    ],
+    [
+      15.3,
+      "Glacier",
+      "Blue Aggressor"
+    ],
+    [
+      15.3,
+      "North Atlantic",
+      "Midnight Blue"
+    ],
+    [
+      15.36,
+      "Arctic",
+      "High Altitude"
+    ],
+    [
+      15.36,
+      "Low visibility",
+      "Blue Aggressor"
+    ],
+    [
+      15.4,
+      "Sahara",
+      "Red Canyon"
+    ],
+    [
+      15.42,
+      "Alpine Stone",
+      "Slate"
+    ],
+    [
+      15.42,
+      "Arctic Ghost",
+      "Phantom"
+    ],
+    [
+      15.42,
+      "Vietnam SEA",
+      "Industrial Ash"
+    ],
+    [
+      15.44,
+      "Burnt Sand",
+      "Urban Ruin"
+    ],
+    [
+      15.46,
+      "Industrial Ash",
+      "Black Copper"
+    ],
+    [
+      15.47,
+      "Low visibility",
+      "Winter Forest"
+    ],
+    [
+      15.47,
+      "Winter Forest",
+      "Storm Front"
+    ],
+    [
+      15.48,
+      "Arctic",
+      "Polar Night"
+    ],
+    [
+      15.49,
+      "Arctic",
+      "Steelworks"
+    ],
+    [
+      15.5,
+      "Arctic",
+      "Blue Aggressor"
+    ],
+    [
+      15.5,
+      "Dust Devil",
+      "Burnt Sand"
+    ],
+    [
+      15.54,
+      "Boreal",
+      "Storm Front"
+    ],
+    [
+      15.54,
+      "Oceanic",
+      "Midnight Blue"
+    ],
+    [
+      15.55,
+      "Dry Grassland",
+      "Industrial Ash"
+    ],
+    [
+      15.57,
+      "Swamp",
+      "Alpine Stone"
+    ],
+    [
+      15.6,
+      "Steelworks",
+      "Silver Shadow"
+    ],
+    [
+      15.63,
+      "Storm Front",
+      "Urban Night"
+    ],
+    [
+      15.64,
+      "Blue Aggressor",
+      "Phantom"
+    ],
+    [
+      15.65,
+      "Industrial Ash",
+      "Phantom"
+    ],
+    [
+      15.68,
+      "Woodland",
+      "Industrial Ash"
+    ],
+    [
+      15.69,
+      "Alpine Stone",
+      "Pacific"
+    ],
+    [
+      15.7,
+      "Glacier",
+      "Titanium"
+    ],
+    [
+      15.8,
+      "Polar Night",
+      "Urban Ruin"
+    ],
+    [
+      15.84,
+      "North Atlantic",
+      "Dark Olive"
+    ],
+    [
+      15.85,
+      "Winter Forest",
+      "Steelworks"
+    ],
+    [
+      15.87,
+      "Blue Aggressor",
+      "Slate"
+    ],
+    [
+      15.93,
+      "Ice Storm",
+      "Titanium"
+    ],
+    [
+      15.94,
+      "Sahara",
+      "Dry Grassland"
+    ],
+    [
+      15.96,
+      "Vietnam SEA",
+      "Winter Forest"
+    ],
+    [
+      15.97,
+      "Dry Grassland",
+      "Concrete"
+    ],
+    [
+      16.0,
+      "Boreal",
+      "Graphite"
+    ],
+    [
+      16.01,
+      "Low visibility",
+      "Pacific"
+    ],
+    [
+      16.1,
+      "Burnt Sand",
+      "Alpine Stone"
+    ],
+    [
+      16.13,
+      "Desert Night",
+      "Outback"
+    ],
+    [
+      16.14,
+      "Ice Storm",
+      "Storm Front"
+    ],
+    [
+      16.22,
+      "Glacier",
+      "Winter Forest"
+    ],
+    [
+      16.24,
+      "Arctic Ghost",
+      "Storm Front"
+    ],
+    [
+      16.25,
+      "Glacier",
+      "Pacific"
+    ],
+    [
+      16.31,
+      "Deep Ocean",
+      "Silver Shadow"
+    ],
+    [
+      16.35,
+      "Pacific",
+      "Titanium"
+    ],
+    [
+      16.36,
+      "Deep Jungle",
+      "Urban Ruin"
+    ],
+    [
+      16.37,
+      "Urban Night",
+      "Urban Ruin"
+    ],
+    [
+      16.39,
+      "Dry Grassland",
+      "Titanium"
+    ],
+    [
+      16.4,
+      "Deep Ocean",
+      "Industrial Ash"
+    ],
+    [
+      16.44,
+      "Desert Night",
+      "Steelworks"
+    ],
+    [
+      16.49,
+      "Autumn Forest",
+      "Urban Ruin"
+    ],
+    [
+      16.49,
+      "High Altitude",
+      "Titanium"
+    ],
+    [
+      16.5,
+      "Aggressor",
+      "Phantom"
+    ],
+    [
+      16.55,
+      "Boreal",
+      "Polar Night"
+    ],
+    [
+      16.55,
+      "North Atlantic",
+      "Blackout"
+    ],
+    [
+      16.55,
+      "Red Canyon",
+      "Dry Grassland"
+    ],
+    [
+      16.55,
+      "Winter Forest",
+      "Dark Olive"
+    ],
+    [
+      16.57,
+      "Deep Ocean",
+      "Concrete"
+    ],
+    [
+      16.58,
+      "Pine Forest",
+      "Alpine Stone"
+    ],
+    [
+      16.59,
+      "Polar Night",
+      "Titanium"
+    ],
+    [
+      16.6,
+      "Ice Storm",
+      "Concrete"
+    ],
+    [
+      16.61,
+      "Arctic",
+      "Dust Devil"
+    ],
+    [
+      16.64,
+      "Aggressor",
+      "Deep Ocean"
+    ],
+    [
+      16.64,
+      "Boreal",
+      "Black Copper"
+    ],
+    [
+      16.65,
+      "Blue Aggressor",
+      "Concrete"
+    ],
+    [
+      16.66,
+      "Boreal",
+      "Carrier Gray"
+    ],
+    [
+      16.68,
+      "Pacific",
+      "Industrial Ash"
+    ],
+    [
+      16.7,
+      "Urban Ruin",
+      "Black Copper"
+    ],
+    [
+      16.71,
+      "Aggressor",
+      "Concrete"
+    ],
+    [
+      16.72,
+      "Arctic",
+      "Phantom"
+    ],
+    [
+      16.74,
+      "Desert",
+      "Red Canyon"
+    ],
+    [
+      16.76,
+      "Pacific",
+      "Gunmetal"
+    ],
+    [
+      16.76,
+      "Stealth",
+      "North Atlantic"
+    ],
+    [
+      16.81,
+      "Arctic Ghost",
+      "Blue Aggressor"
+    ],
+    [
+      16.81,
+      "Arctic Ghost",
+      "Pacific"
+    ],
+    [
+      16.84,
+      "Urban Ruin",
+      "Phantom"
+    ],
+    [
+      16.86,
+      "Glacier",
+      "Concrete"
+    ],
+    [
+      16.96,
+      "Dust Devil",
+      "Carrier Gray"
+    ],
+    [
+      16.98,
+      "Pine Forest",
+      "Autumn Forest"
+    ],
+    [
+      17.0,
+      "Dust Devil",
+      "Dry Grassland"
+    ],
+    [
+      17.0,
+      "Outback",
+      "Swamp"
+    ],
+    [
+      17.05,
+      "Aggressor",
+      "Polar Night"
+    ],
+    [
+      17.12,
+      "Winter Forest",
+      "Ice Storm"
+    ],
+    [
+      17.14,
+      "Desert",
+      "Dry Grassland"
+    ],
+    [
+      17.23,
+      "Swamp",
+      "Winter Forest"
+    ],
+    [
+      17.24,
+      "Swamp",
+      "Black Copper"
+    ],
+    [
+      17.3,
+      "Pacific",
+      "High Altitude"
+    ],
+    [
+      17.33,
+      "Aggressor",
+      "Winter Forest"
+    ],
+    [
+      17.34,
+      "Slate",
+      "Black Copper"
+    ],
+    [
+      17.36,
+      "Woodland",
+      "Autumn Forest"
+    ],
+    [
+      17.37,
+      "North Atlantic",
+      "Titanium"
+    ],
+    [
+      17.39,
+      "Slate",
+      "Titanium"
+    ],
+    [
+      17.41,
+      "Midnight Blue",
+      "Black Copper"
+    ],
+    [
+      17.42,
+      "Stealth",
+      "Dark Olive"
+    ],
+    [
+      17.43,
+      "Blackout",
+      "Dark Olive"
+    ],
+    [
+      17.43,
+      "Urban Ruin",
+      "Graphite"
+    ],
+    [
+      17.44,
+      "Aggressor",
+      "Titanium"
+    ],
+    [
+      17.46,
+      "Oceanic",
+      "Carrier Gray"
+    ],
+    [
+      17.47,
+      "Winter Forest",
+      "Phantom"
+    ],
+    [
+      17.51,
+      "Industrial Ash",
+      "Silver Shadow"
+    ],
+    [
+      17.52,
+      "Burnt Sand",
+      "Pine Forest"
+    ],
+    [
+      17.53,
+      "Polar Night",
+      "Graphite"
+    ],
+    [
+      17.54,
+      "Swamp",
+      "Concrete"
+    ],
+    [
+      17.55,
+      "Vietnam SEA",
+      "Concrete"
+    ],
+    [
+      17.56,
+      "Burnt Sand",
+      "Concrete"
+    ],
+    [
+      17.6,
+      "Steelworks",
+      "Blackout"
+    ],
+    [
+      17.61,
+      "Deep Jungle",
+      "Industrial Ash"
+    ],
+    [
+      17.61,
+      "Dust Devil",
+      "Phantom"
+    ],
+    [
+      17.66,
+      "Slate",
+      "Obsidian"
+    ],
+    [
+      17.69,
+      "Stealth",
+      "Steelworks"
+    ],
+    [
+      17.71,
+      "Steelworks",
+      "Midnight Blue"
+    ],
+    [
+      17.72,
+      "Urban Ruin",
+      "Silver Shadow"
+    ],
+    [
+      17.77,
+      "Winter Forest",
+      "Pacific"
+    ],
+    [
+      17.85,
+      "Glacier",
+      "Storm Front"
+    ],
+    [
+      17.88,
+      "Titanium",
+      "Dark Olive"
+    ],
+    [
+      17.95,
+      "Burnt Sand",
+      "Titanium"
+    ],
+    [
+      17.99,
+      "Deep Jungle",
+      "Black Copper"
+    ],
+    [
+      18.01,
+      "Burnt Sand",
+      "Winter Forest"
+    ],
+    [
+      18.01,
+      "Woodland",
+      "Burnt Sand"
+    ],
+    [
+      18.02,
+      "North Atlantic",
+      "Silver Shadow"
+    ],
+    [
+      18.03,
+      "Alpine Stone",
+      "Deep Ocean"
+    ],
+    [
+      18.05,
+      "Stealth",
+      "Industrial Ash"
+    ],
+    [
+      18.06,
+      "Oceanic",
+      "Graphite"
+    ],
+    [
+      18.12,
+      "Vietnam SEA",
+      "Red Canyon"
+    ],
+    [
+      18.15,
+      "Arctic",
+      "Urban Ruin"
+    ],
+    [
+      18.16,
+      "Industrial Ash",
+      "Blackout"
+    ],
+    [
+      18.24,
+      "Dust Devil",
+      "Urban Ruin"
+    ],
+    [
+      18.27,
+      "Burnt Sand",
+      "Industrial Ash"
+    ],
+    [
+      18.27,
+      "Dust Devil",
+      "Outback"
+    ],
+    [
+      18.29,
+      "Arctic",
+      "Industrial Ash"
+    ],
+    [
+      18.33,
+      "Outback",
+      "Urban Ruin"
+    ],
+    [
+      18.35,
+      "Dust Devil",
+      "Autumn Forest"
+    ],
+    [
+      18.36,
+      "Storm Front",
+      "High Altitude"
+    ],
+    [
+      18.37,
+      "Pacific",
+      "Urban Ruin"
+    ],
+    [
+      18.38,
+      "Winter Forest",
+      "Polar Night"
+    ],
+    [
+      18.41,
+      "Autumn Forest",
+      "Alpine Stone"
+    ],
+    [
+      18.41,
+      "High Altitude",
+      "Concrete"
+    ],
+    [
+      18.44,
+      "Alpine Stone",
+      "Ice Storm"
+    ],
+    [
+      18.44,
+      "Glacier",
+      "Alpine Stone"
+    ],
+    [
+      18.47,
+      "Desert Night",
+      "Black Copper"
+    ],
+    [
+      18.47,
+      "Dust Devil",
+      "Glacier"
+    ],
+    [
+      18.48,
+      "Boreal",
+      "Pacific"
+    ],
+    [
+      18.49,
+      "Blue Aggressor",
+      "Titanium"
+    ],
+    [
+      18.51,
+      "Boreal",
+      "Deep Ocean"
+    ],
+    [
+      18.53,
+      "Concrete",
+      "Gunmetal"
+    ],
+    [
+      18.54,
+      "Pine Forest",
+      "Concrete"
+    ],
+    [
+      18.57,
+      "Pacific",
+      "Urban Night"
+    ],
+    [
+      18.59,
+      "Aggressor",
+      "Alpine Stone"
+    ],
+    [
+      18.59,
+      "Deep Ocean",
+      "Titanium"
+    ],
+    [
+      18.61,
+      "Desert Night",
+      "Slate"
+    ],
+    [
+      18.65,
+      "Arctic",
+      "Deep Ocean"
+    ],
+    [
+      18.66,
+      "Alpine Stone",
+      "Blue Aggressor"
+    ],
+    [
+      18.66,
+      "Polar Night",
+      "Midnight Blue"
+    ],
+    [
+      18.66,
+      "Red Canyon",
+      "Urban Ruin"
+    ],
+    [
+      18.73,
+      "Autumn Forest",
+      "Dark Olive"
+    ],
+    [
+      18.74,
+      "Carrier Gray",
+      "Gunmetal"
+    ],
+    [
+      18.75,
+      "Alpine Stone",
+      "Gunmetal"
+    ],
+    [
+      18.75,
+      "Red Canyon",
+      "Desert Night"
+    ],
+    [
+      18.76,
+      "Slate",
+      "Silver Shadow"
+    ],
+    [
+      18.78,
+      "Low visibility",
+      "Polar Night"
+    ],
+    [
+      18.84,
+      "Arctic",
+      "North Atlantic"
+    ],
+    [
+      18.84,
+      "Deep Ocean",
+      "Urban Ruin"
+    ],
+    [
+      18.86,
+      "Pine Forest",
+      "Winter Forest"
+    ],
+    [
+      18.87,
+      "Steelworks",
+      "Black Copper"
+    ],
+    [
+      18.88,
+      "Boreal",
+      "Phantom"
+    ],
+    [
+      18.88,
+      "Desert Night",
+      "North Atlantic"
+    ],
+    [
+      18.9,
+      "Vietnam SEA",
+      "Titanium"
+    ],
+    [
+      18.9,
+      "Winter Forest",
+      "North Atlantic"
+    ],
+    [
+      19.07,
+      "Outback",
+      "Pine Forest"
+    ],
+    [
+      19.09,
+      "Ice Storm",
+      "Deep Ocean"
+    ],
+    [
+      19.1,
+      "Desert Night",
+      "Carrier Gray"
+    ],
+    [
+      19.12,
+      "Dust Devil",
+      "Ice Storm"
+    ],
+    [
+      19.16,
+      "Desert Night",
+      "Gunmetal"
+    ],
+    [
+      19.2,
+      "Polar Night",
+      "Ice Storm"
+    ],
+    [
+      19.2,
+      "Storm Front",
+      "Dark Olive"
+    ],
+    [
+      19.26,
+      "Boreal",
+      "Blackout"
+    ],
+    [
+      19.27,
+      "North Atlantic",
+      "Obsidian"
+    ],
+    [
+      19.28,
+      "Autumn Forest",
+      "Industrial Ash"
+    ],
+    [
+      19.31,
+      "Desert",
+      "Winter Forest"
+    ],
+    [
+      19.33,
+      "Burnt Sand",
+      "Dark Olive"
+    ],
+    [
+      19.33,
+      "Desert Night",
+      "Dust Devil"
+    ],
+    [
+      19.33,
+      "Desert Night",
+      "Storm Front"
+    ],
+    [
+      19.38,
+      "Stealth",
+      "Boreal"
+    ],
+    [
+      19.39,
+      "Deep Ocean",
+      "Midnight Blue"
+    ],
+    [
+      19.39,
+      "Red Canyon",
+      "Swamp"
+    ],
+    [
+      19.43,
+      "Arctic",
+      "Slate"
+    ],
+    [
+      19.45,
+      "Oceanic",
+      "Industrial Ash"
+    ],
+    [
+      19.46,
+      "North Atlantic",
+      "Black Copper"
+    ],
+    [
+      19.53,
+      "Dust Devil",
+      "High Altitude"
+    ],
+    [
+      19.54,
+      "Deep Ocean",
+      "Graphite"
+    ],
+    [
+      19.54,
+      "Storm Front",
+      "Graphite"
+    ],
+    [
+      19.63,
+      "Low visibility",
+      "Steelworks"
+    ],
+    [
+      19.64,
+      "Winter Forest",
+      "Slate"
+    ],
+    [
+      19.64,
+      "Woodland",
+      "Outback"
+    ],
+    [
+      19.72,
+      "Swamp",
+      "Titanium"
+    ],
+    [
+      19.75,
+      "Pine Forest",
+      "Graphite"
+    ],
+    [
+      19.83,
+      "Aggressor",
+      "Steelworks"
+    ],
+    [
+      19.83,
+      "Woodland",
+      "Alpine Stone"
+    ],
+    [
+      19.85,
+      "Arctic Ghost",
+      "Polar Night"
+    ],
+    [
+      20.04,
+      "Low visibility",
+      "Deep Ocean"
+    ],
+    [
+      20.07,
+      "Autumn Forest",
+      "Concrete"
+    ],
+    [
+      20.1,
+      "Polar Night",
+      "Dark Olive"
+    ],
+    [
+      20.11,
+      "Outback",
+      "Alpine Stone"
+    ],
+    [
+      20.19,
+      "Vietnam SEA",
+      "Sahara"
+    ],
+    [
+      20.2,
+      "Burnt Sand",
+      "Boreal"
+    ],
+    [
+      20.2,
+      "Oceanic",
+      "Blackout"
+    ],
+    [
+      20.21,
+      "Autumn Forest",
+      "Titanium"
+    ],
+    [
+      20.23,
+      "Phantom",
+      "Gunmetal"
+    ],
+    [
+      20.28,
+      "Dust Devil",
+      "Industrial Ash"
+    ],
+    [
+      20.31,
+      "Boreal",
+      "Silver Shadow"
+    ],
+    [
+      20.34,
+      "Alpine Stone",
+      "High Altitude"
+    ],
+    [
+      20.38,
+      "Winter Forest",
+      "High Altitude"
+    ],
+    [
+      20.39,
+      "Winter Forest",
+      "Blue Aggressor"
+    ],
+    [
+      20.41,
+      "Oceanic",
+      "Stealth"
+    ],
+    [
+      20.43,
+      "Autumn Forest",
+      "Boreal"
+    ],
+    [
+      20.43,
+      "Autumn Forest",
+      "Winter Forest"
+    ],
+    [
+      20.43,
+      "Desert",
+      "Alpine Stone"
+    ],
+    [
+      20.44,
+      "Pine Forest",
+      "Gunmetal"
+    ],
+    [
+      20.44,
+      "Woodland",
+      "Graphite"
+    ],
+    [
+      20.48,
+      "Aggressor",
+      "Dust Devil"
+    ],
+    [
+      20.49,
+      "Concrete",
+      "Urban Night"
+    ],
+    [
+      20.51,
+      "Arctic Ghost",
+      "Steelworks"
+    ],
+    [
+      20.54,
+      "Outback",
+      "Titanium"
+    ],
+    [
+      20.55,
+      "Obsidian",
+      "Dark Olive"
+    ],
+    [
+      20.56,
+      "Oceanic",
+      "Phantom"
+    ],
+    [
+      20.6,
+      "Pine Forest",
+      "Steelworks"
+    ],
+    [
+      20.6,
+      "Polar Night",
+      "Blackout"
+    ],
+    [
+      20.61,
+      "Carrier Gray",
+      "Dark Olive"
+    ],
+    [
+      20.61,
+      "Swamp",
+      "Steelworks"
+    ],
+    [
+      20.64,
+      "Pine Forest",
+      "Titanium"
+    ],
+    [
+      20.64,
+      "Stealth",
+      "Polar Night"
+    ],
+    [
+      20.65,
+      "Desert",
+      "Vietnam SEA"
+    ],
+    [
+      20.66,
+      "Desert Night",
+      "Urban Night"
+    ],
+    [
+      20.68,
+      "Steelworks",
+      "Obsidian"
+    ],
+    [
+      20.69,
+      "Sahara",
+      "Winter Forest"
+    ],
+    [
+      20.7,
+      "Alpine Stone",
+      "Urban Night"
+    ],
+    [
+      20.71,
+      "Red Canyon",
+      "Dust Devil"
+    ],
+    [
+      20.71,
+      "Red Canyon",
+      "Pine Forest"
+    ],
+    [
+      20.71,
+      "Sahara",
+      "Alpine Stone"
+    ],
+    [
+      20.73,
+      "Carrier Gray",
+      "Urban Night"
+    ],
+    [
+      20.73,
+      "Stealth",
+      "Urban Ruin"
+    ],
+    [
+      20.76,
+      "Blue Aggressor",
+      "Industrial Ash"
+    ],
+    [
+      20.76,
+      "Outback",
+      "Dark Olive"
+    ],
+    [
+      20.76,
+      "Woodland",
+      "Red Canyon"
+    ],
+    [
+      20.79,
+      "Red Canyon",
+      "Alpine Stone"
+    ],
+    [
+      20.8,
+      "Desert Night",
+      "Graphite"
+    ],
+    [
+      20.81,
+      "Low visibility",
+      "Urban Ruin"
+    ],
+    [
+      20.85,
+      "Urban Ruin",
+      "Blackout"
+    ],
+    [
+      20.93,
+      "Glacier",
+      "Polar Night"
+    ],
+    [
+      20.94,
+      "Sahara",
+      "Desert Night"
+    ],
+    [
+      20.98,
+      "Glacier",
+      "Deep Ocean"
+    ],
+    [
+      20.98,
+      "Low visibility",
+      "Industrial Ash"
+    ],
+    [
+      20.99,
+      "Red Canyon",
+      "Industrial Ash"
+    ],
+    [
+      21.0,
+      "Sahara",
+      "Titanium"
+    ],
+    [
+      21.01,
+      "Blue Aggressor",
+      "Gunmetal"
+    ],
+    [
+      21.03,
+      "Arctic Ghost",
+      "Urban Ruin"
+    ],
+    [
+      21.19,
+      "Deep Jungle",
+      "Alpine Stone"
+    ],
+    [
+      21.21,
+      "Pine Forest",
+      "Urban Night"
+    ],
+    [
+      21.22,
+      "Swamp",
+      "Gunmetal"
+    ],
+    [
+      21.23,
+      "Ice Storm",
+      "Steelworks"
+    ],
+    [
+      21.23,
+      "Outback",
+      "Industrial Ash"
+    ],
+    [
+      21.25,
+      "Arctic",
+      "Boreal"
+    ],
+    [
+      21.28,
+      "Desert Night",
+      "Polar Night"
+    ],
+    [
+      21.29,
+      "Deep Jungle",
+      "Autumn Forest"
+    ],
+    [
+      21.31,
+      "Winter Forest",
+      "Deep Ocean"
+    ],
+    [
+      21.32,
+      "Swamp",
+      "Graphite"
+    ],
+    [
+      21.33,
+      "Pine Forest",
+      "Slate"
+    ],
+    [
+      21.33,
+      "Vietnam SEA",
+      "Dust Devil"
+    ],
+    [
+      21.37,
+      "Oceanic",
+      "Boreal"
+    ],
+    [
+      21.44,
+      "Oceanic",
+      "Concrete"
+    ],
+    [
+      21.45,
+      "Arctic Ghost",
+      "Deep Ocean"
+    ],
+    [
+      21.45,
+      "Polar Night",
+      "High Altitude"
+    ],
+    [
+      21.47,
+      "Desert",
+      "Desert Night"
+    ],
+    [
+      21.48,
+      "Desert",
+      "Titanium"
+    ],
+    [
+      21.51,
+      "Deep Ocean",
+      "High Altitude"
+    ],
+    [
+      21.52,
+      "Desert",
+      "Concrete"
+    ],
+    [
+      21.53,
+      "Aggressor",
+      "North Atlantic"
+    ],
+    [
+      21.53,
+      "Oceanic",
+      "Obsidian"
+    ],
+    [
+      21.57,
+      "Industrial Ash",
+      "Obsidian"
+    ],
+    [
+      21.6,
+      "Gunmetal",
+      "Titanium"
+    ],
+    [
+      21.61,
+      "Dust Devil",
+      "Storm Front"
+    ],
+    [
+      21.61,
+      "Phantom",
+      "Dark Olive"
+    ],
+    [
+      21.64,
+      "Industrial Ash",
+      "Midnight Blue"
+    ],
+    [
+      21.69,
+      "Woodland",
+      "Concrete"
+    ],
+    [
+      21.71,
+      "Woodland",
+      "Gunmetal"
+    ],
+    [
+      21.72,
+      "Arctic",
+      "Desert Night"
+    ],
+    [
+      21.75,
+      "Deep Jungle",
+      "Graphite"
+    ],
+    [
+      21.78,
+      "Outback",
+      "Concrete"
+    ],
+    [
+      21.79,
+      "Oceanic",
+      "Aggressor"
+    ],
+    [
+      21.79,
+      "Swamp",
+      "Slate"
+    ],
+    [
+      21.82,
+      "Arctic Ghost",
+      "Industrial Ash"
+    ],
+    [
+      21.84,
+      "Desert Night",
+      "Phantom"
+    ],
+    [
+      21.88,
+      "Red Canyon",
+      "Concrete"
+    ],
+    [
+      21.93,
+      "Sahara",
+      "Concrete"
+    ],
+    [
+      21.98,
+      "Desert Night",
+      "Silver Shadow"
+    ],
+    [
+      22.05,
+      "Low visibility",
+      "North Atlantic"
+    ],
+    [
+      22.05,
+      "Stealth",
+      "Pine Forest"
+    ],
+    [
+      22.05,
+      "Vietnam SEA",
+      "Black Copper"
+    ],
+    [
+      22.06,
+      "Woodland",
+      "Winter Forest"
+    ],
+    [
+      22.08,
+      "Storm Front",
+      "Midnight Blue"
+    ],
+    [
+      22.09,
+      "Blue Aggressor",
+      "Urban Ruin"
+    ],
+    [
+      22.16,
+      "Pine Forest",
+      "North Atlantic"
+    ],
+    [
+      22.17,
+      "Pine Forest",
+      "Blackout"
+    ],
+    [
+      22.25,
+      "Urban Night",
+      "Phantom"
+    ],
+    [
+      22.26,
+      "Red Canyon",
+      "Titanium"
+    ],
+    [
+      22.26,
+      "Swamp",
+      "Urban Night"
+    ],
+    [
+      22.27,
+      "Woodland",
+      "Stealth"
+    ],
+    [
+      22.28,
+      "Deep Ocean",
+      "Dark Olive"
+    ],
+    [
+      22.3,
+      "Glacier",
+      "Steelworks"
+    ],
+    [
+      22.32,
+      "Midnight Blue",
+      "Dark Olive"
+    ],
+    [
+      22.32,
+      "Woodland",
+      "Urban Night"
+    ],
+    [
+      22.38,
+      "Red Canyon",
+      "Dark Olive"
+    ],
+    [
+      22.39,
+      "Outback",
+      "Boreal"
+    ],
+    [
+      22.41,
+      "Deep Ocean",
+      "Blackout"
+    ],
+    [
+      22.42,
+      "Boreal",
+      "Obsidian"
+    ],
+    [
+      22.42,
+      "Woodland",
+      "Blackout"
+    ],
+    [
+      22.43,
+      "Burnt Sand",
+      "Deep Jungle"
+    ],
+    [
+      22.44,
+      "Deep Jungle",
+      "Winter Forest"
+    ],
+    [
+      22.44,
+      "Swamp",
+      "North Atlantic"
+    ],
+    [
+      22.47,
+      "Dust Devil",
+      "Boreal"
+    ],
+    [
+      22.49,
+      "Oceanic",
+      "Urban Ruin"
+    ],
+    [
+      22.53,
+      "Blue Aggressor",
+      "Urban Night"
+    ],
+    [
+      22.55,
+      "Aggressor",
+      "Slate"
+    ],
+    [
+      22.55,
+      "Boreal",
+      "Midnight Blue"
+    ],
+    [
+      22.57,
+      "Outback",
+      "Winter Forest"
+    ],
+    [
+      22.58,
+      "Deep Jungle",
+      "Gunmetal"
+    ],
+    [
+      22.58,
+      "Stealth",
+      "Deep Ocean"
+    ],
+    [
+      22.61,
+      "Oceanic",
+      "Silver Shadow"
+    ],
+    [
+      22.61,
+      "Vietnam SEA",
+      "Steelworks"
+    ],
+    [
+      22.62,
+      "Woodland",
+      "Steelworks"
+    ],
+    [
+      22.71,
+      "Oceanic",
+      "Alpine Stone"
+    ],
+    [
+      22.74,
+      "Low visibility",
+      "Slate"
+    ],
+    [
+      22.74,
+      "Sahara",
+      "Swamp"
+    ],
+    [
+      22.75,
+      "Pacific",
+      "Graphite"
+    ],
+    [
+      22.77,
+      "Winter Forest",
+      "Gunmetal"
+    ],
+    [
+      22.78,
+      "Alpine Stone",
+      "Graphite"
+    ],
+    [
+      22.81,
+      "Sahara",
+      "Urban Ruin"
+    ],
+    [
+      22.82,
+      "Storm Front",
+      "Blackout"
+    ],
+    [
+      22.83,
+      "Stealth",
+      "Storm Front"
+    ],
+    [
+      22.86,
+      "Ice Storm",
+      "North Atlantic"
+    ],
+    [
+      22.9,
+      "Polar Night",
+      "Black Copper"
+    ],
+    [
+      22.95,
+      "Arctic Ghost",
+      "North Atlantic"
+    ],
+    [
+      22.95,
+      "Concrete",
+      "Graphite"
+    ],
+    [
+      23.01,
+      "Arctic",
+      "Oceanic"
+    ],
+    [
+      23.02,
+      "Dry Grassland",
+      "Steelworks"
+    ],
+    [
+      23.02,
+      "Pacific",
+      "Dark Olive"
+    ],
+    [
+      23.06,
+      "Dry Grassland",
+      "Carrier Gray"
+    ],
+    [
+      23.07,
+      "Boreal",
+      "Blue Aggressor"
+    ],
+    [
+      23.15,
+      "Deep Jungle",
+      "Concrete"
+    ],
+    [
+      23.17,
+      "Polar Night",
+      "Obsidian"
+    ],
+    [
+      23.22,
+      "Outback",
+      "Deep Jungle"
+    ],
+    [
+      23.25,
+      "Desert",
+      "Urban Ruin"
+    ],
+    [
+      23.26,
+      "Dust Devil",
+      "Swamp"
+    ],
+    [
+      23.3,
+      "Desert Night",
+      "Pacific"
+    ],
+    [
+      23.31,
+      "Desert",
+      "Swamp"
+    ],
+    [
+      23.41,
+      "Woodland",
+      "Slate"
+    ],
+    [
+      23.43,
+      "Deep Jungle",
+      "Steelworks"
+    ],
+    [
+      23.47,
+      "Pacific",
+      "Midnight Blue"
+    ],
+    [
+      23.51,
+      "Deep Jungle",
+      "Urban Night"
+    ],
+    [
+      23.56,
+      "Alpine Stone",
+      "Black Copper"
+    ],
+    [
+      23.56,
+      "High Altitude",
+      "Steelworks"
+    ],
+    [
+      23.56,
+      "Urban Night",
+      "Titanium"
+    ],
+    [
+      23.65,
+      "Deep Jungle",
+      "Blackout"
+    ],
+    [
+      23.72,
+      "Low visibility",
+      "Boreal"
+    ],
+    [
+      23.74,
+      "Arctic Ghost",
+      "Slate"
+    ],
+    [
+      23.74,
+      "Red Canyon",
+      "Winter Forest"
+    ],
+    [
+      23.79,
+      "Stealth",
+      "Deep Jungle"
+    ],
+    [
+      23.83,
+      "Aggressor",
+      "Industrial Ash"
+    ],
+    [
+      23.83,
+      "Dry Grassland",
+      "Silver Shadow"
+    ],
+    [
+      23.84,
+      "Aggressor",
+      "Urban Ruin"
+    ],
+    [
+      23.84,
+      "Arctic",
+      "Gunmetal"
+    ],
+    [
+      23.86,
+      "Silver Shadow",
+      "Dark Olive"
+    ],
+    [
+      23.87,
+      "Stealth",
+      "Swamp"
+    ],
+    [
+      23.88,
+      "Stealth",
+      "Desert Night"
+    ],
+    [
+      23.9,
+      "Dust Devil",
+      "Steelworks"
+    ],
+    [
+      23.92,
+      "Storm Front",
+      "Black Copper"
+    ],
+    [
+      23.93,
+      "Desert Night",
+      "Blackout"
+    ],
+    [
+      23.95,
+      "Gunmetal",
+      "Silver Shadow"
+    ],
+    [
+      23.95,
+      "Swamp",
+      "Blackout"
+    ],
+    [
+      23.98,
+      "Glacier",
+      "North Atlantic"
+    ],
+    [
+      24.0,
+      "Swamp",
+      "Storm Front"
+    ],
+    [
+      24.08,
+      "Dry Grassland",
+      "Black Copper"
+    ],
+    [
+      24.08,
+      "Woodland",
+      "Titanium"
+    ],
+    [
+      24.09,
+      "Swamp",
+      "Carrier Gray"
+    ],
+    [
+      24.12,
+      "Desert Night",
+      "Deep Ocean"
+    ],
+    [
+      24.12,
+      "Dry Grassland",
+      "Phantom"
+    ],
+    [
+      24.12,
+      "Ice Storm",
+      "Slate"
+    ],
+    [
+      24.14,
+      "Desert Night",
+      "Arctic Ghost"
+    ],
+    [
+      24.14,
+      "Pine Forest",
+      "Storm Front"
+    ],
+    [
+      24.14,
+      "Red Canyon",
+      "Boreal"
+    ],
+    [
+      24.18,
+      "Boreal",
+      "Arctic Ghost"
+    ],
+    [
+      24.19,
+      "Burnt Sand",
+      "Carrier Gray"
+    ],
+    [
+      24.24,
+      "Deep Jungle",
+      "Slate"
+    ],
+    [
+      24.27,
+      "Vietnam SEA",
+      "Carrier Gray"
+    ],
+    [
+      24.28,
+      "Carrier Gray",
+      "Graphite"
+    ],
+    [
+      24.3,
+      "Deep Jungle",
+      "North Atlantic"
+    ],
+    [
+      24.33,
+      "Urban Ruin",
+      "Obsidian"
+    ],
+    [
+      24.35,
+      "Woodland",
+      "North Atlantic"
+    ],
+    [
+      24.39,
+      "Concrete",
+      "Black Copper"
+    ],
+    [
+      24.39,
+      "Oceanic",
+      "Titanium"
+    ],
+    [
+      24.46,
+      "Ice Storm",
+      "Urban Ruin"
+    ],
+    [
+      24.54,
+      "Dust Devil",
+      "Dark Olive"
+    ],
+    [
+      24.54,
+      "Low visibility",
+      "Desert Night"
+    ],
+    [
+      24.54,
+      "Urban Ruin",
+      "Midnight Blue"
+    ],
+    [
+      24.55,
+      "Vietnam SEA",
+      "Slate"
+    ],
+    [
+      24.58,
+      "Oceanic",
+      "Dark Olive"
+    ],
+    [
+      24.61,
+      "Desert",
+      "Arctic Ghost"
+    ],
+    [
+      24.61,
+      "Ice Storm",
+      "Industrial Ash"
+    ],
+    [
+      24.71,
+      "Deep Ocean",
+      "Obsidian"
+    ],
+    [
+      24.72,
+      "Glacier",
+      "Urban Ruin"
+    ],
+    [
+      24.75,
+      "Pine Forest",
+      "Carrier Gray"
+    ],
+    [
+      24.77,
+      "Dust Devil",
+      "Pacific"
+    ],
+    [
+      24.83,
+      "Vietnam SEA",
+      "North Atlantic"
+    ],
+    [
+      24.85,
+      "Dry Grassland",
+      "Storm Front"
+    ],
+    [
+      24.86,
+      "Winter Forest",
+      "Urban Night"
+    ],
+    [
+      25.02,
+      "Vietnam SEA",
+      "Gunmetal"
+    ],
+    [
+      25.04,
+      "Pine Forest",
+      "Obsidian"
+    ],
+    [
+      25.06,
+      "Burnt Sand",
+      "Silver Shadow"
+    ],
+    [
+      25.07,
+      "Dry Grassland",
+      "Slate"
+    ],
+    [
+      25.09,
+      "Woodland",
+      "Obsidian"
+    ],
+    [
+      25.1,
+      "Oceanic",
+      "Ice Storm"
+    ],
+    [
+      25.18,
+      "Glacier",
+      "Industrial Ash"
+    ],
+    [
+      25.18,
+      "Oceanic",
+      "Black Copper"
+    ],
+    [
+      25.19,
+      "Desert",
+      "Arctic"
+    ],
+    [
+      25.23,
+      "Arctic",
+      "Burnt Sand"
+    ],
+    [
+      25.23,
+      "Dust Devil",
+      "Pine Forest"
+    ],
+    [
+      25.24,
+      "Vietnam SEA",
+      "Storm Front"
+    ],
+    [
+      25.31,
+      "North Atlantic",
+      "High Altitude"
+    ],
+    [
+      25.36,
+      "Sahara",
+      "Pine Forest"
+    ],
+    [
+      25.37,
+      "Arctic",
+      "Dark Olive"
+    ],
+    [
+      25.37,
+      "Desert",
+      "Industrial Ash"
+    ],
+    [
+      25.41,
+      "Red Canyon",
+      "Black Copper"
+    ],
+    [
+      25.43,
+      "Glacier",
+      "Slate"
+    ],
+    [
+      25.45,
+      "Sahara",
+      "Industrial Ash"
+    ],
+    [
+      25.47,
+      "Dry Grassland",
+      "North Atlantic"
+    ],
+    [
+      25.48,
+      "Low visibility",
+      "Dry Grassland"
+    ],
+    [
+      25.5,
+      "Pine Forest",
+      "Polar Night"
+    ],
+    [
+      25.52,
+      "Deep Jungle",
+      "Titanium"
+    ],
+    [
+      25.55,
+      "Dust Devil",
+      "Polar Night"
+    ],
+    [
+      25.56,
+      "Burnt Sand",
+      "Arctic Ghost"
+    ],
+    [
+      25.57,
+      "Burnt Sand",
+      "Steelworks"
+    ],
+    [
+      25.59,
+      "Oceanic",
+      "Winter Forest"
+    ],
+    [
+      25.61,
+      "Swamp",
+      "Polar Night"
+    ],
+    [
+      25.65,
+      "Arctic",
+      "Dry Grassland"
+    ],
+    [
+      25.69,
+      "Graphite",
+      "Phantom"
+    ],
+    [
+      25.73,
+      "Autumn Forest",
+      "Black Copper"
+    ],
+    [
+      25.78,
+      "Storm Front",
+      "Obsidian"
+    ],
+    [
+      25.8,
+      "Deep Ocean",
+      "Black Copper"
+    ],
+    [
+      25.82,
+      "Dust Devil",
+      "Blue Aggressor"
+    ],
+    [
+      25.84,
+      "Swamp",
+      "Phantom"
+    ],
+    [
+      25.86,
+      "Arctic",
+      "Urban Night"
+    ],
+    [
+      25.9,
+      "Pacific",
+      "Blackout"
+    ],
+    [
+      25.95,
+      "Urban Night",
+      "Silver Shadow"
+    ],
+    [
+      25.96,
+      "Sahara",
+      "Arctic Ghost"
+    ],
+    [
+      25.96,
+      "Vietnam SEA",
+      "Graphite"
+    ],
+    [
+      26.0,
+      "Vietnam SEA",
+      "Phantom"
+    ],
+    [
+      26.01,
+      "Graphite",
+      "Titanium"
+    ],
+    [
+      26.05,
+      "Low visibility",
+      "Burnt Sand"
+    ],
+    [
+      26.06,
+      "Desert",
+      "Pine Forest"
+    ],
+    [
+      26.08,
+      "Stealth",
+      "Pacific"
+    ],
+    [
+      26.1,
+      "Deep Jungle",
+      "Obsidian"
+    ],
+    [
+      26.12,
+      "Dry Grassland",
+      "Arctic Ghost"
+    ],
+    [
+      26.13,
+      "Burnt Sand",
+      "Storm Front"
+    ],
+    [
+      26.14,
+      "Dry Grassland",
+      "Gunmetal"
+    ],
+    [
+      26.14,
+      "Vietnam SEA",
+      "Silver Shadow"
+    ],
+    [
+      26.17,
+      "Oceanic",
+      "Low visibility"
+    ],
+    [
+      26.17,
+      "Pine Forest",
+      "Phantom"
+    ],
+    [
+      26.19,
+      "Burnt Sand",
+      "Phantom"
+    ],
+    [
+      26.28,
+      "Burnt Sand",
+      "Black Copper"
+    ],
+    [
+      26.28,
+      "Woodland",
+      "Sahara"
+    ],
+    [
+      26.31,
+      "Stealth",
+      "Alpine Stone"
+    ],
+    [
+      26.32,
+      "Vietnam SEA",
+      "Urban Night"
+    ],
+    [
+      26.36,
+      "Alpine Stone",
+      "Blackout"
+    ],
+    [
+      26.37,
+      "Desert",
+      "Low visibility"
+    ],
+    [
+      26.39,
+      "Low visibility",
+      "Sahara"
+    ],
+    [
+      26.4,
+      "High Altitude",
+      "Slate"
+    ],
+    [
+      26.4,
+      "Red Canyon",
+      "Deep Jungle"
+    ],
+    [
+      26.43,
+      "Arctic",
+      "Vietnam SEA"
+    ],
+    [
+      26.46,
+      "Woodland",
+      "Storm Front"
+    ],
+    [
+      26.47,
+      "Boreal",
+      "Glacier"
+    ],
+    [
+      26.49,
+      "Aggressor",
+      "Boreal"
+    ],
+    [
+      26.49,
+      "Stealth",
+      "Concrete"
+    ],
+    [
+      26.54,
+      "Concrete",
+      "Blackout"
+    ],
+    [
+      26.58,
+      "Desert",
+      "Woodland"
+    ],
+    [
+      26.58,
+      "High Altitude",
+      "Industrial Ash"
+    ],
+    [
+      26.58,
+      "High Altitude",
+      "Urban Ruin"
+    ],
+    [
+      26.66,
+      "Swamp",
+      "Silver Shadow"
+    ],
+    [
+      26.68,
+      "Boreal",
+      "Ice Storm"
+    ],
+    [
+      26.87,
+      "Oceanic",
+      "Glacier"
+    ],
+    [
+      26.87,
+      "Winter Forest",
+      "Graphite"
+    ],
+    [
+      26.88,
+      "Sahara",
+      "Silver Shadow"
+    ],
+    [
+      26.91,
+      "Autumn Forest",
+      "Carrier Gray"
+    ],
+    [
+      26.95,
+      "Blue Aggressor",
+      "Graphite"
+    ],
+    [
+      26.96,
+      "Swamp",
+      "Obsidian"
+    ],
+    [
+      26.98,
+      "Desert",
+      "Silver Shadow"
+    ],
+    [
+      27.05,
+      "Arctic",
+      "Sahara"
+    ],
+    [
+      27.09,
+      "Dust Devil",
+      "Slate"
+    ],
+    [
+      27.09,
+      "Oceanic",
+      "Arctic Ghost"
+    ],
+    [
+      27.11,
+      "Sahara",
+      "Dark Olive"
+    ],
+    [
+      27.15,
+      "Arctic",
+      "Swamp"
+    ],
+    [
+      27.15,
+      "Autumn Forest",
+      "Steelworks"
+    ],
+    [
+      27.16,
+      "Desert Night",
+      "Obsidian"
+    ],
+    [
+      27.16,
+      "Dust Devil",
+      "North Atlantic"
+    ],
+    [
+      27.16,
+      "Low visibility",
+      "Dark Olive"
+    ],
+    [
+      27.18,
+      "Black Copper",
+      "Titanium"
+    ],
+    [
+      27.18,
+      "Sahara",
+      "Boreal"
+    ],
+    [
+      27.19,
+      "Blue Aggressor",
+      "Midnight Blue"
+    ],
+    [
+      27.23,
+      "Desert Night",
+      "Blue Aggressor"
+    ],
+    [
+      27.35,
+      "Vietnam SEA",
+      "Polar Night"
+    ],
+    [
+      27.38,
+      "Desert",
+      "Dark Olive"
+    ],
+    [
+      27.4,
+      "Oceanic",
+      "Desert Night"
+    ],
+    [
+      27.45,
+      "Desert",
+      "Boreal"
+    ],
+    [
+      27.45,
+      "Outback",
+      "Phantom"
+    ],
+    [
+      27.47,
+      "Woodland",
+      "Polar Night"
+    ],
+    [
+      27.52,
+      "Autumn Forest",
+      "Silver Shadow"
+    ],
+    [
+      27.52,
+      "Dry Grassland",
+      "Polar Night"
+    ],
+    [
+      27.54,
+      "Carrier Gray",
+      "Midnight Blue"
+    ],
+    [
+      27.54,
+      "Desert",
+      "Carrier Gray"
+    ],
+    [
+      27.54,
+      "Dry Grassland",
+      "Graphite"
+    ],
+    [
+      27.54,
+      "Oceanic",
+      "High Altitude"
+    ],
+    [
+      27.54,
+      "Pine Forest",
+      "Silver Shadow"
+    ],
+    [
+      27.58,
+      "Burnt Sand",
+      "Slate"
+    ],
+    [
+      27.58,
+      "Woodland",
+      "Carrier Gray"
+    ],
+    [
+      27.59,
+      "Dry Grassland",
+      "Urban Night"
+    ],
+    [
+      27.59,
+      "Winter Forest",
+      "Black Copper"
+    ],
+    [
+      27.6,
+      "Outback",
+      "Silver Shadow"
+    ],
+    [
+      27.64,
+      "Carrier Gray",
+      "Black Copper"
+    ],
+    [
+      27.69,
+      "Blue Aggressor",
+      "Dark Olive"
+    ],
+    [
+      27.71,
+      "Aggressor",
+      "Gunmetal"
+    ],
+    [
+      27.73,
+      "Outback",
+      "Black Copper"
+    ],
+    [
+      27.74,
+      "Carrier Gray",
+      "Blackout"
+    ],
+    [
+      27.74,
+      "Stealth",
+      "Carrier Gray"
+    ],
+    [
+      27.76,
+      "Red Canyon",
+      "Carrier Gray"
+    ],
+    [
+      27.79,
+      "Pine Forest",
+      "Midnight Blue"
+    ],
+    [
+      27.86,
+      "Aggressor",
+      "Desert Night"
+    ],
+    [
+      27.9,
+      "Deep Jungle",
+      "Storm Front"
+    ],
+    [
+      27.91,
+      "Low visibility",
+      "Gunmetal"
+    ],
+    [
+      27.95,
+      "Sahara",
+      "Carrier Gray"
+    ],
+    [
+      28.02,
+      "Autumn Forest",
+      "Phantom"
+    ],
+    [
+      28.02,
+      "Swamp",
+      "Pacific"
+    ],
+    [
+      28.04,
+      "Arctic",
+      "Pine Forest"
+    ],
+    [
+      28.05,
+      "Desert Night",
+      "Glacier"
+    ],
+    [
+      28.06,
+      "Vietnam SEA",
+      "Arctic Ghost"
+    ],
+    [
+      28.07,
+      "Outback",
+      "Carrier Gray"
+    ],
+    [
+      28.11,
+      "Pine Forest",
+      "Deep Ocean"
+    ],
+    [
+      28.11,
+      "Red Canyon",
+      "Steelworks"
+    ],
+    [
+      28.13,
+      "Dust Devil",
+      "Deep Ocean"
+    ],
+    [
+      28.14,
+      "Woodland",
+      "Dust Devil"
+    ],
+    [
+      28.16,
+      "Pacific",
+      "Black Copper"
+    ],
+    [
+      28.23,
+      "Arctic Ghost",
+      "Dark Olive"
+    ],
+    [
+      28.26,
+      "Pine Forest",
+      "Pacific"
+    ],
+    [
+      28.26,
+      "Vietnam SEA",
+      "Low visibility"
+    ],
+    [
+      28.27,
+      "Swamp",
+      "Deep Ocean"
+    ],
+    [
+      28.3,
+      "Desert Night",
+      "Ice Storm"
+    ],
+    [
+      28.44,
+      "Desert Night",
+      "Midnight Blue"
+    ],
+    [
+      28.48,
+      "Pacific",
+      "Obsidian"
+    ],
+    [
+      28.5,
+      "Autumn Forest",
+      "Storm Front"
+    ],
+    [
+      28.5,
+      "Concrete",
+      "Midnight Blue"
+    ],
+    [
+      28.58,
+      "Low visibility",
+      "Outback"
+    ],
+    [
+      28.63,
+      "Stealth",
+      "Vietnam SEA"
+    ],
+    [
+      28.64,
+      "Woodland",
+      "Midnight Blue"
+    ],
+    [
+      28.68,
+      "Deep Jungle",
+      "Polar Night"
+    ],
+    [
+      28.7,
+      "Vietnam SEA",
+      "Blackout"
+    ],
+    [
+      28.72,
+      "Dry Grassland",
+      "Pacific"
+    ],
+    [
+      28.72,
+      "Low visibility",
+      "Autumn Forest"
+    ],
+    [
+      28.75,
+      "Deep Jungle",
+      "Carrier Gray"
+    ],
+    [
+      28.76,
+      "Burnt Sand",
+      "North Atlantic"
+    ],
+    [
+      28.82,
+      "Alpine Stone",
+      "Midnight Blue"
+    ],
+    [
+      28.82,
+      "Autumn Forest",
+      "Slate"
+    ],
+    [
+      28.84,
+      "Red Canyon",
+      "Storm Front"
+    ],
+    [
+      28.86,
+      "Arctic Ghost",
+      "Gunmetal"
+    ],
+    [
+      28.88,
+      "Deep Jungle",
+      "Midnight Blue"
+    ],
+    [
+      28.92,
+      "Vietnam SEA",
+      "Pacific"
+    ],
+    [
+      28.93,
+      "Boreal",
+      "High Altitude"
+    ],
+    [
+      28.94,
+      "Red Canyon",
+      "Silver Shadow"
+    ],
+    [
+      28.99,
+      "Outback",
+      "Steelworks"
+    ],
+    [
+      29.05,
+      "Arctic",
+      "Autumn Forest"
+    ],
+    [
+      29.1,
+      "Burnt Sand",
+      "Polar Night"
+    ],
+    [
+      29.12,
+      "Sahara",
+      "Phantom"
+    ],
+    [
+      29.14,
+      "Burnt Sand",
+      "Gunmetal"
+    ],
+    [
+      29.17,
+      "Blackout",
+      "Phantom"
+    ],
+    [
+      29.17,
+      "Stealth",
+      "Phantom"
+    ],
+    [
+      29.21,
+      "Phantom",
+      "Midnight Blue"
+    ],
+    [
+      29.24,
+      "Low visibility",
+      "Swamp"
+    ],
+    [
+      29.25,
+      "Arctic",
+      "Graphite"
+    ],
+    [
+      29.27,
+      "Red Canyon",
+      "Slate"
+    ],
+    [
+      29.32,
+      "Graphite",
+      "Silver Shadow"
+    ],
+    [
+      29.39,
+      "Red Canyon",
+      "Phantom"
+    ],
+    [
+      29.39,
+      "Swamp",
+      "Arctic Ghost"
+    ],
+    [
+      29.43,
+      "Swamp",
+      "Midnight Blue"
+    ],
+    [
+      29.49,
+      "Arctic",
+      "Red Canyon"
+    ],
+    [
+      29.5,
+      "Autumn Forest",
+      "Arctic Ghost"
+    ],
+    [
+      29.53,
+      "Stealth",
+      "Titanium"
+    ],
+    [
+      29.56,
+      "Ice Storm",
+      "Gunmetal"
+    ],
+    [
+      29.56,
+      "Phantom",
+      "Black Copper"
+    ],
+    [
+      29.59,
+      "Aggressor",
+      "Urban Night"
+    ],
+    [
+      29.59,
+      "Blackout",
+      "Titanium"
+    ],
+    [
+      29.74,
+      "Desert",
+      "Phantom"
+    ],
+    [
+      29.76,
+      "Alpine Stone",
+      "Obsidian"
+    ],
+    [
+      29.76,
+      "Autumn Forest",
+      "Gunmetal"
+    ],
+    [
+      29.77,
+      "Dry Grassland",
+      "Glacier"
+    ],
+    [
+      29.81,
+      "Woodland",
+      "Phantom"
+    ],
+    [
+      29.9,
+      "Low visibility",
+      "Urban Night"
+    ],
+    [
+      29.91,
+      "Sahara",
+      "Deep Jungle"
+    ],
+    [
+      29.93,
+      "Concrete",
+      "Obsidian"
+    ],
+    [
+      29.96,
+      "Woodland",
+      "Arctic"
+    ],
+    [
+      29.99,
+      "Blue Aggressor",
+      "Blackout"
+    ],
+    [
+      30.02,
+      "Outback",
+      "Storm Front"
+    ],
+    [
+      30.02,
+      "Vietnam SEA",
+      "Deep Ocean"
+    ],
+    [
+      30.05,
+      "Autumn Forest",
+      "North Atlantic"
+    ],
+    [
+      30.06,
+      "Desert",
+      "Glacier"
+    ],
+    [
+      30.08,
+      "Low visibility",
+      "Red Canyon"
+    ],
+    [
+      30.1,
+      "Dry Grassland",
+      "Deep Ocean"
+    ],
+    [
+      30.13,
+      "Stealth",
+      "Blue Aggressor"
+    ],
+    [
+      30.21,
+      "Dust Devil",
+      "Deep Jungle"
+    ],
+    [
+      30.21,
+      "Red Canyon",
+      "Arctic Ghost"
+    ],
+    [
+      30.26,
+      "Low visibility",
+      "Pine Forest"
+    ],
+    [
+      30.31,
+      "Burnt Sand",
+      "Urban Night"
+    ],
+    [
+      30.35,
+      "Red Canyon",
+      "Gunmetal"
+    ],
+    [
+      30.4,
+      "Woodland",
+      "Deep Ocean"
+    ],
+    [
+      30.42,
+      "Stealth",
+      "Dry Grassland"
+    ],
+    [
+      30.43,
+      "Stealth",
+      "Winter Forest"
+    ],
+    [
+      30.45,
+      "Winter Forest",
+      "Blackout"
+    ],
+    [
+      30.46,
+      "Desert",
+      "Deep Jungle"
+    ],
+    [
+      30.52,
+      "Dry Grassland",
+      "Blackout"
+    ],
+    [
+      30.54,
+      "Autumn Forest",
+      "Graphite"
+    ],
+    [
+      30.56,
+      "Desert Night",
+      "High Altitude"
+    ],
+    [
+      30.56,
+      "Outback",
+      "Slate"
+    ],
+    [
+      30.59,
+      "Burnt Sand",
+      "Graphite"
+    ],
+    [
+      30.59,
+      "Deep Jungle",
+      "Phantom"
+    ],
+    [
+      30.62,
+      "Deep Jungle",
+      "Deep Ocean"
+    ],
+    [
+      30.64,
+      "Desert",
+      "Storm Front"
+    ],
+    [
+      30.64,
+      "Dry Grassland",
+      "Ice Storm"
+    ],
+    [
+      30.66,
+      "Autumn Forest",
+      "Urban Night"
+    ],
+    [
+      30.67,
+      "Pine Forest",
+      "Arctic Ghost"
+    ],
+    [
+      30.68,
+      "Oceanic",
+      "Pine Forest"
+    ],
+    [
+      30.72,
+      "Glacier",
+      "Gunmetal"
+    ],
+    [
+      30.79,
+      "Woodland",
+      "Pacific"
+    ],
+    [
+      30.83,
+      "Desert",
+      "Ice Storm"
+    ],
+    [
+      30.83,
+      "Red Canyon",
+      "Graphite"
+    ],
+    [
+      30.84,
+      "Deep Jungle",
+      "Pacific"
+    ],
+    [
+      30.85,
+      "Carrier Gray",
+      "Obsidian"
+    ],
+    [
+      30.86,
+      "Outback",
+      "Arctic Ghost"
+    ],
+    [
+      30.89,
+      "Burnt Sand",
+      "Glacier"
+    ],
+    [
+      30.9,
+      "Aggressor",
+      "Dark Olive"
+    ],
+    [
+      30.9,
+      "Dust Devil",
+      "Gunmetal"
+    ],
+    [
+      30.91,
+      "Arctic Ghost",
+      "Urban Night"
+    ],
+    [
+      30.93,
+      "Burnt Sand",
+      "Pacific"
+    ],
+    [
+      30.93,
+      "Red Canyon",
+      "Urban Night"
+    ],
+    [
+      30.94,
+      "Woodland",
+      "Silver Shadow"
+    ],
+    [
+      30.96,
+      "Aggressor",
+      "Burnt Sand"
+    ],
+    [
+      31.01,
+      "Autumn Forest",
+      "Polar Night"
+    ],
+    [
+      31.05,
+      "Arctic",
+      "Outback"
+    ],
+    [
+      31.06,
+      "Burnt Sand",
+      "Ice Storm"
+    ],
+    [
+      31.1,
+      "Oceanic",
+      "Swamp"
+    ],
+    [
+      31.11,
+      "Glacier",
+      "Dark Olive"
+    ],
+    [
+      31.12,
+      "Sahara",
+      "Glacier"
+    ],
+    [
+      31.16,
+      "Ice Storm",
+      "Dark Olive"
+    ],
+    [
+      31.18,
+      "Red Canyon",
+      "North Atlantic"
+    ],
+    [
+      31.19,
+      "Sahara",
+      "Storm Front"
+    ],
+    [
+      31.22,
+      "Red Canyon",
+      "Polar Night"
+    ],
+    [
+      31.29,
+      "Aggressor",
+      "Dry Grassland"
+    ],
+    [
+      31.29,
+      "Desert",
+      "Steelworks"
+    ],
+    [
+      31.34,
+      "Desert",
+      "Aggressor"
+    ],
+    [
+      31.41,
+      "Vietnam SEA",
+      "Glacier"
+    ],
+    [
+      31.44,
+      "Midnight Blue",
+      "Titanium"
+    ],
+    [
+      31.58,
+      "Ice Storm",
+      "Urban Night"
+    ],
+    [
+      31.73,
+      "Outback",
+      "Gunmetal"
+    ],
+    [
+      31.75,
+      "Outback",
+      "North Atlantic"
+    ],
+    [
+      31.76,
+      "Sahara",
+      "Steelworks"
+    ],
+    [
+      31.79,
+      "Vietnam SEA",
+      "Obsidian"
+    ],
+    [
+      31.81,
+      "Sahara",
+      "Ice Storm"
+    ],
+    [
+      31.82,
+      "Arctic",
+      "Black Copper"
+    ],
+    [
+      31.85,
+      "Deep Jungle",
+      "Silver Shadow"
+    ],
+    [
+      31.87,
+      "High Altitude",
+      "Gunmetal"
+    ],
+    [
+      31.94,
+      "Arctic",
+      "Deep Jungle"
+    ],
+    [
+      32.04,
+      "Dry Grassland",
+      "High Altitude"
+    ],
+    [
+      32.08,
+      "Blue Aggressor",
+      "Black Copper"
+    ],
+    [
+      32.24,
+      "Dry Grassland",
+      "Blue Aggressor"
+    ],
+    [
+      32.26,
+      "Swamp",
+      "Blue Aggressor"
+    ],
+    [
+      32.32,
+      "Vietnam SEA",
+      "Ice Storm"
+    ],
+    [
+      32.33,
+      "Obsidian",
+      "Phantom"
+    ],
+    [
+      32.33,
+      "Woodland",
+      "Oceanic"
+    ],
+    [
+      32.35,
+      "Desert",
+      "High Altitude"
+    ],
+    [
+      32.37,
+      "Black Copper",
+      "Silver Shadow"
+    ],
+    [
+      32.41,
+      "Blue Aggressor",
+      "Obsidian"
+    ],
+    [
+      32.47,
+      "Burnt Sand",
+      "Deep Ocean"
+    ],
+    [
+      32.47,
+      "Outback",
+      "Graphite"
+    ],
+    [
+      32.52,
+      "Vietnam SEA",
+      "Blue Aggressor"
+    ],
+    [
+      32.54,
+      "Aggressor",
+      "Sahara"
+    ],
+    [
+      32.54,
+      "Oceanic",
+      "Deep Jungle"
+    ],
+    [
+      32.58,
+      "Aggressor",
+      "Vietnam SEA"
+    ],
+    [
+      32.6,
+      "Burnt Sand",
+      "High Altitude"
+    ],
+    [
+      32.6,
+      "Pine Forest",
+      "Blue Aggressor"
+    ],
+    [
+      32.63,
+      "Sahara",
+      "High Altitude"
+    ],
+    [
+      32.66,
+      "Dust Devil",
+      "Urban Night"
+    ],
+    [
+      32.69,
+      "Outback",
+      "Urban Night"
+    ],
+    [
+      32.71,
+      "Winter Forest",
+      "Midnight Blue"
+    ],
+    [
+      32.74,
+      "Arctic",
+      "Blackout"
+    ],
+    [
+      32.74,
+      "Arctic",
+      "Stealth"
+    ],
+    [
+      32.81,
+      "Glacier",
+      "Urban Night"
+    ],
+    [
+      32.83,
+      "Blackout",
+      "Silver Shadow"
+    ],
+    [
+      32.83,
+      "Stealth",
+      "Silver Shadow"
+    ],
+    [
+      32.93,
+      "Outback",
+      "Polar Night"
+    ],
+    [
+      32.93,
+      "Stealth",
+      "Red Canyon"
+    ],
+    [
+      32.94,
+      "Midnight Blue",
+      "Silver Shadow"
+    ],
+    [
+      32.98,
+      "Arctic",
+      "Midnight Blue"
+    ],
+    [
+      33.02,
+      "High Altitude",
+      "Dark Olive"
+    ],
+    [
+      33.03,
+      "Obsidian",
+      "Titanium"
+    ],
+    [
+      33.08,
+      "Stealth",
+      "Autumn Forest"
+    ],
+    [
+      33.11,
+      "Aggressor",
+      "Swamp"
+    ],
+    [
+      33.17,
+      "Autumn Forest",
+      "Pacific"
+    ],
+    [
+      33.18,
+      "Swamp",
+      "Glacier"
+    ],
+    [
+      33.23,
+      "Low visibility",
+      "Graphite"
+    ],
+    [
+      33.26,
+      "Stealth",
+      "Burnt Sand"
+    ],
+    [
+      33.28,
+      "Woodland",
+      "Arctic Ghost"
+    ],
+    [
+      33.37,
+      "Autumn Forest",
+      "Blackout"
+    ],
+    [
+      33.38,
+      "Red Canyon",
+      "Blackout"
+    ],
+    [
+      33.46,
+      "Burnt Sand",
+      "Blue Aggressor"
+    ],
+    [
+      33.5,
+      "Swamp",
+      "Ice Storm"
+    ],
+    [
+      33.53,
+      "Burnt Sand",
+      "Blackout"
+    ],
+    [
+      33.54,
+      "Oceanic",
+      "Dust Devil"
+    ],
+    [
+      33.55,
+      "Aggressor",
+      "Graphite"
+    ],
+    [
+      33.61,
+      "Oceanic",
+      "Vietnam SEA"
+    ],
+    [
+      33.65,
+      "Woodland",
+      "Low visibility"
+    ],
+    [
+      33.7,
+      "Winter Forest",
+      "Obsidian"
+    ],
+    [
+      33.74,
+      "Vietnam SEA",
+      "Midnight Blue"
+    ],
+    [
+      33.77,
+      "Dry Grassland",
+      "Obsidian"
+    ],
+    [
+      33.82,
+      "High Altitude",
+      "Urban Night"
+    ],
+    [
+      33.94,
+      "Desert",
+      "Polar Night"
+    ],
+    [
+      33.99,
+      "Aggressor",
+      "Pine Forest"
+    ],
+    [
+      34.07,
+      "Red Canyon",
+      "Pacific"
+    ],
+    [
+      34.15,
+      "Oceanic",
+      "Dry Grassland"
+    ],
+    [
+      34.19,
+      "Dust Devil",
+      "Black Copper"
+    ],
+    [
+      34.21,
+      "Arctic Ghost",
+      "Graphite"
+    ],
+    [
+      34.21,
+      "Autumn Forest",
+      "Glacier"
+    ],
+    [
+      34.3,
+      "Vietnam SEA",
+      "High Altitude"
+    ],
+    [
+      34.33,
+      "Pine Forest",
+      "Glacier"
+    ],
+    [
+      34.37,
+      "Desert",
+      "Slate"
+    ],
+    [
+      34.4,
+      "Autumn Forest",
+      "Deep Ocean"
+    ],
+    [
+      34.45,
+      "Pine Forest",
+      "Ice Storm"
+    ],
+    [
+      34.52,
+      "Autumn Forest",
+      "Ice Storm"
+    ],
+    [
+      34.52,
+      "Sahara",
+      "Slate"
+    ],
+    [
+      34.63,
+      "Sahara",
+      "Polar Night"
+    ],
+    [
+      34.65,
+      "Aggressor",
+      "Autumn Forest"
+    ],
+    [
+      34.68,
+      "Outback",
+      "Glacier"
+    ],
+    [
+      34.69,
+      "Deep Jungle",
+      "Arctic Ghost"
+    ],
+    [
+      34.73,
+      "Dust Devil",
+      "Graphite"
+    ],
+    [
+      34.74,
+      "Desert",
+      "Pacific"
+    ],
+    [
+      34.75,
+      "Outback",
+      "Pacific"
+    ],
+    [
+      34.79,
+      "Low visibility",
+      "Deep Jungle"
+    ],
+    [
+      34.82,
+      "Aggressor",
+      "Red Canyon"
+    ],
+    [
+      34.91,
+      "Stealth",
+      "Outback"
+    ],
+    [
+      34.96,
+      "Red Canyon",
+      "Deep Ocean"
+    ],
+    [
+      34.99,
+      "Desert",
+      "North Atlantic"
+    ],
+    [
+      35.02,
+      "Woodland",
+      "Blue Aggressor"
+    ],
+    [
+      35.14,
+      "Outback",
+      "Blackout"
+    ],
+    [
+      35.23,
+      "Outback",
+      "High Altitude"
+    ],
+    [
+      35.24,
+      "Aggressor",
+      "Midnight Blue"
+    ],
+    [
+      35.26,
+      "Sahara",
+      "North Atlantic"
+    ],
+    [
+      35.29,
+      "Outback",
+      "Ice Storm"
+    ],
+    [
+      35.31,
+      "Red Canyon",
+      "Ice Storm"
+    ],
+    [
+      35.35,
+      "Dry Grassland",
+      "Midnight Blue"
+    ],
+    [
+      35.35,
+      "Ice Storm",
+      "Graphite"
+    ],
+    [
+      35.36,
+      "Sahara",
+      "Black Copper"
+    ],
+    [
+      35.43,
+      "Sahara",
+      "Pacific"
+    ],
+    [
+      35.45,
+      "Deep Jungle",
+      "Blue Aggressor"
+    ],
+    [
+      35.47,
+      "Autumn Forest",
+      "High Altitude"
+    ],
+    [
+      35.53,
+      "Swamp",
+      "High Altitude"
+    ],
+    [
+      35.64,
+      "Desert",
+      "Black Copper"
+    ],
+    [
+      35.64,
+      "Red Canyon",
+      "Glacier"
+    ],
+    [
+      35.81,
+      "Outback",
+      "Deep Ocean"
+    ],
+    [
+      35.91,
+      "Arctic",
+      "Obsidian"
+    ],
+    [
+      35.95,
+      "Low visibility",
+      "Black Copper"
+    ],
+    [
+      36.02,
+      "Obsidian",
+      "Silver Shadow"
+    ],
+    [
+      36.13,
+      "Aggressor",
+      "Outback"
+    ],
+    [
+      36.16,
+      "Autumn Forest",
+      "Blue Aggressor"
+    ],
+    [
+      36.17,
+      "Woodland",
+      "Aggressor"
+    ],
+    [
+      36.28,
+      "Red Canyon",
+      "Blue Aggressor"
+    ],
+    [
+      36.39,
+      "Glacier",
+      "Graphite"
+    ],
+    [
+      36.41,
+      "Autumn Forest",
+      "Obsidian"
+    ],
+    [
+      36.41,
+      "Red Canyon",
+      "Obsidian"
+    ],
+    [
+      36.42,
+      "Oceanic",
+      "Burnt Sand"
+    ],
+    [
+      36.45,
+      "Desert",
+      "Blue Aggressor"
+    ],
+    [
+      36.45,
+      "Red Canyon",
+      "High Altitude"
+    ],
+    [
+      36.48,
+      "Pine Forest",
+      "High Altitude"
+    ],
+    [
+      36.49,
+      "Arctic Ghost",
+      "Black Copper"
+    ],
+    [
+      36.57,
+      "Desert",
+      "Gunmetal"
+    ],
+    [
+      36.71,
+      "Stealth",
+      "Low visibility"
+    ],
+    [
+      36.74,
+      "Low visibility",
+      "Blackout"
+    ],
+    [
+      36.75,
+      "Stealth",
+      "Aggressor"
+    ],
+    [
+      36.77,
+      "Sahara",
+      "Gunmetal"
+    ],
+    [
+      36.81,
+      "Aggressor",
+      "Blackout"
+    ],
+    [
+      36.83,
+      "Burnt Sand",
+      "Obsidian"
+    ],
+    [
+      36.87,
+      "Aggressor",
+      "Black Copper"
+    ],
+    [
+      36.91,
+      "Low visibility",
+      "Midnight Blue"
+    ],
+    [
+      37.22,
+      "Sahara",
+      "Blue Aggressor"
+    ],
+    [
+      37.33,
+      "Woodland",
+      "Ice Storm"
+    ],
+    [
+      37.43,
+      "Ice Storm",
+      "Midnight Blue"
+    ],
+    [
+      37.43,
+      "Woodland",
+      "Glacier"
+    ],
+    [
+      37.52,
+      "Deep Jungle",
+      "Glacier"
+    ],
+    [
+      37.53,
+      "Desert",
+      "Deep Ocean"
+    ],
+    [
+      37.55,
+      "Outback",
+      "Blue Aggressor"
+    ],
+    [
+      37.56,
+      "High Altitude",
+      "Graphite"
+    ],
+    [
+      37.73,
+      "Arctic Ghost",
+      "Blackout"
+    ],
+    [
+      37.73,
+      "Stealth",
+      "Arctic Ghost"
+    ],
+    [
+      37.77,
+      "Aggressor",
+      "Deep Jungle"
+    ],
+    [
+      37.9,
+      "Arctic Ghost",
+      "Midnight Blue"
+    ],
+    [
+      37.92,
+      "Sahara",
+      "Deep Ocean"
+    ],
+    [
+      37.95,
+      "Oceanic",
+      "Autumn Forest"
+    ],
+    [
+      37.96,
+      "Desert",
+      "Urban Night"
+    ],
+    [
+      38.1,
+      "Stealth",
+      "Dust Devil"
+    ],
+    [
+      38.12,
+      "Deep Jungle",
+      "Ice Storm"
+    ],
+    [
+      38.13,
+      "Sahara",
+      "Urban Night"
+    ],
+    [
+      38.24,
+      "Dust Devil",
+      "Blackout"
+    ],
+    [
+      38.24,
+      "Oceanic",
+      "Red Canyon"
+    ],
+    [
+      38.37,
+      "Outback",
+      "Obsidian"
+    ],
+    [
+      38.61,
+      "Burnt Sand",
+      "Midnight Blue"
+    ],
+    [
+      38.76,
+      "Ice Storm",
+      "Blackout"
+    ],
+    [
+      38.8,
+      "Stealth",
+      "Ice Storm"
+    ],
+    [
+      38.87,
+      "Ice Storm",
+      "Black Copper"
+    ],
+    [
+      38.89,
+      "Autumn Forest",
+      "Midnight Blue"
+    ],
+    [
+      38.92,
+      "Glacier",
+      "Midnight Blue"
+    ],
+    [
+      38.96,
+      "Desert",
+      "Graphite"
+    ],
+    [
+      38.96,
+      "Sahara",
+      "Graphite"
+    ],
+    [
+      39.06,
+      "Red Canyon",
+      "Midnight Blue"
+    ],
+    [
+      39.57,
+      "Aggressor",
+      "Obsidian"
+    ],
+    [
+      39.73,
+      "Glacier",
+      "Black Copper"
+    ],
+    [
+      39.74,
+      "Woodland",
+      "High Altitude"
+    ],
+    [
+      39.86,
+      "High Altitude",
+      "Midnight Blue"
+    ],
+    [
+      39.87,
+      "Glacier",
+      "Blackout"
+    ],
+    [
+      39.94,
+      "Low visibility",
+      "Obsidian"
+    ],
+    [
+      39.94,
+      "Oceanic",
+      "Outback"
+    ],
+    [
+      39.96,
+      "Stealth",
+      "Glacier"
+    ],
+    [
+      40.44,
+      "Deep Jungle",
+      "High Altitude"
+    ],
+    [
+      40.62,
+      "Outback",
+      "Midnight Blue"
+    ],
+    [
+      40.93,
+      "Dust Devil",
+      "Midnight Blue"
+    ],
+    [
+      40.95,
+      "Arctic Ghost",
+      "Obsidian"
+    ],
+    [
+      40.98,
+      "High Altitude",
+      "Blackout"
+    ],
+    [
+      41.01,
+      "Stealth",
+      "High Altitude"
+    ],
+    [
+      41.1,
+      "High Altitude",
+      "Black Copper"
+    ],
+    [
+      41.65,
+      "Desert",
+      "Oceanic"
+    ],
+    [
+      41.7,
+      "Dust Devil",
+      "Obsidian"
+    ],
+    [
+      41.75,
+      "Ice Storm",
+      "Obsidian"
+    ],
+    [
+      41.82,
+      "Stealth",
+      "Sahara"
+    ],
+    [
+      41.83,
+      "Desert",
+      "Stealth"
+    ],
+    [
+      42.09,
+      "Sahara",
+      "Blackout"
+    ],
+    [
+      42.13,
+      "Desert",
+      "Blackout"
+    ],
+    [
+      42.4,
+      "Oceanic",
+      "Sahara"
+    ],
+    [
+      42.91,
+      "Glacier",
+      "Obsidian"
+    ],
+    [
+      44.02,
+      "High Altitude",
+      "Obsidian"
+    ],
+    [
+      45.3,
+      "Desert",
+      "Obsidian"
+    ],
+    [
+      45.38,
+      "Sahara",
+      "Obsidian"
+    ],
+    [
+      46.64,
+      "Desert",
+      "Midnight Blue"
+    ],
+    [
+      46.71,
+      "Sahara",
+      "Midnight Blue"
+    ]
+  ],
+  "closest_internal_color_delta_e76": [
+    [
+      6.05,
+      "Phantom"
+    ],
+    [
+      6.91,
+      "Midnight Blue"
+    ],
+    [
+      6.98,
+      "Graphite"
+    ],
+    [
+      7.03,
+      "Black Copper"
+    ],
+    [
+      7.09,
+      "Blackout"
+    ],
+    [
+      7.59,
+      "Stealth"
+    ],
+    [
+      7.79,
+      "Obsidian"
+    ],
+    [
+      7.92,
+      "Slate"
+    ],
+    [
+      8.47,
+      "Low visibility"
+    ],
+    [
+      8.47,
+      "Urban Night"
+    ],
+    [
+      8.58,
+      "Silver Shadow"
+    ],
+    [
+      8.6,
+      "Boreal"
+    ],
+    [
+      8.66,
+      "Dark Olive"
+    ],
+    [
+      8.76,
+      "Swamp"
+    ],
+    [
+      9.31,
+      "Gunmetal"
+    ],
+    [
+      9.5,
+      "North Atlantic"
+    ],
+    [
+      9.88,
+      "Dust Devil"
+    ],
+    [
+      10.29,
+      "Oceanic"
+    ],
+    [
+      10.34,
+      "Titanium"
+    ],
+    [
+      10.47,
+      "High Altitude"
+    ],
+    [
+      10.72,
+      "Deep Jungle"
+    ],
+    [
+      11.37,
+      "Autumn Forest"
+    ],
+    [
+      11.43,
+      "Deep Ocean"
+    ],
+    [
+      11.76,
+      "Dry Grassland"
+    ],
+    [
+      11.92,
+      "Outback"
+    ],
+    [
+      12.0,
+      "Industrial Ash"
+    ],
+    [
+      12.09,
+      "Winter Forest"
+    ],
+    [
+      12.23,
+      "Vietnam SEA"
+    ],
+    [
+      12.35,
+      "Glacier"
+    ],
+    [
+      12.54,
+      "Urban Ruin"
+    ],
+    [
+      12.62,
+      "Choco Chip"
+    ],
+    [
+      12.67,
+      "Carrier Gray"
+    ],
+    [
+      12.73,
+      "Pacific"
+    ],
+    [
+      12.73,
+      "Pine Forest"
+    ],
+    [
+      12.79,
+      "Steelworks"
+    ],
+    [
+      12.96,
+      "Burnt Sand"
+    ],
+    [
+      13.03,
+      "Concrete"
+    ],
+    [
+      13.41,
+      "Sahara"
+    ],
+    [
+      13.87,
+      "Alpine Stone"
+    ],
+    [
+      14.15,
+      "Desert Night"
+    ],
+    [
+      14.31,
+      "Woodland"
+    ],
+    [
+      14.57,
+      "Polar Night"
+    ],
+    [
+      14.7,
+      "Blue Aggressor"
+    ],
+    [
+      14.76,
+      "Ice Storm"
+    ],
+    [
+      14.94,
+      "Storm Front"
+    ],
+    [
+      15.69,
+      "Red Canyon"
+    ],
+    [
+      15.72,
+      "Aggressor"
+    ],
+    [
+      16.12,
+      "Arctic Ghost"
+    ],
+    [
+      16.41,
+      "Desert"
+    ],
+    [
+      22.26,
+      "Arctic"
+    ]
+  ],
+  "pattern_pairs_mean_pixel_correlation": [
+    [
+      0.975,
+      "Flecktarn",
+      "Micro Digital"
+    ],
+    [
+      0.952,
+      "Stormcloud",
+      "Spray Paint"
+    ],
+    [
+      0.907,
+      "Splinter",
+      "Geometric"
+    ],
+    [
+      0.892,
+      "Marshland",
+      "Stormcloud"
+    ],
+    [
+      0.886,
+      "Tundra",
+      "Spray Paint"
+    ],
+    [
+      0.883,
+      "Marshland",
+      "Spray Paint"
+    ],
+    [
+      0.86,
+      "Tundra",
+      "Stormcloud"
+    ],
+    [
+      0.859,
+      "Hexagonal",
+      "Mosaic"
+    ],
+    [
+      0.846,
+      "Stormcloud",
+      "Phantom"
+    ],
+    [
+      0.82,
+      "Spray Paint",
+      "Phantom"
+    ],
+    [
+      0.813,
+      "Multiscale",
+      "Stormcloud"
+    ],
+    [
+      0.801,
+      "Marshland",
+      "Phantom"
+    ],
+    [
+      0.784,
+      "Multiscale",
+      "Spray Paint"
+    ],
+    [
+      0.782,
+      "Two tone",
+      "Adaptive Gradient"
+    ],
+    [
+      0.773,
+      "Marshland",
+      "Tundra"
+    ],
+    [
+      0.769,
+      "Stormcloud",
+      "Spectral"
+    ],
+    [
+      0.769,
+      "Marshland",
+      "Multiscale"
+    ],
+    [
+      0.757,
+      "Stormcloud",
+      "Quantum Fragment"
+    ],
+    [
+      0.752,
+      "Spray Paint",
+      "Spectral"
+    ],
+    [
+      0.752,
+      "Distressed Stencil",
+      "Circuit"
+    ],
+    [
+      0.734,
+      "Tundra",
+      "Phantom"
+    ],
+    [
+      0.731,
+      "Multiscale",
+      "Phantom"
+    ],
+    [
+      0.727,
+      "Spray Paint",
+      "Quantum Fragment"
+    ],
+    [
+      0.724,
+      "Marshland",
+      "Spectral"
+    ],
+    [
+      0.712,
+      "Marshland",
+      "Quantum Fragment"
+    ],
+    [
+      0.705,
+      "Multiscale",
+      "Tundra"
+    ],
+    [
+      0.688,
+      "Phantom",
+      "Spectral"
+    ],
+    [
+      0.686,
+      "Tundra",
+      "Spectral"
+    ],
+    [
+      0.673,
+      "Quantum Fragment",
+      "Phantom"
+    ],
+    [
+      0.668,
+      "Multiscale",
+      "Spectral"
+    ],
+    [
+      0.641,
+      "Multiscale",
+      "Quantum Fragment"
+    ],
+    [
+      0.634,
+      "Tundra",
+      "Quantum Fragment"
+    ],
+    [
+      0.611,
+      "Marshland",
+      "Carbon Mist"
+    ],
+    [
+      0.601,
+      "Quantum Fragment",
+      "Spectral"
+    ],
+    [
+      0.498,
+      "Stormcloud",
+      "Topographic"
+    ],
+    [
+      0.479,
+      "Spray Paint",
+      "Topographic"
+    ],
+    [
+      0.468,
+      "Volcanic",
+      "Coastal Reef"
+    ],
+    [
+      0.466,
+      "Marshland",
+      "Topographic"
+    ],
+    [
+      0.449,
+      "Tundra",
+      "Topographic"
+    ],
+    [
+      0.448,
+      "Macro Digital",
+      "Spectral"
+    ],
+    [
+      0.438,
+      "Topographic",
+      "Phantom"
+    ],
+    [
+      0.432,
+      "Multiscale",
+      "Topographic"
+    ],
+    [
+      0.429,
+      "Stormcloud",
+      "Anomaly"
+    ],
+    [
+      0.425,
+      "Stormcloud",
+      "Stencil Mesh"
+    ],
+    [
+      0.424,
+      "Tundra",
+      "Coastal Reef"
+    ],
+    [
+      0.419,
+      "Spray Paint",
+      "Anomaly"
+    ],
+    [
+      0.409,
+      "Spray Paint",
+      "Stencil Mesh"
+    ],
+    [
+      0.405,
+      "Topographic",
+      "Spectral"
+    ],
+    [
+      0.405,
+      "Marshland",
+      "Anomaly"
+    ],
+    [
+      0.404,
+      "Spray Paint",
+      "Carbon Mist"
+    ],
+    [
+      0.401,
+      "Marshland",
+      "Stencil Mesh"
+    ],
+    [
+      0.392,
+      "Topographic",
+      "Quantum Fragment"
+    ],
+    [
+      0.392,
+      "Phantom",
+      "Anomaly"
+    ],
+    [
+      0.384,
+      "Organic",
+      "Choco chip"
+    ],
+    [
+      0.381,
+      "Tundra",
+      "Stencil Mesh"
+    ],
+    [
+      0.381,
+      "Tundra",
+      "Anomaly"
+    ],
+    [
+      0.38,
+      "Stencil Mesh",
+      "Phantom"
+    ],
+    [
+      0.371,
+      "Multiscale",
+      "Anomaly"
+    ],
+    [
+      0.365,
+      "Stormcloud",
+      "Carbon Mist"
+    ],
+    [
+      0.364,
+      "Multiscale",
+      "Stencil Mesh"
+    ],
+    [
+      0.364,
+      "Flecktarn",
+      "Stormcloud"
+    ],
+    [
+      0.363,
+      "Stormcloud",
+      "Adaptive Gradient"
+    ],
+    [
+      0.355,
+      "Spray Paint",
+      "Adaptive Gradient"
+    ],
+    [
+      0.355,
+      "Multiscale",
+      "Volcanic"
+    ],
+    [
+      0.354,
+      "Tundra",
+      "Volcanic"
+    ],
+    [
+      0.353,
+      "Flecktarn",
+      "Spray Paint"
+    ],
+    [
+      0.349,
+      "Marshland",
+      "Adaptive Gradient"
+    ],
+    [
+      0.345,
+      "Stencil Mesh",
+      "Spectral"
+    ],
+    [
+      0.345,
+      "Spectral",
+      "Anomaly"
+    ],
+    [
+      0.345,
+      "Flecktarn",
+      "Marshland"
+    ],
+    [
+      0.34,
+      "Carbon Mist",
+      "Phantom"
+    ],
+    [
+      0.334,
+      "Stencil Mesh",
+      "Quantum Fragment"
+    ],
+    [
+      0.33,
+      "Flecktarn",
+      "Phantom"
+    ],
+    [
+      0.327,
+      "Multiscale",
+      "Carbon Mist"
+    ],
+    [
+      0.327,
+      "Multiscale",
+      "Adaptive Gradient"
+    ],
+    [
+      0.327,
+      "Flecktarn",
+      "Multiscale"
+    ],
+    [
+      0.32,
+      "Quantum Fragment",
+      "Anomaly"
+    ],
+    [
+      0.315,
+      "Flecktarn",
+      "Tundra"
+    ],
+    [
+      0.314,
+      "Adaptive Gradient",
+      "Phantom"
+    ],
+    [
+      0.312,
+      "Tundra",
+      "Carbon Mist"
+    ],
+    [
+      0.311,
+      "Carbon Mist",
+      "Spectral"
+    ],
+    [
+      0.31,
+      "Flecktarn",
+      "Spectral"
+    ],
+    [
+      0.3,
+      "Stormcloud",
+      "Micro Digital"
+    ],
+    [
+      0.291,
+      "Spray Paint",
+      "Micro Digital"
+    ],
+    [
+      0.29,
+      "Tundra",
+      "Adaptive Gradient"
+    ],
+    [
+      0.284,
+      "Marshland",
+      "Micro Digital"
+    ],
+    [
+      0.283,
+      "Carbon Mist",
+      "Quantum Fragment"
+    ],
+    [
+      0.282,
+      "Quantum Fragment",
+      "Adaptive Gradient"
+    ],
+    [
+      0.282,
+      "Flecktarn",
+      "Quantum Fragment"
+    ],
+    [
+      0.281,
+      "Coastal Reef",
+      "Spray Paint"
+    ],
+    [
+      0.272,
+      "Multiscale",
+      "Micro Digital"
+    ],
+    [
+      0.272,
+      "Micro Digital",
+      "Phantom"
+    ],
+    [
+      0.259,
+      "Tundra",
+      "Micro Digital"
+    ],
+    [
+      0.256,
+      "Micro Digital",
+      "Spectral"
+    ],
+    [
+      0.247,
+      "Volcanic",
+      "Stormcloud"
+    ],
+    [
+      0.247,
+      "Adaptive Gradient",
+      "Spectral"
+    ],
+    [
+      0.23,
+      "Micro Digital",
+      "Quantum Fragment"
+    ],
+    [
+      0.227,
+      "Volcanic",
+      "Spray Paint"
+    ],
+    [
+      0.225,
+      "Topographic",
+      "Anomaly"
+    ],
+    [
+      0.224,
+      "Stencil Mesh",
+      "Topographic"
+    ],
+    [
+      0.22,
+      "Carbon Mist",
+      "Distressed Stencil"
+    ],
+    [
+      0.217,
+      "Marshland",
+      "Volcanic"
+    ],
+    [
+      0.213,
+      "Frostbite",
+      "Volcanic"
+    ],
+    [
+      0.202,
+      "Coastal Reef",
+      "Stormcloud"
+    ],
+    [
+      0.198,
+      "Multiscale",
+      "Frostbite"
+    ],
+    [
+      0.196,
+      "Flecktarn",
+      "Topographic"
+    ],
+    [
+      0.195,
+      "Topographic",
+      "Adaptive Gradient"
+    ],
+    [
+      0.191,
+      "Stencil Mesh",
+      "Anomaly"
+    ],
+    [
+      0.19,
+      "Topographic",
+      "Carbon Mist"
+    ],
+    [
+      0.182,
+      "Volcanic",
+      "Phantom"
+    ],
+    [
+      0.179,
+      "Carbon Mist",
+      "Anomaly"
+    ],
+    [
+      0.176,
+      "Flecktarn",
+      "Anomaly"
+    ],
+    [
+      0.173,
+      "Adaptive Gradient",
+      "Anomaly"
+    ],
+    [
+      0.172,
+      "Stencil Mesh",
+      "Carbon Mist"
+    ],
+    [
+      0.171,
+      "Rainfall",
+      "Stormcloud"
+    ],
+    [
+      0.167,
+      "Rainfall",
+      "Spray Paint"
+    ],
+    [
+      0.166,
+      "Volcanic",
+      "Quantum Fragment"
+    ],
+    [
+      0.166,
+      "Stormcloud",
+      "Ghost Stripe"
+    ],
+    [
+      0.165,
+      "Carbon Mist",
+      "Adaptive Gradient"
+    ],
+    [
+      0.164,
+      "Rainfall",
+      "Marshland"
+    ],
+    [
+      0.163,
+      "Stencil Mesh",
+      "Adaptive Gradient"
+    ],
+    [
+      0.163,
+      "Spray Paint",
+      "Ghost Stripe"
+    ],
+    [
+      0.161,
+      "Topographic",
+      "Micro Digital"
+    ],
+    [
+      0.16,
+      "Volcanic",
+      "Topographic"
+    ],
+    [
+      0.16,
+      "Volcanic",
+      "Spectral"
+    ],
+    [
+      0.16,
+      "Flecktarn",
+      "Stencil Mesh"
+    ],
+    [
+      0.158,
+      "Rainfall",
+      "Phantom"
+    ],
+    [
+      0.155,
+      "Brushstroke",
+      "Multiscale"
+    ],
+    [
+      0.154,
+      "Marshland",
+      "Ghost Stripe"
+    ],
+    [
+      0.153,
+      "Flecktarn",
+      "Adaptive Gradient"
+    ],
+    [
+      0.152,
+      "Multiscale",
+      "Ghost Stripe"
+    ],
+    [
+      0.149,
+      "Volcanic",
+      "Stencil Mesh"
+    ],
+    [
+      0.149,
+      "Flecktarn",
+      "Carbon Mist"
+    ],
+    [
+      0.148,
+      "Rainfall",
+      "Spectral"
+    ],
+    [
+      0.148,
+      "Rainfall",
+      "Multiscale"
+    ],
+    [
+      0.146,
+      "Rainfall",
+      "Tundra"
+    ],
+    [
+      0.146,
+      "Micro Digital",
+      "Anomaly"
+    ],
+    [
+      0.14,
+      "Tundra",
+      "Ghost Stripe"
+    ],
+    [
+      0.131,
+      "Ghost Stripe",
+      "Phantom"
+    ],
+    [
+      0.13,
+      "Stencil Mesh",
+      "Micro Digital"
+    ],
+    [
+      0.13,
+      "Lizard",
+      "Coastal Reef"
+    ],
+    [
+      0.13,
+      "Ghost Stripe",
+      "Spectral"
+    ],
+    [
+      0.128,
+      "Two tone",
+      "Obsidian"
+    ],
+    [
+      0.128,
+      "Sandstone",
+      "Ghost Stripe"
+    ],
+    [
+      0.128,
+      "Rainfall",
+      "Quantum Fragment"
+    ],
+    [
+      0.126,
+      "Stormcloud",
+      "Hexagonal"
+    ],
+    [
+      0.126,
+      "Ghost Stripe",
+      "Quantum Fragment"
+    ],
+    [
+      0.125,
+      "Micro Digital",
+      "Adaptive Gradient"
+    ],
+    [
+      0.124,
+      "Micro Digital",
+      "Carbon Mist"
+    ],
+    [
+      0.124,
+      "Adaptive Gradient",
+      "Obsidian"
+    ],
+    [
+      0.123,
+      "Coastal Reef",
+      "Spectral"
+    ],
+    [
+      0.122,
+      "Marshland",
+      "Coastal Reef"
+    ],
+    [
+      0.122,
+      "Brushstroke",
+      "Dragon Scale"
+    ],
+    [
+      0.12,
+      "Spray Paint",
+      "Hexagonal"
+    ],
+    [
+      0.12,
+      "Marshland",
+      "Hexagonal"
+    ],
+    [
+      0.119,
+      "Multiscale",
+      "Hexagonal"
+    ],
+    [
+      0.119,
+      "Brushstroke",
+      "Frostbite"
+    ],
+    [
+      0.117,
+      "Stormcloud",
+      "Reptilian"
+    ],
+    [
+      0.116,
+      "Marshland",
+      "Reptilian"
+    ],
+    [
+      0.114,
+      "Reptilian",
+      "Phantom"
+    ],
+    [
+      0.113,
+      "Spray Paint",
+      "Reptilian"
+    ],
+    [
+      0.112,
+      "Coastal Reef",
+      "Phantom"
+    ],
+    [
+      0.108,
+      "Hexagonal",
+      "Phantom"
+    ],
+    [
+      0.103,
+      "Hexagonal",
+      "Quantum Fragment"
+    ],
+    [
+      0.102,
+      "Tundra",
+      "Reptilian"
+    ],
+    [
+      0.102,
+      "Multiscale",
+      "Reptilian"
+    ],
+    [
+      0.102,
+      "Dragon Scale",
+      "Phantom"
+    ],
+    [
+      0.101,
+      "Tundra",
+      "Monolith"
+    ],
+    [
+      0.101,
+      "Tundra",
+      "Dragon Scale"
+    ],
+    [
+      0.101,
+      "Stormcloud",
+      "Dragon Scale"
+    ],
+    [
+      0.101,
+      "Coastal Reef",
+      "Digital Tiger"
+    ],
+    [
+      0.101,
+      "Brushstroke",
+      "Volcanic"
+    ],
+    [
+      0.1,
+      "Multiscale",
+      "Coastal Reef"
+    ],
+    [
+      0.098,
+      "Spray Paint",
+      "Dragon Scale"
+    ],
+    [
+      0.097,
+      "Tundra",
+      "Hexagonal"
+    ],
+    [
+      0.096,
+      "Coastal Reef",
+      "Topographic"
+    ],
+    [
+      0.095,
+      "Hexagonal",
+      "Spectral"
+    ],
+    [
+      0.094,
+      "Ghost Stripe",
+      "Adaptive Gradient"
+    ],
+    [
+      0.093,
+      "Reptilian",
+      "Quantum Fragment"
+    ],
+    [
+      0.093,
+      "Rainfall",
+      "Topographic"
+    ],
+    [
+      0.093,
+      "Coastal Reef",
+      "Quantum Fragment"
+    ],
+    [
+      0.091,
+      "Rainfall",
+      "Anomaly"
+    ],
+    [
+      0.09,
+      "Spray Paint",
+      "Monolith"
+    ],
+    [
+      0.09,
+      "Reptilian",
+      "Spectral"
+    ],
+    [
+      0.09,
+      "Multiscale",
+      "Dragon Scale"
+    ],
+    [
+      0.09,
+      "Marshland",
+      "Dragon Scale"
+    ],
+    [
+      0.09,
+      "Coastal Reef",
+      "Stencil Mesh"
+    ],
+    [
+      0.089,
+      "Monolith",
+      "Spectral"
+    ],
+    [
+      0.086,
+      "Stormcloud",
+      "Monolith"
+    ],
+    [
+      0.086,
+      "Rainfall",
+      "Adaptive Gradient"
+    ],
+    [
+      0.085,
+      "Topographic",
+      "Ghost Stripe"
+    ],
+    [
+      0.083,
+      "Macro Digital",
+      "Vector"
+    ],
+    [
+      0.083,
+      "Ghost Stripe",
+      "Anomaly"
+    ],
+    [
+      0.079,
+      "Tundra",
+      "Macro Digital"
+    ],
+    [
+      0.078,
+      "Two tone",
+      "Voronoi"
+    ],
+    [
+      0.077,
+      "Sandstorm",
+      "Coastal Reef"
+    ],
+    [
+      0.076,
+      "Marshland",
+      "Monolith"
+    ],
+    [
+      0.075,
+      "Rainfall",
+      "Stencil Mesh"
+    ],
+    [
+      0.075,
+      "Rainfall",
+      "Carbon Mist"
+    ],
+    [
+      0.075,
+      "Dragon Scale",
+      "Adaptive Gradient"
+    ],
+    [
+      0.074,
+      "Spray Paint",
+      "Macro Digital"
+    ],
+    [
+      0.074,
+      "Reptilian",
+      "Anomaly"
+    ],
+    [
+      0.074,
+      "Rainfall",
+      "Flecktarn"
+    ],
+    [
+      0.074,
+      "Brushwood",
+      "Shatterwave"
+    ],
+    [
+      0.071,
+      "Marshland",
+      "Distressed Stencil"
+    ],
+    [
+      0.07,
+      "Two tone",
+      "Shattered Glass"
+    ],
+    [
+      0.069,
+      "Coastal Reef",
+      "Monolith"
+    ],
+    [
+      0.068,
+      "Voronoi",
+      "Adaptive Gradient"
+    ],
+    [
+      0.068,
+      "Volcanic",
+      "Monolith"
+    ],
+    [
+      0.068,
+      "Topographic",
+      "Hexagonal"
+    ],
+    [
+      0.068,
+      "Stencil Mesh",
+      "Ghost Stripe"
+    ],
+    [
+      0.068,
+      "Multiscale",
+      "Warpaint"
+    ],
+    [
+      0.068,
+      "Hexagonal",
+      "Anomaly"
+    ],
+    [
+      0.068,
+      "Brushstroke",
+      "Adaptive Gradient"
+    ],
+    [
+      0.067,
+      "Stormcloud",
+      "Macro Digital"
+    ],
+    [
+      0.067,
+      "Dragon Scale",
+      "Quantum Fragment"
+    ],
+    [
+      0.064,
+      "Multiscale",
+      "Monolith"
+    ],
+    [
+      0.063,
+      "Splinter",
+      "Monolith"
+    ],
+    [
+      0.063,
+      "Reptilian",
+      "Topographic"
+    ],
+    [
+      0.063,
+      "Geometric",
+      "Monolith"
+    ],
+    [
+      0.062,
+      "Stencil Mesh",
+      "Hexagonal"
+    ],
+    [
+      0.062,
+      "Reptilian",
+      "Carbon Mist"
+    ],
+    [
+      0.062,
+      "Rainfall",
+      "Micro Digital"
+    ],
+    [
+      0.062,
+      "Carbon Mist",
+      "Ghost Stripe"
+    ],
+    [
+      0.061,
+      "Flecktarn",
+      "Ghost Stripe"
+    ],
+    [
+      0.059,
+      "Dragon Scale",
+      "Topographic"
+    ],
+    [
+      0.059,
+      "Dragon Scale",
+      "Anomaly"
+    ],
+    [
+      0.059,
+      "Digital Splinter",
+      "Monolith"
+    ],
+    [
+      0.059,
+      "Coastal Reef",
+      "Macro Digital"
+    ],
+    [
+      0.058,
+      "Stencil Mesh",
+      "Reptilian"
+    ],
+    [
+      0.058,
+      "Marshland",
+      "Macro Digital"
+    ],
+    [
+      0.057,
+      "Spectral",
+      "Vector"
+    ],
+    [
+      0.057,
+      "Quantum Fragment",
+      "Monolith"
+    ],
+    [
+      0.056,
+      "Two tone",
+      "Fractured Slate"
+    ],
+    [
+      0.056,
+      "Splinter",
+      "Two tone"
+    ],
+    [
+      0.056,
+      "Lizard",
+      "Monolith"
+    ],
+    [
+      0.056,
+      "Fractured Slate",
+      "Quantum Fragment"
+    ],
+    [
+      0.055,
+      "Dragon Scale",
+      "Spectral"
+    ],
+    [
+      0.054,
+      "Sandstone",
+      "Macro Digital"
+    ],
+    [
+      0.054,
+      "Macro Digital",
+      "Phantom"
+    ],
+    [
+      0.053,
+      "Two tone",
+      "Brushstroke"
+    ],
+    [
+      0.053,
+      "Shattered Glass",
+      "Adaptive Gradient"
+    ],
+    [
+      0.053,
+      "Multiscale",
+      "Tessellation"
+    ],
+    [
+      0.053,
+      "Multiscale",
+      "Sandstone"
+    ],
+    [
+      0.053,
+      "Macro Digital",
+      "Quantum Fragment"
+    ],
+    [
+      0.053,
+      "Geometric",
+      "Two tone"
+    ],
+    [
+      0.053,
+      "Flecktarn",
+      "Reptilian"
+    ],
+    [
+      0.052,
+      "Coastal Reef",
+      "Facet"
+    ],
+    [
+      0.051,
+      "Lizard",
+      "Facet"
+    ],
+    [
+      0.051,
+      "Hexagonal",
+      "Adaptive Gradient"
+    ],
+    [
+      0.051,
+      "Carbon Mist",
+      "Hexagonal"
+    ],
+    [
+      0.051,
+      "Brushstroke",
+      "Stormcloud"
+    ],
+    [
+      0.05,
+      "Voronoi",
+      "Obsidian"
+    ],
+    [
+      0.05,
+      "Stormcloud",
+      "Fractured Slate"
+    ],
+    [
+      0.05,
+      "Multiscale",
+      "Macro Digital"
+    ],
+    [
+      0.05,
+      "Hexagonal",
+      "Fractured Slate"
+    ],
+    [
+      0.05,
+      "Frostbite",
+      "Warpaint"
+    ],
+    [
+      0.05,
+      "Fractured Slate",
+      "Monolith"
+    ],
+    [
+      0.049,
+      "Volcanic",
+      "Sandstone"
+    ],
+    [
+      0.049,
+      "Micro Digital",
+      "Ghost Stripe"
+    ],
+    [
+      0.049,
+      "Ghost Stripe",
+      "Hexagonal"
+    ],
+    [
+      0.049,
+      "Fractured Slate",
+      "Circuit"
+    ],
+    [
+      0.049,
+      "Dragon Scale",
+      "Distressed Stencil"
+    ],
+    [
+      0.048,
+      "Stormcloud",
+      "Tessellation"
+    ],
+    [
+      0.048,
+      "Brushstroke",
+      "Marshland"
+    ],
+    [
+      0.047,
+      "Phantom",
+      "Monolith"
+    ],
+    [
+      0.047,
+      "Dragon Scale",
+      "Circuit"
+    ],
+    [
+      0.047,
+      "Brushstroke",
+      "Spray Paint"
+    ],
+    [
+      0.046,
+      "Stencil Mesh",
+      "Dragon Scale"
+    ],
+    [
+      0.046,
+      "Spray Paint",
+      "Fractured Slate"
+    ],
+    [
+      0.046,
+      "Marshland",
+      "Tessellation"
+    ],
+    [
+      0.046,
+      "Marshland",
+      "Fractured Slate"
+    ],
+    [
+      0.046,
+      "Macro Digital",
+      "Distressed Stencil"
+    ],
+    [
+      0.045,
+      "Frostbite",
+      "Sandstone"
+    ],
+    [
+      0.045,
+      "Flecktarn",
+      "Dragon Scale"
+    ],
+    [
+      0.044,
+      "Spray Paint",
+      "Tessellation"
+    ],
+    [
+      0.044,
+      "Sandstorm",
+      "Ghost Stripe"
+    ],
+    [
+      0.044,
+      "Reptilian",
+      "Micro Digital"
+    ],
+    [
+      0.044,
+      "Fractured Slate",
+      "Mosaic"
+    ],
+    [
+      0.044,
+      "Brushstroke",
+      "Anomaly"
+    ],
+    [
+      0.043,
+      "Warpaint",
+      "Phantom"
+    ],
+    [
+      0.043,
+      "Topographic",
+      "Monolith"
+    ],
+    [
+      0.043,
+      "Shattered Glass",
+      "Voronoi"
+    ],
+    [
+      0.043,
+      "Sandstorm",
+      "Spray Paint"
+    ],
+    [
+      0.043,
+      "Multiscale",
+      "Fractured Slate"
+    ],
+    [
+      0.043,
+      "Brushstroke",
+      "Phantom"
+    ],
+    [
+      0.043,
+      "Brushstroke",
+      "Distressed Stencil"
+    ],
+    [
+      0.042,
+      "Stencil Mesh",
+      "Monolith"
+    ],
+    [
+      0.042,
+      "Macro Digital",
+      "Monolith"
+    ],
+    [
+      0.042,
+      "Macro Digital",
+      "Circuit"
+    ],
+    [
+      0.042,
+      "Flecktarn",
+      "Volcanic"
+    ],
+    [
+      0.041,
+      "Volcanic",
+      "Carbon Mist"
+    ],
+    [
+      0.041,
+      "Volcanic",
+      "Anomaly"
+    ],
+    [
+      0.041,
+      "Monolith",
+      "Anomaly"
+    ],
+    [
+      0.041,
+      "Flecktarn",
+      "Hexagonal"
+    ],
+    [
+      0.041,
+      "Digital",
+      "Macro Digital"
+    ],
+    [
+      0.041,
+      "Brushstroke",
+      "Quantum Fragment"
+    ],
+    [
+      0.04,
+      "Sandstorm",
+      "Tundra"
+    ],
+    [
+      0.04,
+      "Lizard",
+      "Spray Paint"
+    ],
+    [
+      0.04,
+      "Geometric",
+      "Voronoi"
+    ],
+    [
+      0.04,
+      "Brushstroke",
+      "Circuit"
+    ],
+    [
+      0.039,
+      "Tessellation",
+      "Phantom"
+    ],
+    [
+      0.039,
+      "Reptilian",
+      "Adaptive Gradient"
+    ],
+    [
+      0.039,
+      "Dragon Scale",
+      "Micro Digital"
+    ],
+    [
+      0.039,
+      "Coastal Reef",
+      "Anomaly"
+    ],
+    [
+      0.038,
+      "Two tone",
+      "Distressed Stencil"
+    ],
+    [
+      0.038,
+      "Tessellation",
+      "Adaptive Gradient"
+    ],
+    [
+      0.038,
+      "Sandstone",
+      "Mosaic"
+    ],
+    [
+      0.038,
+      "Flecktarn",
+      "Macro Digital"
+    ],
+    [
+      0.038,
+      "Distressed Stencil",
+      "Fractured Slate"
+    ],
+    [
+      0.038,
+      "Brushstroke",
+      "Spectral"
+    ],
+    [
+      0.037,
+      "Splinter",
+      "Adaptive Gradient"
+    ],
+    [
+      0.037,
+      "Sandstorm",
+      "Spectral"
+    ],
+    [
+      0.037,
+      "Sandstone",
+      "Monolith"
+    ],
+    [
+      0.037,
+      "Brushstroke",
+      "Voronoi"
+    ],
+    [
+      0.037,
+      "Brushstroke",
+      "Tundra"
+    ],
+    [
+      0.036,
+      "Two tone",
+      "Dragon Scale"
+    ],
+    [
+      0.036,
+      "Tundra",
+      "Digital Tiger"
+    ],
+    [
+      0.036,
+      "Stencil Mesh",
+      "Circuit"
+    ],
+    [
+      0.036,
+      "Sandstorm",
+      "Macro Digital"
+    ],
+    [
+      0.035,
+      "Tessellation",
+      "Spectral"
+    ],
+    [
+      0.035,
+      "Quantum Fragment",
+      "Tessellation"
+    ],
+    [
+      0.035,
+      "Lizard",
+      "Tundra"
+    ],
+    [
+      0.035,
+      "Geometric",
+      "Obsidian"
+    ],
+    [
+      0.035,
+      "Geometric",
+      "Adaptive Gradient"
+    ],
+    [
+      0.034,
+      "Shattered Glass",
+      "Facet"
+    ],
+    [
+      0.034,
+      "Brushwood",
+      "Adaptive Gradient"
+    ],
+    [
+      0.033,
+      "Tundra",
+      "Tessellation"
+    ],
+    [
+      0.033,
+      "Splinter",
+      "Sandstorm"
+    ],
+    [
+      0.033,
+      "Sandstone",
+      "Hexagonal"
+    ],
+    [
+      0.033,
+      "Organic",
+      "Voronoi"
+    ],
+    [
+      0.033,
+      "Choco chip",
+      "Brushwood"
+    ],
+    [
+      0.032,
+      "Volcanic",
+      "Micro Digital"
+    ],
+    [
+      0.032,
+      "Topographic",
+      "Macro Digital"
+    ],
+    [
+      0.032,
+      "Splinter",
+      "Voronoi"
+    ],
+    [
+      0.032,
+      "Micro Digital",
+      "Macro Digital"
+    ],
+    [
+      0.032,
+      "Micro Digital",
+      "Hexagonal"
+    ],
+    [
+      0.032,
+      "Flecktarn",
+      "Monolith"
+    ],
+    [
+      0.032,
+      "Brushstroke",
+      "Topographic"
+    ],
+    [
+      0.031,
+      "Volcanic",
+      "Circuit"
+    ],
+    [
+      0.031,
+      "Two tone",
+      "Ghost Stripe"
+    ],
+    [
+      0.031,
+      "Splinter",
+      "Obsidian"
+    ],
+    [
+      0.031,
+      "Splinter",
+      "Lizard"
+    ],
+    [
+      0.031,
+      "Sandstone",
+      "Coastal Reef"
+    ],
+    [
+      0.031,
+      "Rainfall",
+      "Ghost Stripe"
+    ],
+    [
+      0.031,
+      "Macro Digital",
+      "Carbon Mist"
+    ],
+    [
+      0.031,
+      "Dragon Scale",
+      "Ghost Stripe"
+    ],
+    [
+      0.03,
+      "Tundra",
+      "Circuit"
+    ],
+    [
+      0.03,
+      "Rainfall",
+      "Vector"
+    ],
+    [
+      0.03,
+      "Lizard",
+      "Shattered Glass"
+    ],
+    [
+      0.03,
+      "Geometric",
+      "Reptilian"
+    ],
+    [
+      0.03,
+      "Geometric",
+      "Lizard"
+    ],
+    [
+      0.029,
+      "Volcanic",
+      "Macro Digital"
+    ],
+    [
+      0.029,
+      "Spray Paint",
+      "Facet"
+    ],
+    [
+      0.029,
+      "Sandstorm",
+      "Mosaic"
+    ],
+    [
+      0.029,
+      "Sandstone",
+      "Spectral"
+    ],
+    [
+      0.029,
+      "Digital Tiger",
+      "Ghost Stripe"
+    ],
+    [
+      0.029,
+      "Digital Splinter",
+      "Tessellation"
+    ],
+    [
+      0.029,
+      "Digital",
+      "Spectral"
+    ],
+    [
+      0.029,
+      "Coastal Reef",
+      "Mosaic"
+    ],
+    [
+      0.028,
+      "Warpaint",
+      "Quantum Fragment"
+    ],
+    [
+      0.028,
+      "Tundra",
+      "Fractured Slate"
+    ],
+    [
+      0.028,
+      "Tundra",
+      "Facet"
+    ],
+    [
+      0.028,
+      "Stencil Mesh",
+      "Macro Digital"
+    ],
+    [
+      0.028,
+      "Ghost Stripe",
+      "Circuit"
+    ],
+    [
+      0.028,
+      "Coastal Reef",
+      "Circuit"
+    ],
+    [
+      0.028,
+      "Brushwood",
+      "Obsidian"
+    ],
+    [
+      0.028,
+      "Brushstroke",
+      "Carbon Mist"
+    ],
+    [
+      0.027,
+      "Spray Paint",
+      "Digital Tiger"
+    ],
+    [
+      0.027,
+      "Splinter",
+      "Shattered Glass"
+    ],
+    [
+      0.027,
+      "Splinter",
+      "Reptilian"
+    ],
+    [
+      0.027,
+      "Micro Digital",
+      "Monolith"
+    ],
+    [
+      0.027,
+      "Geometric",
+      "Brushstroke"
+    ],
+    [
+      0.027,
+      "Dragon Scale",
+      "Carbon Mist"
+    ],
+    [
+      0.027,
+      "Choco chip",
+      "Digital Tiger"
+    ],
+    [
+      0.027,
+      "Brushwood",
+      "Quantum Fragment"
+    ],
+    [
+      0.026,
+      "Tiger stripe",
+      "Choco chip"
+    ],
+    [
+      0.026,
+      "Sandstorm",
+      "Stormcloud"
+    ],
+    [
+      0.026,
+      "Rainfall",
+      "Hexagonal"
+    ],
+    [
+      0.026,
+      "Rainfall",
+      "Dragon Scale"
+    ],
+    [
+      0.026,
+      "Geometric",
+      "Shattered Glass"
+    ],
+    [
+      0.026,
+      "Geometric",
+      "Facet"
+    ],
+    [
+      0.025,
+      "Volcanic",
+      "Warpaint"
+    ],
+    [
+      0.025,
+      "Splinter",
+      "Multiscale"
+    ],
+    [
+      0.025,
+      "Phantom",
+      "Circuit"
+    ],
+    [
+      0.025,
+      "Distressed Stencil",
+      "Voronoi"
+    ],
+    [
+      0.025,
+      "Carbon Mist",
+      "Monolith"
+    ],
+    [
+      0.024,
+      "Spray Paint",
+      "Circuit"
+    ],
+    [
+      0.024,
+      "Sandstone",
+      "Spray Paint"
+    ],
+    [
+      0.024,
+      "Organic",
+      "Digital"
+    ],
+    [
+      0.024,
+      "Marshland",
+      "Warpaint"
+    ],
+    [
+      0.024,
+      "Ghost Stripe",
+      "Mosaic"
+    ],
+    [
+      0.024,
+      "Ghost Stripe",
+      "Monolith"
+    ],
+    [
+      0.024,
+      "Geometric",
+      "Sandstorm"
+    ],
+    [
+      0.024,
+      "Geometric",
+      "Multiscale"
+    ],
+    [
+      0.024,
+      "Geometric",
+      "Frostbite"
+    ],
+    [
+      0.024,
+      "Frostbite",
+      "Tessellation"
+    ],
+    [
+      0.024,
+      "Facet",
+      "Phantom"
+    ],
+    [
+      0.024,
+      "Carbon Mist",
+      "Tessellation"
+    ],
+    [
+      0.024,
+      "Brushwood",
+      "Anomaly"
+    ],
+    [
+      0.023,
+      "Warpaint",
+      "Facet"
+    ],
+    [
+      0.023,
+      "Topographic",
+      "Tessellation"
+    ],
+    [
+      0.023,
+      "Topographic",
+      "Fractured Slate"
+    ],
+    [
+      0.023,
+      "Stormcloud",
+      "Circuit"
+    ],
+    [
+      0.023,
+      "Stencil Mesh",
+      "Tessellation"
+    ],
+    [
+      0.023,
+      "Splinter",
+      "Frostbite"
+    ],
+    [
+      0.023,
+      "Splinter",
+      "Facet"
+    ],
+    [
+      0.023,
+      "Splinter",
+      "Brushstroke"
+    ],
+    [
+      0.023,
+      "Sandstorm",
+      "Obsidian"
+    ],
+    [
+      0.023,
+      "Rainfall",
+      "Reptilian"
+    ],
+    [
+      0.023,
+      "Multiscale",
+      "Brushwood"
+    ],
+    [
+      0.023,
+      "Lizard",
+      "Sandstorm"
+    ],
+    [
+      0.023,
+      "Flecktarn",
+      "Tessellation"
+    ],
+    [
+      0.023,
+      "Facet",
+      "Mosaic"
+    ],
+    [
+      0.022,
+      "Two tone",
+      "Phantom"
+    ],
+    [
+      0.022,
+      "Shattered Glass",
+      "Ghost Stripe"
+    ],
+    [
+      0.022,
+      "Reptilian",
+      "Tessellation"
+    ],
+    [
+      0.022,
+      "Reptilian",
+      "Ghost Stripe"
+    ],
+    [
+      0.022,
+      "Rainfall",
+      "Macro Digital"
+    ],
+    [
+      0.022,
+      "Organic",
+      "Tessellation"
+    ],
+    [
+      0.022,
+      "Marshland",
+      "Circuit"
+    ],
+    [
+      0.022,
+      "Ghost Stripe",
+      "Voronoi"
+    ],
+    [
+      0.022,
+      "Ghost Stripe",
+      "Facet"
+    ],
+    [
+      0.022,
+      "Fractured Slate",
+      "Phantom"
+    ],
+    [
+      0.022,
+      "Digital Tiger",
+      "Shatterwave"
+    ],
+    [
+      0.022,
+      "Digital Splinter",
+      "Voronoi"
+    ],
+    [
+      0.022,
+      "Coastal Reef",
+      "Shatterwave"
+    ],
+    [
+      0.022,
+      "Brushstroke",
+      "Flecktarn"
+    ],
+    [
+      0.021,
+      "Stencil Mesh",
+      "Fractured Slate"
+    ],
+    [
+      0.021,
+      "Spray Paint",
+      "Mosaic"
+    ],
+    [
+      0.021,
+      "Shattered Glass",
+      "Anomaly"
+    ],
+    [
+      0.021,
+      "Sandstorm",
+      "Monolith"
+    ],
+    [
+      0.021,
+      "Sandstorm",
+      "Frostbite"
+    ],
+    [
+      0.021,
+      "Sandstone",
+      "Stormcloud"
+    ],
+    [
+      0.021,
+      "Reptilian",
+      "Digital Splinter"
+    ],
+    [
+      0.021,
+      "Rainfall",
+      "Monolith"
+    ],
+    [
+      0.021,
+      "Hexagonal",
+      "Voronoi"
+    ],
+    [
+      0.021,
+      "Fractured Slate",
+      "Shatterwave"
+    ],
+    [
+      0.021,
+      "Digital",
+      "Tiger stripe"
+    ],
+    [
+      0.021,
+      "Circuit",
+      "Spectral"
+    ],
+    [
+      0.021,
+      "Choco chip",
+      "Rainfall"
+    ],
+    [
+      0.021,
+      "Brushwood",
+      "Tundra"
+    ],
+    [
+      0.021,
+      "Brushwood",
+      "Stormcloud"
+    ],
+    [
+      0.021,
+      "Brushwood",
+      "Sandstone"
+    ],
+    [
+      0.021,
+      "Brushstroke",
+      "Micro Digital"
+    ],
+    [
+      0.02,
+      "Warpaint",
+      "Fractured Slate"
+    ],
+    [
+      0.02,
+      "Tundra",
+      "Sandstone"
+    ],
+    [
+      0.02,
+      "Shattered Glass",
+      "Tessellation"
+    ],
+    [
+      0.02,
+      "Sandstorm",
+      "Sandstone"
+    ],
+    [
+      0.02,
+      "Sandstorm",
+      "Hexagonal"
+    ],
+    [
+      0.02,
+      "Rainfall",
+      "Tessellation"
+    ],
+    [
+      0.02,
+      "Quantum Fragment",
+      "Vector"
+    ],
+    [
+      0.02,
+      "Organic",
+      "Digital Splinter"
+    ],
+    [
+      0.02,
+      "Multiscale",
+      "Sandstorm"
+    ],
+    [
+      0.02,
+      "Micro Digital",
+      "Tessellation"
+    ],
+    [
+      0.02,
+      "Marshland",
+      "Brushwood"
+    ],
+    [
+      0.02,
+      "Dragon Scale",
+      "Voronoi"
+    ],
+    [
+      0.02,
+      "Distressed Stencil",
+      "Adaptive Gradient"
+    ],
+    [
+      0.02,
+      "Choco chip",
+      "Phantom"
+    ],
+    [
+      0.02,
+      "Brushwood",
+      "Spray Paint"
+    ],
+    [
+      0.019,
+      "Volcanic",
+      "Dragon Scale"
+    ],
+    [
+      0.019,
+      "Reptilian",
+      "Fractured Slate"
+    ],
+    [
+      0.019,
+      "Organic",
+      "Digital Tiger"
+    ],
+    [
+      0.019,
+      "Distressed Stencil",
+      "Ghost Stripe"
+    ],
+    [
+      0.019,
+      "Carbon Mist",
+      "Warpaint"
+    ],
+    [
+      0.018,
+      "Warpaint",
+      "Anomaly"
+    ],
+    [
+      0.018,
+      "Voronoi",
+      "Circuit"
+    ],
+    [
+      0.018,
+      "Two tone",
+      "Circuit"
+    ],
+    [
+      0.018,
+      "Tundra",
+      "Mosaic"
+    ],
+    [
+      0.018,
+      "Tiger stripe",
+      "Facet"
+    ],
+    [
+      0.018,
+      "Stormcloud",
+      "Facet"
+    ],
+    [
+      0.018,
+      "Splinter",
+      "Tessellation"
+    ],
+    [
+      0.018,
+      "Organic",
+      "Lizard"
+    ],
+    [
+      0.018,
+      "Mosaic",
+      "Voronoi"
+    ],
+    [
+      0.018,
+      "Marshland",
+      "Voronoi"
+    ],
+    [
+      0.018,
+      "Lizard",
+      "Warpaint"
+    ],
+    [
+      0.018,
+      "Lizard",
+      "Dragon Scale"
+    ],
+    [
+      0.018,
+      "Ghost Stripe",
+      "Shatterwave"
+    ],
+    [
+      0.018,
+      "Flecktarn",
+      "Voronoi"
+    ],
+    [
+      0.018,
+      "Facet",
+      "Quantum Fragment"
+    ],
+    [
+      0.018,
+      "Digital",
+      "Two tone"
+    ],
+    [
+      0.018,
+      "Digital",
+      "Digital Splinter"
+    ],
+    [
+      0.018,
+      "Carbon Mist",
+      "Voronoi"
+    ],
+    [
+      0.018,
+      "Brushwood",
+      "Phantom"
+    ],
+    [
+      0.018,
+      "Brushstroke",
+      "Monolith"
+    ],
+    [
+      0.017,
+      "Two tone",
+      "Brushwood"
+    ],
+    [
+      0.017,
+      "Tiger stripe",
+      "Circuit"
+    ],
+    [
+      0.017,
+      "Stormcloud",
+      "Warpaint"
+    ],
+    [
+      0.017,
+      "Spray Paint",
+      "Warpaint"
+    ],
+    [
+      0.017,
+      "Sandstorm",
+      "Reptilian"
+    ],
+    [
+      0.017,
+      "Rainfall",
+      "Volcanic"
+    ],
+    [
+      0.017,
+      "Organic",
+      "Two tone"
+    ],
+    [
+      0.017,
+      "Micro Digital",
+      "Voronoi"
+    ],
+    [
+      0.017,
+      "Lizard",
+      "Macro Digital"
+    ],
+    [
+      0.017,
+      "Digital Tiger",
+      "Distressed Stencil"
+    ],
+    [
+      0.017,
+      "Digital",
+      "Warpaint"
+    ],
+    [
+      0.017,
+      "Choco chip",
+      "Multiscale"
+    ],
+    [
+      0.017,
+      "Carbon Mist",
+      "Fractured Slate"
+    ],
+    [
+      0.017,
+      "Brushstroke",
+      "Lizard"
+    ],
+    [
+      0.016,
+      "Voronoi",
+      "Phantom"
+    ],
+    [
+      0.016,
+      "Volcanic",
+      "Reptilian"
+    ],
+    [
+      0.016,
+      "Tessellation",
+      "Vector"
+    ],
+    [
+      0.016,
+      "Shattered Glass",
+      "Fractured Slate"
+    ],
+    [
+      0.016,
+      "Sandstone",
+      "Dragon Scale"
+    ],
+    [
+      0.016,
+      "Organic",
+      "Sandstone"
+    ],
+    [
+      0.016,
+      "Multiscale",
+      "Voronoi"
+    ],
+    [
+      0.016,
+      "Multiscale",
+      "Circuit"
+    ],
+    [
+      0.016,
+      "Marshland",
+      "Digital Splinter"
+    ],
+    [
+      0.016,
+      "Macro Digital",
+      "Anomaly"
+    ],
+    [
+      0.016,
+      "Geometric",
+      "Tessellation"
+    ],
+    [
+      0.016,
+      "Flecktarn",
+      "Coastal Reef"
+    ],
+    [
+      0.016,
+      "Digital",
+      "Digital Tiger"
+    ],
+    [
+      0.016,
+      "Brushwood",
+      "Frostbite"
+    ],
+    [
+      0.016,
+      "Brushwood",
+      "Fractured Slate"
+    ],
+    [
+      0.015,
+      "Warpaint",
+      "Shatterwave"
+    ],
+    [
+      0.015,
+      "Tiger stripe",
+      "Quantum Fragment"
+    ],
+    [
+      0.015,
+      "Stormcloud",
+      "Mosaic"
+    ],
+    [
+      0.015,
+      "Sandstone",
+      "Reptilian"
+    ],
+    [
+      0.015,
+      "Organic",
+      "Frostbite"
+    ],
+    [
+      0.015,
+      "Marshland",
+      "Sandstone"
+    ],
+    [
+      0.015,
+      "Geometric",
+      "Marshland"
+    ],
+    [
+      0.015,
+      "Geometric",
+      "Carbon Mist"
+    ],
+    [
+      0.015,
+      "Dragon Scale",
+      "Digital Splinter"
+    ],
+    [
+      0.015,
+      "Digital Tiger",
+      "Circuit"
+    ],
+    [
+      0.015,
+      "Digital",
+      "Brushstroke"
+    ],
+    [
+      0.015,
+      "Choco chip",
+      "Two tone"
+    ],
+    [
+      0.015,
+      "Choco chip",
+      "Stormcloud"
+    ],
+    [
+      0.015,
+      "Choco chip",
+      "Spray Paint"
+    ],
+    [
+      0.015,
+      "Choco chip",
+      "Fractured Slate"
+    ],
+    [
+      0.015,
+      "Brushstroke",
+      "Stencil Mesh"
+    ],
+    [
+      0.014,
+      "Topographic",
+      "Warpaint"
+    ],
+    [
+      0.014,
+      "Stormcloud",
+      "Voronoi"
+    ],
+    [
+      0.014,
+      "Stormcloud",
+      "Digital Tiger"
+    ],
+    [
+      0.014,
+      "Stencil Mesh",
+      "Warpaint"
+    ],
+    [
+      0.014,
+      "Splinter",
+      "Quantum Fragment"
+    ],
+    [
+      0.014,
+      "Splinter",
+      "Marshland"
+    ],
+    [
+      0.014,
+      "Rainfall",
+      "Digital Tiger"
+    ],
+    [
+      0.014,
+      "Multiscale",
+      "Mosaic"
+    ],
+    [
+      0.014,
+      "Lizard",
+      "Circuit"
+    ],
+    [
+      0.014,
+      "Frostbite",
+      "Reptilian"
+    ],
+    [
+      0.014,
+      "Digital Tiger",
+      "Anomaly"
+    ],
+    [
+      0.014,
+      "Digital Splinter",
+      "Phantom"
+    ],
+    [
+      0.014,
+      "Digital Splinter",
+      "Carbon Mist"
+    ],
+    [
+      0.014,
+      "Choco chip",
+      "Tundra"
+    ],
+    [
+      0.014,
+      "Choco chip",
+      "Marshland"
+    ],
+    [
+      0.014,
+      "Choco chip",
+      "Digital Splinter"
+    ],
+    [
+      0.014,
+      "Brushwood",
+      "Volcanic"
+    ],
+    [
+      0.013,
+      "Volcanic",
+      "Digital Tiger"
+    ],
+    [
+      0.013,
+      "Two tone",
+      "Mosaic"
+    ],
+    [
+      0.013,
+      "Tundra",
+      "Digital Splinter"
+    ],
+    [
+      0.013,
+      "Spray Paint",
+      "Digital Splinter"
+    ],
+    [
+      0.013,
+      "Splinter",
+      "Carbon Mist"
+    ],
+    [
+      0.013,
+      "Sandstone",
+      "Warpaint"
+    ],
+    [
+      0.013,
+      "Reptilian",
+      "Dragon Scale"
+    ],
+    [
+      0.013,
+      "Quantum Fragment",
+      "Voronoi"
+    ],
+    [
+      0.013,
+      "Hexagonal",
+      "Facet"
+    ],
+    [
+      0.013,
+      "Frostbite",
+      "Shattered Glass"
+    ],
+    [
+      0.013,
+      "Flecktarn",
+      "Fractured Slate"
+    ],
+    [
+      0.013,
+      "Facet",
+      "Monolith"
+    ],
+    [
+      0.013,
+      "Facet",
+      "Adaptive Gradient"
+    ],
+    [
+      0.013,
+      "Digital Tiger",
+      "Shattered Glass"
+    ],
+    [
+      0.013,
+      "Digital",
+      "Phantom"
+    ],
+    [
+      0.013,
+      "Choco chip",
+      "Vector"
+    ],
+    [
+      0.013,
+      "Brushwood",
+      "Spectral"
+    ],
+    [
+      0.013,
+      "Brushwood",
+      "Facet"
+    ],
+    [
+      0.013,
+      "Brushstroke",
+      "Tessellation"
+    ],
+    [
+      0.012,
+      "Volcanic",
+      "Hexagonal"
+    ],
+    [
+      0.012,
+      "Two tone",
+      "Tessellation"
+    ],
+    [
+      0.012,
+      "Tundra",
+      "Vector"
+    ],
+    [
+      0.012,
+      "Topographic",
+      "Circuit"
+    ],
+    [
+      0.012,
+      "Tiger stripe",
+      "Obsidian"
+    ],
+    [
+      0.012,
+      "Tiger stripe",
+      "Marshland"
+    ],
+    [
+      0.012,
+      "Tiger stripe",
+      "Macro Digital"
+    ],
+    [
+      0.012,
+      "Tessellation",
+      "Anomaly"
+    ],
+    [
+      0.012,
+      "Stormcloud",
+      "Vector"
+    ],
+    [
+      0.012,
+      "Spray Paint",
+      "Voronoi"
+    ],
+    [
+      0.012,
+      "Spray Paint",
+      "Vector"
+    ],
+    [
+      0.012,
+      "Splinter",
+      "Tiger stripe"
+    ],
+    [
+      0.012,
+      "Splinter",
+      "Stormcloud"
+    ],
+    [
+      0.012,
+      "Splinter",
+      "Spray Paint"
+    ],
+    [
+      0.012,
+      "Shattered Glass",
+      "Phantom"
+    ],
+    [
+      0.012,
+      "Sandstone",
+      "Obsidian"
+    ],
+    [
+      0.012,
+      "Reptilian",
+      "Hexagonal"
+    ],
+    [
+      0.012,
+      "Quantum Fragment",
+      "Mosaic"
+    ],
+    [
+      0.012,
+      "Organic",
+      "Rainfall"
+    ],
+    [
+      0.012,
+      "Organic",
+      "Circuit"
+    ],
+    [
+      0.012,
+      "Lizard",
+      "Vector"
+    ],
+    [
+      0.012,
+      "Geometric",
+      "Flecktarn"
+    ],
+    [
+      0.012,
+      "Flecktarn",
+      "Circuit"
+    ],
+    [
+      0.012,
+      "Dragon Scale",
+      "Shattered Glass"
+    ],
+    [
+      0.012,
+      "Dragon Scale",
+      "Fractured Slate"
+    ],
+    [
+      0.012,
+      "Digital Tiger",
+      "Monolith"
+    ],
+    [
+      0.012,
+      "Digital Splinter",
+      "Obsidian"
+    ],
+    [
+      0.012,
+      "Digital",
+      "Ghost Stripe"
+    ],
+    [
+      0.012,
+      "Choco chip",
+      "Brushstroke"
+    ],
+    [
+      0.012,
+      "Brushwood",
+      "Reptilian"
+    ],
+    [
+      0.011,
+      "Two tone",
+      "Rainfall"
+    ],
+    [
+      0.011,
+      "Two tone",
+      "Frostbite"
+    ],
+    [
+      0.011,
+      "Tundra",
+      "Shatterwave"
+    ],
+    [
+      0.011,
+      "Tiger stripe",
+      "Carbon Mist"
+    ],
+    [
+      0.011,
+      "Stormcloud",
+      "Digital Splinter"
+    ],
+    [
+      0.011,
+      "Splinter",
+      "Flecktarn"
+    ],
+    [
+      0.011,
+      "Sandstorm",
+      "Shatterwave"
+    ],
+    [
+      0.011,
+      "Sandstone",
+      "Carbon Mist"
+    ],
+    [
+      0.011,
+      "Micro Digital",
+      "Shatterwave"
+    ],
+    [
+      0.011,
+      "Micro Digital",
+      "Fractured Slate"
+    ],
+    [
+      0.011,
+      "Marshland",
+      "Facet"
+    ],
+    [
+      0.011,
+      "Lizard",
+      "Fractured Slate"
+    ],
+    [
+      0.011,
+      "Hexagonal",
+      "Monolith"
+    ],
+    [
+      0.011,
+      "Ghost Stripe",
+      "Fractured Slate"
+    ],
+    [
+      0.011,
+      "Geometric",
+      "Topographic"
+    ],
+    [
+      0.011,
+      "Geometric",
+      "Spray Paint"
+    ],
+    [
+      0.011,
+      "Geometric",
+      "Quantum Fragment"
+    ],
+    [
+      0.011,
+      "Facet",
+      "Tessellation"
+    ],
+    [
+      0.011,
+      "Facet",
+      "Anomaly"
+    ],
+    [
+      0.011,
+      "Digital Tiger",
+      "Quantum Fragment"
+    ],
+    [
+      0.011,
+      "Coastal Reef",
+      "Micro Digital"
+    ],
+    [
+      0.011,
+      "Choco chip",
+      "Stencil Mesh"
+    ],
+    [
+      0.011,
+      "Choco chip",
+      "Spectral"
+    ],
+    [
+      0.011,
+      "Brushwood",
+      "Topographic"
+    ],
+    [
+      0.011,
+      "Brushstroke",
+      "Fractured Slate"
+    ],
+    [
+      0.01,
+      "Warpaint",
+      "Tessellation"
+    ],
+    [
+      0.01,
+      "Tiger stripe",
+      "Stormcloud"
+    ],
+    [
+      0.01,
+      "Tiger stripe",
+      "Geometric"
+    ],
+    [
+      0.01,
+      "Spray Paint",
+      "Distressed Stencil"
+    ],
+    [
+      0.01,
+      "Splinter",
+      "Topographic"
+    ],
+    [
+      0.01,
+      "Sandstorm",
+      "Micro Digital"
+    ],
+    [
+      0.01,
+      "Sandstorm",
+      "Adaptive Gradient"
+    ],
+    [
+      0.01,
+      "Sandstone",
+      "Stencil Mesh"
+    ],
+    [
+      0.01,
+      "Organic",
+      "Reptilian"
+    ],
+    [
+      0.01,
+      "Mosaic",
+      "Anomaly"
+    ],
+    [
+      0.01,
+      "Marshland",
+      "Sandstorm"
+    ],
+    [
+      0.01,
+      "Geometric",
+      "Stormcloud"
+    ],
+    [
+      0.01,
+      "Frostbite",
+      "Monolith"
+    ],
+    [
+      0.01,
+      "Flecktarn",
+      "Shatterwave"
+    ],
+    [
+      0.01,
+      "Flecktarn",
+      "Sandstorm"
+    ],
+    [
+      0.01,
+      "Facet",
+      "Obsidian"
+    ],
+    [
+      0.01,
+      "Dragon Scale",
+      "Obsidian"
+    ],
+    [
+      0.01,
+      "Digital Splinter",
+      "Distressed Stencil"
+    ],
+    [
+      0.01,
+      "Digital",
+      "Rainfall"
+    ],
+    [
+      0.01,
+      "Digital",
+      "Obsidian"
+    ],
+    [
+      0.01,
+      "Digital",
+      "Carbon Mist"
+    ],
+    [
+      0.01,
+      "Coastal Reef",
+      "Carbon Mist"
+    ],
+    [
+      0.01,
+      "Choco chip",
+      "Obsidian"
+    ],
+    [
+      0.01,
+      "Brushwood",
+      "Stencil Mesh"
+    ],
+    [
+      0.01,
+      "Brushwood",
+      "Carbon Mist"
+    ],
+    [
+      0.01,
+      "Brushstroke",
+      "Hexagonal"
+    ],
+    [
+      0.009,
+      "Warpaint",
+      "Spectral"
+    ],
+    [
+      0.009,
+      "Topographic",
+      "Vector"
+    ],
+    [
+      0.009,
+      "Tiger stripe",
+      "Volcanic"
+    ],
+    [
+      0.009,
+      "Tiger stripe",
+      "Spray Paint"
+    ],
+    [
+      0.009,
+      "Tiger stripe",
+      "Sandstone"
+    ],
+    [
+      0.009,
+      "Tiger stripe",
+      "Coastal Reef"
+    ],
+    [
+      0.009,
+      "Stencil Mesh",
+      "Voronoi"
+    ],
+    [
+      0.009,
+      "Shattered Glass",
+      "Mosaic"
+    ],
+    [
+      0.009,
+      "Sandstone",
+      "Topographic"
+    ],
+    [
+      0.009,
+      "Sandstone",
+      "Anomaly"
+    ],
+    [
+      0.009,
+      "Rainfall",
+      "Sandstorm"
+    ],
+    [
+      0.009,
+      "Rainfall",
+      "Sandstone"
+    ],
+    [
+      0.009,
+      "Rainfall",
+      "Distressed Stencil"
+    ],
+    [
+      0.009,
+      "Rainfall",
+      "Coastal Reef"
+    ],
+    [
+      0.009,
+      "Rainfall",
+      "Brushwood"
+    ],
+    [
+      0.009,
+      "Organic",
+      "Tiger stripe"
+    ],
+    [
+      0.009,
+      "Monolith",
+      "Vector"
+    ],
+    [
+      0.009,
+      "Micro Digital",
+      "Circuit"
+    ],
+    [
+      0.009,
+      "Lizard",
+      "Stormcloud"
+    ],
+    [
+      0.009,
+      "Ghost Stripe",
+      "Tessellation"
+    ],
+    [
+      0.009,
+      "Geometric",
+      "Micro Digital"
+    ],
+    [
+      0.009,
+      "Frostbite",
+      "Digital Splinter"
+    ],
+    [
+      0.009,
+      "Flecktarn",
+      "Sandstone"
+    ],
+    [
+      0.009,
+      "Distressed Stencil",
+      "Facet"
+    ],
+    [
+      0.009,
+      "Digital Splinter",
+      "Warpaint"
+    ],
+    [
+      0.009,
+      "Digital Splinter",
+      "Circuit"
+    ],
+    [
+      0.009,
+      "Circuit",
+      "Monolith"
+    ],
+    [
+      0.009,
+      "Choco chip",
+      "Shatterwave"
+    ],
+    [
+      0.009,
+      "Choco chip",
+      "Coastal Reef"
+    ],
+    [
+      0.009,
+      "Carbon Mist",
+      "Circuit"
+    ],
+    [
+      0.008,
+      "Warpaint",
+      "Mosaic"
+    ],
+    [
+      0.008,
+      "Volcanic",
+      "Fractured Slate"
+    ],
+    [
+      0.008,
+      "Two tone",
+      "Quantum Fragment"
+    ],
+    [
+      0.008,
+      "Two tone",
+      "Multiscale"
+    ],
+    [
+      0.008,
+      "Spray Paint",
+      "Shatterwave"
+    ],
+    [
+      0.008,
+      "Sandstorm",
+      "Topographic"
+    ],
+    [
+      0.008,
+      "Sandstorm",
+      "Phantom"
+    ],
+    [
+      0.008,
+      "Rainfall",
+      "Fractured Slate"
+    ],
+    [
+      0.008,
+      "Organic",
+      "Obsidian"
+    ],
+    [
+      0.008,
+      "Geometric",
+      "Brushwood"
+    ],
+    [
+      0.008,
+      "Facet",
+      "Vector"
+    ],
+    [
+      0.008,
+      "Digital Tiger",
+      "Phantom"
+    ],
+    [
+      0.008,
+      "Digital",
+      "Marshland"
+    ],
+    [
+      0.008,
+      "Coastal Reef",
+      "Vector"
+    ],
+    [
+      0.008,
+      "Coastal Reef",
+      "Ghost Stripe"
+    ],
+    [
+      0.008,
+      "Choco chip",
+      "Reptilian"
+    ],
+    [
+      0.008,
+      "Brushwood",
+      "Monolith"
+    ],
+    [
+      0.007,
+      "Warpaint",
+      "Hexagonal"
+    ],
+    [
+      0.007,
+      "Vector",
+      "Anomaly"
+    ],
+    [
+      0.007,
+      "Two tone",
+      "Hexagonal"
+    ],
+    [
+      0.007,
+      "Two tone",
+      "Facet"
+    ],
+    [
+      0.007,
+      "Two tone",
+      "Carbon Mist"
+    ],
+    [
+      0.007,
+      "Tiger stripe",
+      "Tundra"
+    ],
+    [
+      0.007,
+      "Tiger stripe",
+      "Multiscale"
+    ],
+    [
+      0.007,
+      "Splinter",
+      "Micro Digital"
+    ],
+    [
+      0.007,
+      "Splinter",
+      "Anomaly"
+    ],
+    [
+      0.007,
+      "Shattered Glass",
+      "Shatterwave"
+    ],
+    [
+      0.007,
+      "Sandstone",
+      "Shatterwave"
+    ],
+    [
+      0.007,
+      "Sandstone",
+      "Micro Digital"
+    ],
+    [
+      0.007,
+      "Rainfall",
+      "Shatterwave"
+    ],
+    [
+      0.007,
+      "Quantum Fragment",
+      "Shatterwave"
+    ],
+    [
+      0.007,
+      "Multiscale",
+      "Shatterwave"
+    ],
+    [
+      0.007,
+      "Multiscale",
+      "Digital Splinter"
+    ],
+    [
+      0.007,
+      "Mosaic",
+      "Obsidian"
+    ],
+    [
+      0.007,
+      "Marshland",
+      "Mosaic"
+    ],
+    [
+      0.007,
+      "Lizard",
+      "Tessellation"
+    ],
+    [
+      0.007,
+      "Geometric",
+      "Distressed Stencil"
+    ],
+    [
+      0.007,
+      "Flecktarn",
+      "Brushwood"
+    ],
+    [
+      0.007,
+      "Facet",
+      "Circuit"
+    ],
+    [
+      0.007,
+      "Digital",
+      "Reptilian"
+    ],
+    [
+      0.007,
+      "Digital",
+      "Fractured Slate"
+    ],
+    [
+      0.007,
+      "Choco chip",
+      "Warpaint"
+    ],
+    [
+      0.007,
+      "Choco chip",
+      "Volcanic"
+    ],
+    [
+      0.007,
+      "Choco chip",
+      "Topographic"
+    ],
+    [
+      0.007,
+      "Choco chip",
+      "Anomaly"
+    ],
+    [
+      0.007,
+      "Brushwood",
+      "Vector"
+    ],
+    [
+      0.007,
+      "Brushwood",
+      "Ghost Stripe"
+    ],
+    [
+      0.007,
+      "Brushstroke",
+      "Rainfall"
+    ],
+    [
+      0.006,
+      "Warpaint",
+      "Monolith"
+    ],
+    [
+      0.006,
+      "Voronoi",
+      "Tessellation"
+    ],
+    [
+      0.006,
+      "Volcanic",
+      "Mosaic"
+    ],
+    [
+      0.006,
+      "Stencil Mesh",
+      "Vector"
+    ],
+    [
+      0.006,
+      "Stencil Mesh",
+      "Digital Splinter"
+    ],
+    [
+      0.006,
+      "Splinter",
+      "Shatterwave"
+    ],
+    [
+      0.006,
+      "Splinter",
+      "Distressed Stencil"
+    ],
+    [
+      0.006,
+      "Shattered Glass",
+      "Hexagonal"
+    ],
+    [
+      0.006,
+      "Sandstorm",
+      "Stencil Mesh"
+    ],
+    [
+      0.006,
+      "Sandstorm",
+      "Shattered Glass"
+    ],
+    [
+      0.006,
+      "Sandstone",
+      "Vector"
+    ],
+    [
+      0.006,
+      "Rainfall",
+      "Circuit"
+    ],
+    [
+      0.006,
+      "Phantom",
+      "Vector"
+    ],
+    [
+      0.006,
+      "Organic",
+      "Vector"
+    ],
+    [
+      0.006,
+      "Multiscale",
+      "Facet"
+    ],
+    [
+      0.006,
+      "Lizard",
+      "Spectral"
+    ],
+    [
+      0.006,
+      "Geometric",
+      "Shatterwave"
+    ],
+    [
+      0.006,
+      "Geometric",
+      "Anomaly"
+    ],
+    [
+      0.006,
+      "Frostbite",
+      "Adaptive Gradient"
+    ],
+    [
+      0.006,
+      "Flecktarn",
+      "Distressed Stencil"
+    ],
+    [
+      0.006,
+      "Flecktarn",
+      "Digital Splinter"
+    ],
+    [
+      0.006,
+      "Facet",
+      "Shatterwave"
+    ],
+    [
+      0.006,
+      "Digital Tiger",
+      "Warpaint"
+    ],
+    [
+      0.006,
+      "Digital Splinter",
+      "Quantum Fragment"
+    ],
+    [
+      0.006,
+      "Digital",
+      "Micro Digital"
+    ],
+    [
+      0.006,
+      "Digital",
+      "Flecktarn"
+    ],
+    [
+      0.006,
+      "Brushwood",
+      "Digital Splinter"
+    ],
+    [
+      0.005,
+      "Volcanic",
+      "Shattered Glass"
+    ],
+    [
+      0.005,
+      "Tundra",
+      "Warpaint"
+    ],
+    [
+      0.005,
+      "Tiger stripe",
+      "Spectral"
+    ],
+    [
+      0.005,
+      "Stormcloud",
+      "Shatterwave"
+    ],
+    [
+      0.005,
+      "Sandstorm",
+      "Quantum Fragment"
+    ],
+    [
+      0.005,
+      "Sandstorm",
+      "Anomaly"
+    ],
+    [
+      0.005,
+      "Quantum Fragment",
+      "Circuit"
+    ],
+    [
+      0.005,
+      "Multiscale",
+      "Vector"
+    ],
+    [
+      0.005,
+      "Mosaic",
+      "Shatterwave"
+    ],
+    [
+      0.005,
+      "Mosaic",
+      "Adaptive Gradient"
+    ],
+    [
+      0.005,
+      "Marshland",
+      "Vector"
+    ],
+    [
+      0.005,
+      "Lizard",
+      "Distressed Stencil"
+    ],
+    [
+      0.005,
+      "Distressed Stencil",
+      "Phantom"
+    ],
+    [
+      0.005,
+      "Distressed Stencil",
+      "Monolith"
+    ],
+    [
+      0.005,
+      "Digital",
+      "Choco chip"
+    ],
+    [
+      0.005,
+      "Coastal Reef",
+      "Shattered Glass"
+    ],
+    [
+      0.005,
+      "Choco chip",
+      "Micro Digital"
+    ],
+    [
+      0.005,
+      "Choco chip",
+      "Flecktarn"
+    ],
+    [
+      0.005,
+      "Brushwood",
+      "Micro Digital"
+    ],
+    [
+      0.005,
+      "Brushwood",
+      "Coastal Reef"
+    ],
+    [
+      0.004,
+      "Topographic",
+      "Mosaic"
+    ],
+    [
+      0.004,
+      "Topographic",
+      "Digital Splinter"
+    ],
+    [
+      0.004,
+      "Tiger stripe",
+      "Topographic"
+    ],
+    [
+      0.004,
+      "Tiger stripe",
+      "Micro Digital"
+    ],
+    [
+      0.004,
+      "Tiger stripe",
+      "Flecktarn"
+    ],
+    [
+      0.004,
+      "Stencil Mesh",
+      "Mosaic"
+    ],
+    [
+      0.004,
+      "Stencil Mesh",
+      "Facet"
+    ],
+    [
+      0.004,
+      "Splinter",
+      "Tundra"
+    ],
+    [
+      0.004,
+      "Rainfall",
+      "Warpaint"
+    ],
+    [
+      0.004,
+      "Organic",
+      "Brushwood"
+    ],
+    [
+      0.004,
+      "Multiscale",
+      "Digital Tiger"
+    ],
+    [
+      0.004,
+      "Micro Digital",
+      "Warpaint"
+    ],
+    [
+      0.004,
+      "Micro Digital",
+      "Distressed Stencil"
+    ],
+    [
+      0.004,
+      "Macro Digital",
+      "Tessellation"
+    ],
+    [
+      0.004,
+      "Lizard",
+      "Adaptive Gradient"
+    ],
+    [
+      0.004,
+      "Geometric",
+      "Tundra"
+    ],
+    [
+      0.004,
+      "Flecktarn",
+      "Warpaint"
+    ],
+    [
+      0.004,
+      "Facet",
+      "Fractured Slate"
+    ],
+    [
+      0.004,
+      "Distressed Stencil",
+      "Spectral"
+    ],
+    [
+      0.004,
+      "Digital Tiger",
+      "Facet"
+    ],
+    [
+      0.004,
+      "Digital Splinter",
+      "Micro Digital"
+    ],
+    [
+      0.004,
+      "Digital",
+      "Topographic"
+    ],
+    [
+      0.004,
+      "Digital",
+      "Quantum Fragment"
+    ],
+    [
+      0.004,
+      "Circuit",
+      "Anomaly"
+    ],
+    [
+      0.004,
+      "Choco chip",
+      "Quantum Fragment"
+    ],
+    [
+      0.004,
+      "Brushwood",
+      "Mosaic"
+    ],
+    [
+      0.004,
+      "Brushstroke",
+      "Reptilian"
+    ],
+    [
+      0.003,
+      "Topographic",
+      "Voronoi"
+    ],
+    [
+      0.003,
+      "Tiger stripe",
+      "Distressed Stencil"
+    ],
+    [
+      0.003,
+      "Stencil Mesh",
+      "Distressed Stencil"
+    ],
+    [
+      0.003,
+      "Splinter",
+      "Brushwood"
+    ],
+    [
+      0.003,
+      "Shatterwave",
+      "Spectral"
+    ],
+    [
+      0.003,
+      "Shattered Glass",
+      "Obsidian"
+    ],
+    [
+      0.003,
+      "Sandstone",
+      "Shattered Glass"
+    ],
+    [
+      0.003,
+      "Reptilian",
+      "Circuit"
+    ],
+    [
+      0.003,
+      "Rainfall",
+      "Digital Splinter"
+    ],
+    [
+      0.003,
+      "Phantom",
+      "Obsidian"
+    ],
+    [
+      0.003,
+      "Organic",
+      "Distressed Stencil"
+    ],
+    [
+      0.003,
+      "Lizard",
+      "Mosaic"
+    ],
+    [
+      0.003,
+      "Lizard",
+      "Frostbite"
+    ],
+    [
+      0.003,
+      "Facet",
+      "Spectral"
+    ],
+    [
+      0.003,
+      "Dragon Scale",
+      "Monolith"
+    ],
+    [
+      0.003,
+      "Dragon Scale",
+      "Digital Tiger"
+    ],
+    [
+      0.003,
+      "Digital Tiger",
+      "Digital Splinter"
+    ],
+    [
+      0.003,
+      "Digital Splinter",
+      "Macro Digital"
+    ],
+    [
+      0.003,
+      "Digital",
+      "Multiscale"
+    ],
+    [
+      0.003,
+      "Digital",
+      "Circuit"
+    ],
+    [
+      0.003,
+      "Coastal Reef",
+      "Dragon Scale"
+    ],
+    [
+      0.003,
+      "Choco chip",
+      "Voronoi"
+    ],
+    [
+      0.002,
+      "Volcanic",
+      "Shatterwave"
+    ],
+    [
+      0.002,
+      "Two tone",
+      "Spray Paint"
+    ],
+    [
+      0.002,
+      "Two tone",
+      "Marshland"
+    ],
+    [
+      0.002,
+      "Two tone",
+      "Flecktarn"
+    ],
+    [
+      0.002,
+      "Tiger stripe",
+      "Tessellation"
+    ],
+    [
+      0.002,
+      "Splinter",
+      "Rainfall"
+    ],
+    [
+      0.002,
+      "Sandstorm",
+      "Carbon Mist"
+    ],
+    [
+      0.002,
+      "Reptilian",
+      "Shattered Glass"
+    ],
+    [
+      0.002,
+      "Organic",
+      "Volcanic"
+    ],
+    [
+      0.002,
+      "Organic",
+      "Shatterwave"
+    ],
+    [
+      0.002,
+      "Micro Digital",
+      "Vector"
+    ],
+    [
+      0.002,
+      "Marshland",
+      "Shatterwave"
+    ],
+    [
+      0.002,
+      "Hexagonal",
+      "Shatterwave"
+    ],
+    [
+      0.002,
+      "Geometric",
+      "Rainfall"
+    ],
+    [
+      0.002,
+      "Geometric",
+      "Circuit"
+    ],
+    [
+      0.002,
+      "Flecktarn",
+      "Digital Tiger"
+    ],
+    [
+      0.002,
+      "Dragon Scale",
+      "Facet"
+    ],
+    [
+      0.002,
+      "Digital Tiger",
+      "Micro Digital"
+    ],
+    [
+      0.002,
+      "Digital",
+      "Tessellation"
+    ],
+    [
+      0.002,
+      "Digital",
+      "Distressed Stencil"
+    ],
+    [
+      0.002,
+      "Choco chip",
+      "Carbon Mist"
+    ],
+    [
+      0.002,
+      "Brushwood",
+      "Digital Tiger"
+    ],
+    [
+      0.002,
+      "Adaptive Gradient",
+      "Shatterwave"
+    ],
+    [
+      0.001,
+      "Volcanic",
+      "Ghost Stripe"
+    ],
+    [
+      0.001,
+      "Two tone",
+      "Stormcloud"
+    ],
+    [
+      0.001,
+      "Two tone",
+      "Stencil Mesh"
+    ],
+    [
+      0.001,
+      "Two tone",
+      "Micro Digital"
+    ],
+    [
+      0.001,
+      "Tundra",
+      "Voronoi"
+    ],
+    [
+      0.001,
+      "Tiger stripe",
+      "Stencil Mesh"
+    ],
+    [
+      0.001,
+      "Tiger stripe",
+      "Monolith"
+    ],
+    [
+      0.001,
+      "Stencil Mesh",
+      "Shatterwave"
+    ],
+    [
+      0.001,
+      "Splinter",
+      "Stencil Mesh"
+    ],
+    [
+      0.001,
+      "Splinter",
+      "Circuit"
+    ],
+    [
+      0.001,
+      "Sandstorm",
+      "Tessellation"
+    ],
+    [
+      0.001,
+      "Sandstone",
+      "Distressed Stencil"
+    ],
+    [
+      0.001,
+      "Rainfall",
+      "Obsidian"
+    ],
+    [
+      0.001,
+      "Rainfall",
+      "Mosaic"
+    ],
+    [
+      0.001,
+      "Phantom",
+      "Shatterwave"
+    ],
+    [
+      0.001,
+      "Organic",
+      "Facet"
+    ],
+    [
+      0.001,
+      "Mosaic",
+      "Monolith"
+    ],
+    [
+      0.001,
+      "Marshland",
+      "Digital Tiger"
+    ],
+    [
+      0.001,
+      "Hexagonal",
+      "Obsidian"
+    ],
+    [
+      0.001,
+      "Ghost Stripe",
+      "Vector"
+    ],
+    [
+      0.001,
+      "Frostbite",
+      "Mosaic"
+    ],
+    [
+      0.001,
+      "Frostbite",
+      "Micro Digital"
+    ],
+    [
+      0.001,
+      "Frostbite",
+      "Dragon Scale"
+    ],
+    [
+      0.001,
+      "Fractured Slate",
+      "Adaptive Gradient"
+    ],
+    [
+      0.001,
+      "Flecktarn",
+      "Vector"
+    ],
+    [
+      0.001,
+      "Digital Splinter",
+      "Ghost Stripe"
+    ],
+    [
+      0.001,
+      "Digital",
+      "Stormcloud"
+    ],
+    [
+      0.001,
+      "Digital",
+      "Dragon Scale"
+    ],
+    [
+      0.001,
+      "Choco chip",
+      "Sandstorm"
+    ],
+    [
+      0.001,
+      "Carbon Mist",
+      "Mosaic"
+    ],
+    [
+      0.0,
+      "Two tone",
+      "Lizard"
+    ],
+    [
+      -0.0,
+      "Topographic",
+      "Facet"
+    ],
+    [
+      -0.0,
+      "Topographic",
+      "Digital Tiger"
+    ],
+    [
+      -0.0,
+      "Tiger stripe",
+      "Shatterwave"
+    ],
+    [
+      0.0,
+      "Shattered Glass",
+      "Vector"
+    ],
+    [
+      -0.0,
+      "Sandstone",
+      "Circuit"
+    ],
+    [
+      0.0,
+      "Reptilian",
+      "Distressed Stencil"
+    ],
+    [
+      -0.0,
+      "Organic",
+      "Phantom"
+    ],
+    [
+      -0.0,
+      "Geometric",
+      "Stencil Mesh"
+    ],
+    [
+      0.0,
+      "Frostbite",
+      "Topographic"
+    ],
+    [
+      0.0,
+      "Frostbite",
+      "Hexagonal"
+    ],
+    [
+      -0.0,
+      "Frostbite",
+      "Coastal Reef"
+    ],
+    [
+      0.0,
+      "Distressed Stencil",
+      "Anomaly"
+    ],
+    [
+      0.0,
+      "Digital Splinter",
+      "Spectral"
+    ],
+    [
+      0.0,
+      "Digital Splinter",
+      "Hexagonal"
+    ],
+    [
+      0.0,
+      "Digital Splinter",
+      "Facet"
+    ],
+    [
+      -0.0,
+      "Digital",
+      "Vector"
+    ],
+    [
+      -0.0,
+      "Coastal Reef",
+      "Fractured Slate"
+    ],
+    [
+      -0.0,
+      "Choco chip",
+      "Frostbite"
+    ],
+    [
+      0.0,
+      "Choco chip",
+      "Circuit"
+    ],
+    [
+      0.0,
+      "Carbon Mist",
+      "Facet"
+    ],
+    [
+      -0.0,
+      "Brushwood",
+      "Shattered Glass"
+    ],
+    [
+      -0.0,
+      "Brushwood",
+      "Hexagonal"
+    ],
+    [
+      -0.0,
+      "Brushstroke",
+      "Facet"
+    ],
+    [
+      -0.001,
+      "Volcanic",
+      "Digital Splinter"
+    ],
+    [
+      -0.001,
+      "Two tone",
+      "Shatterwave"
+    ],
+    [
+      -0.001,
+      "Tiger stripe",
+      "Phantom"
+    ],
+    [
+      -0.001,
+      "Stencil Mesh",
+      "Digital Tiger"
+    ],
+    [
+      -0.001,
+      "Sandstorm",
+      "Vector"
+    ],
+    [
+      -0.001,
+      "Reptilian",
+      "Warpaint"
+    ],
+    [
+      -0.001,
+      "Geometric",
+      "Vector"
+    ],
+    [
+      -0.001,
+      "Distressed Stencil",
+      "Shatterwave"
+    ],
+    [
+      -0.001,
+      "Digital Splinter",
+      "Shatterwave"
+    ],
+    [
+      -0.001,
+      "Digital",
+      "Stencil Mesh"
+    ],
+    [
+      -0.001,
+      "Choco chip",
+      "Hexagonal"
+    ],
+    [
+      -0.001,
+      "Choco chip",
+      "Dragon Scale"
+    ],
+    [
+      -0.001,
+      "Carbon Mist",
+      "Shatterwave"
+    ],
+    [
+      -0.001,
+      "Brushstroke",
+      "Warpaint"
+    ],
+    [
+      -0.002,
+      "Warpaint",
+      "Vector"
+    ],
+    [
+      -0.002,
+      "Warpaint",
+      "Adaptive Gradient"
+    ],
+    [
+      -0.002,
+      "Voronoi",
+      "Spectral"
+    ],
+    [
+      -0.002,
+      "Two tone",
+      "Topographic"
+    ],
+    [
+      -0.002,
+      "Two tone",
+      "Reptilian"
+    ],
+    [
+      -0.002,
+      "Tiger stripe",
+      "Vector"
+    ],
+    [
+      -0.002,
+      "Tiger stripe",
+      "Digital Splinter"
+    ],
+    [
+      -0.002,
+      "Tessellation",
+      "Monolith"
+    ],
+    [
+      -0.002,
+      "Splinter",
+      "Phantom"
+    ],
+    [
+      -0.002,
+      "Shatterwave",
+      "Anomaly"
+    ],
+    [
+      -0.002,
+      "Sandstone",
+      "Quantum Fragment"
+    ],
+    [
+      -0.002,
+      "Reptilian",
+      "Shatterwave"
+    ],
+    [
+      -0.002,
+      "Organic",
+      "Macro Digital"
+    ],
+    [
+      -0.002,
+      "Mosaic",
+      "Phantom"
+    ],
+    [
+      -0.002,
+      "Geometric",
+      "Phantom"
+    ],
+    [
+      -0.002,
+      "Frostbite",
+      "Stencil Mesh"
+    ],
+    [
+      -0.002,
+      "Digital Splinter",
+      "Adaptive Gradient"
+    ],
+    [
+      -0.002,
+      "Digital",
+      "Monolith"
+    ],
+    [
+      -0.002,
+      "Choco chip",
+      "Lizard"
+    ],
+    [
+      -0.002,
+      "Brushstroke",
+      "Shattered Glass"
+    ],
+    [
+      -0.002,
+      "Brushstroke",
+      "Macro Digital"
+    ],
+    [
+      -0.003,
+      "Volcanic",
+      "Vector"
+    ],
+    [
+      -0.003,
+      "Topographic",
+      "Shatterwave"
+    ],
+    [
+      -0.003,
+      "Topographic",
+      "Distressed Stencil"
+    ],
+    [
+      -0.003,
+      "Tiger stripe",
+      "Reptilian"
+    ],
+    [
+      -0.003,
+      "Tiger stripe",
+      "Anomaly"
+    ],
+    [
+      -0.003,
+      "Sandstone",
+      "Phantom"
+    ],
+    [
+      -0.003,
+      "Reptilian",
+      "Mosaic"
+    ],
+    [
+      -0.003,
+      "Reptilian",
+      "Monolith"
+    ],
+    [
+      -0.003,
+      "Rainfall",
+      "Frostbite"
+    ],
+    [
+      -0.003,
+      "Obsidian",
+      "Anomaly"
+    ],
+    [
+      -0.003,
+      "Macro Digital",
+      "Shattered Glass"
+    ],
+    [
+      -0.003,
+      "Flecktarn",
+      "Frostbite"
+    ],
+    [
+      -0.003,
+      "Digital",
+      "Voronoi"
+    ],
+    [
+      -0.003,
+      "Digital",
+      "Spray Paint"
+    ],
+    [
+      -0.003,
+      "Brushwood",
+      "Voronoi"
+    ],
+    [
+      -0.003,
+      "Brushstroke",
+      "Vector"
+    ],
+    [
+      -0.003,
+      "Brushstroke",
+      "Ghost Stripe"
+    ],
+    [
+      -0.004,
+      "Tundra",
+      "Frostbite"
+    ],
+    [
+      -0.004,
+      "Splinter",
+      "Vector"
+    ],
+    [
+      -0.004,
+      "Shattered Glass",
+      "Carbon Mist"
+    ],
+    [
+      -0.004,
+      "Reptilian",
+      "Obsidian"
+    ],
+    [
+      -0.004,
+      "Organic",
+      "Anomaly"
+    ],
+    [
+      -0.004,
+      "Lizard",
+      "Stencil Mesh"
+    ],
+    [
+      -0.004,
+      "Lizard",
+      "Reptilian"
+    ],
+    [
+      -0.004,
+      "Hexagonal",
+      "Tessellation"
+    ],
+    [
+      -0.004,
+      "Fractured Slate",
+      "Tessellation"
+    ],
+    [
+      -0.004,
+      "Digital",
+      "Splinter"
+    ],
+    [
+      -0.004,
+      "Digital",
+      "Shattered Glass"
+    ],
+    [
+      -0.004,
+      "Digital",
+      "Sandstorm"
+    ],
+    [
+      -0.004,
+      "Digital",
+      "Frostbite"
+    ],
+    [
+      -0.004,
+      "Digital",
+      "Brushwood"
+    ],
+    [
+      -0.004,
+      "Circuit",
+      "Vector"
+    ],
+    [
+      -0.004,
+      "Choco chip",
+      "Distressed Stencil"
+    ],
+    [
+      -0.004,
+      "Carbon Mist",
+      "Vector"
+    ],
+    [
+      -0.004,
+      "Brushstroke",
+      "Digital Splinter"
+    ],
+    [
+      -0.005,
+      "Voronoi",
+      "Anomaly"
+    ],
+    [
+      -0.005,
+      "Two tone",
+      "Sandstorm"
+    ],
+    [
+      -0.005,
+      "Reptilian",
+      "Voronoi"
+    ],
+    [
+      -0.005,
+      "Reptilian",
+      "Facet"
+    ],
+    [
+      -0.005,
+      "Organic",
+      "Stencil Mesh"
+    ],
+    [
+      -0.005,
+      "Micro Digital",
+      "Mosaic"
+    ],
+    [
+      -0.005,
+      "Hexagonal",
+      "Vector"
+    ],
+    [
+      -0.005,
+      "Frostbite",
+      "Spectral"
+    ],
+    [
+      -0.005,
+      "Frostbite",
+      "Digital Tiger"
+    ],
+    [
+      -0.005,
+      "Flecktarn",
+      "Mosaic"
+    ],
+    [
+      -0.005,
+      "Dragon Scale",
+      "Hexagonal"
+    ],
+    [
+      -0.005,
+      "Distressed Stencil",
+      "Vector"
+    ],
+    [
+      -0.005,
+      "Digital Tiger",
+      "Mosaic"
+    ],
+    [
+      -0.005,
+      "Digital",
+      "Geometric"
+    ],
+    [
+      -0.005,
+      "Coastal Reef",
+      "Reptilian"
+    ],
+    [
+      -0.005,
+      "Choco chip",
+      "Mosaic"
+    ],
+    [
+      -0.005,
+      "Choco chip",
+      "Monolith"
+    ],
+    [
+      -0.005,
+      "Choco chip",
+      "Adaptive Gradient"
+    ],
+    [
+      -0.005,
+      "Carbon Mist",
+      "Obsidian"
+    ],
+    [
+      -0.006,
+      "Warpaint",
+      "Voronoi"
+    ],
+    [
+      -0.006,
+      "Tundra",
+      "Distressed Stencil"
+    ],
+    [
+      -0.006,
+      "Tiger stripe",
+      "Voronoi"
+    ],
+    [
+      -0.006,
+      "Tiger stripe",
+      "Mosaic"
+    ],
+    [
+      -0.006,
+      "Tiger stripe",
+      "Hexagonal"
+    ],
+    [
+      -0.006,
+      "Tiger stripe",
+      "Frostbite"
+    ],
+    [
+      -0.006,
+      "Stormcloud",
+      "Distressed Stencil"
+    ],
+    [
+      -0.006,
+      "Shattered Glass",
+      "Distressed Stencil"
+    ],
+    [
+      -0.006,
+      "Multiscale",
+      "Shattered Glass"
+    ],
+    [
+      -0.006,
+      "Micro Digital",
+      "Shattered Glass"
+    ],
+    [
+      -0.006,
+      "Frostbite",
+      "Ghost Stripe"
+    ],
+    [
+      -0.006,
+      "Fractured Slate",
+      "Vector"
+    ],
+    [
+      -0.006,
+      "Fractured Slate",
+      "Anomaly"
+    ],
+    [
+      -0.006,
+      "Digital Tiger",
+      "Carbon Mist"
+    ],
+    [
+      -0.006,
+      "Digital Splinter",
+      "Shattered Glass"
+    ],
+    [
+      -0.006,
+      "Coastal Reef",
+      "Digital Splinter"
+    ],
+    [
+      -0.006,
+      "Brushwood",
+      "Sandstorm"
+    ],
+    [
+      -0.006,
+      "Brushstroke",
+      "Shatterwave"
+    ],
+    [
+      -0.007,
+      "Voronoi",
+      "Shatterwave"
+    ],
+    [
+      -0.007,
+      "Tiger stripe",
+      "Lizard"
+    ],
+    [
+      -0.007,
+      "Stencil Mesh",
+      "Shattered Glass"
+    ],
+    [
+      -0.007,
+      "Splinter",
+      "Fractured Slate"
+    ],
+    [
+      -0.007,
+      "Shatterwave",
+      "Vector"
+    ],
+    [
+      -0.007,
+      "Shattered Glass",
+      "Spectral"
+    ],
+    [
+      -0.007,
+      "Sandstone",
+      "Facet"
+    ],
+    [
+      -0.007,
+      "Sandstone",
+      "Adaptive Gradient"
+    ],
+    [
+      -0.007,
+      "Rainfall",
+      "Shattered Glass"
+    ],
+    [
+      -0.007,
+      "Lizard",
+      "Brushwood"
+    ],
+    [
+      -0.007,
+      "Geometric",
+      "Digital Splinter"
+    ],
+    [
+      -0.007,
+      "Frostbite",
+      "Stormcloud"
+    ],
+    [
+      -0.007,
+      "Frostbite",
+      "Carbon Mist"
+    ],
+    [
+      -0.007,
+      "Fractured Slate",
+      "Spectral"
+    ],
+    [
+      -0.007,
+      "Flecktarn",
+      "Shattered Glass"
+    ],
+    [
+      -0.007,
+      "Digital Tiger",
+      "Spectral"
+    ],
+    [
+      -0.007,
+      "Digital Splinter",
+      "Mosaic"
+    ],
+    [
+      -0.007,
+      "Digital",
+      "Adaptive Gradient"
+    ],
+    [
+      -0.007,
+      "Brushstroke",
+      "Mosaic"
+    ],
+    [
+      -0.007,
+      "Adaptive Gradient",
+      "Circuit"
+    ],
+    [
+      -0.008,
+      "Tiger stripe",
+      "Sandstorm"
+    ],
+    [
+      -0.008,
+      "Shatterwave",
+      "Obsidian"
+    ],
+    [
+      -0.008,
+      "Sandstorm",
+      "Circuit"
+    ],
+    [
+      -0.008,
+      "Rainfall",
+      "Voronoi"
+    ],
+    [
+      -0.008,
+      "Organic",
+      "Fractured Slate"
+    ],
+    [
+      -0.008,
+      "Multiscale",
+      "Distressed Stencil"
+    ],
+    [
+      -0.008,
+      "Mosaic",
+      "Vector"
+    ],
+    [
+      -0.008,
+      "Mosaic",
+      "Spectral"
+    ],
+    [
+      -0.008,
+      "Macro Digital",
+      "Shatterwave"
+    ],
+    [
+      -0.008,
+      "Macro Digital",
+      "Facet"
+    ],
+    [
+      -0.008,
+      "Lizard",
+      "Micro Digital"
+    ],
+    [
+      -0.008,
+      "Dragon Scale",
+      "Vector"
+    ],
+    [
+      -0.008,
+      "Digital Tiger",
+      "Vector"
+    ],
+    [
+      -0.008,
+      "Digital Splinter",
+      "Vector"
+    ],
+    [
+      -0.008,
+      "Digital",
+      "Shatterwave"
+    ],
+    [
+      -0.008,
+      "Digital",
+      "Sandstone"
+    ],
+    [
+      -0.008,
+      "Coastal Reef",
+      "Distressed Stencil"
+    ],
+    [
+      -0.008,
+      "Circuit",
+      "Shatterwave"
+    ],
+    [
+      -0.009,
+      "Topographic",
+      "Shattered Glass"
+    ],
+    [
+      -0.009,
+      "Tiger stripe",
+      "Adaptive Gradient"
+    ],
+    [
+      -0.009,
+      "Organic",
+      "Dragon Scale"
+    ],
+    [
+      -0.009,
+      "Obsidian",
+      "Vector"
+    ],
+    [
+      -0.009,
+      "Marshland",
+      "Frostbite"
+    ],
+    [
+      -0.009,
+      "Lizard",
+      "Sandstone"
+    ],
+    [
+      -0.009,
+      "Lizard",
+      "Rainfall"
+    ],
+    [
+      -0.009,
+      "Lizard",
+      "Flecktarn"
+    ],
+    [
+      -0.009,
+      "Frostbite",
+      "Voronoi"
+    ],
+    [
+      -0.009,
+      "Frostbite",
+      "Fractured Slate"
+    ],
+    [
+      -0.009,
+      "Digital",
+      "Volcanic"
+    ],
+    [
+      -0.009,
+      "Coastal Reef",
+      "Warpaint"
+    ],
+    [
+      -0.009,
+      "Brushwood",
+      "Warpaint"
+    ],
+    [
+      -0.009,
+      "Brushstroke",
+      "Sandstorm"
+    ],
+    [
+      -0.01,
+      "Tundra",
+      "Shattered Glass"
+    ],
+    [
+      -0.01,
+      "Topographic",
+      "Obsidian"
+    ],
+    [
+      -0.01,
+      "Tessellation",
+      "Obsidian"
+    ],
+    [
+      -0.01,
+      "Shattered Glass",
+      "Warpaint"
+    ],
+    [
+      -0.01,
+      "Shattered Glass",
+      "Quantum Fragment"
+    ],
+    [
+      -0.01,
+      "Micro Digital",
+      "Obsidian"
+    ],
+    [
+      -0.01,
+      "Lizard",
+      "Multiscale"
+    ],
+    [
+      -0.01,
+      "Lizard",
+      "Carbon Mist"
+    ],
+    [
+      -0.01,
+      "Frostbite",
+      "Spray Paint"
+    ],
+    [
+      -0.01,
+      "Frostbite",
+      "Obsidian"
+    ],
+    [
+      -0.01,
+      "Frostbite",
+      "Circuit"
+    ],
+    [
+      -0.01,
+      "Flecktarn",
+      "Facet"
+    ],
+    [
+      -0.01,
+      "Choco chip",
+      "Facet"
+    ],
+    [
+      -0.011,
+      "Voronoi",
+      "Monolith"
+    ],
+    [
+      -0.011,
+      "Two tone",
+      "Warpaint"
+    ],
+    [
+      -0.011,
+      "Tiger stripe",
+      "Warpaint"
+    ],
+    [
+      -0.011,
+      "Sandstorm",
+      "Volcanic"
+    ],
+    [
+      -0.011,
+      "Reptilian",
+      "Vector"
+    ],
+    [
+      -0.011,
+      "Quantum Fragment",
+      "Obsidian"
+    ],
+    [
+      -0.011,
+      "Organic",
+      "Spray Paint"
+    ],
+    [
+      -0.011,
+      "Organic",
+      "Multiscale"
+    ],
+    [
+      -0.011,
+      "Lizard",
+      "Marshland"
+    ],
+    [
+      -0.011,
+      "Geometric",
+      "Fractured Slate"
+    ],
+    [
+      -0.011,
+      "Frostbite",
+      "Distressed Stencil"
+    ],
+    [
+      -0.011,
+      "Digital Tiger",
+      "Hexagonal"
+    ],
+    [
+      -0.011,
+      "Digital",
+      "Tundra"
+    ],
+    [
+      -0.012,
+      "Volcanic",
+      "Facet"
+    ],
+    [
+      -0.012,
+      "Stormcloud",
+      "Shattered Glass"
+    ],
+    [
+      -0.012,
+      "Spray Paint",
+      "Shattered Glass"
+    ],
+    [
+      -0.012,
+      "Splinter",
+      "Digital Tiger"
+    ],
+    [
+      -0.012,
+      "Sandstorm",
+      "Dragon Scale"
+    ],
+    [
+      -0.012,
+      "Sandstone",
+      "Digital Splinter"
+    ],
+    [
+      -0.012,
+      "Rainfall",
+      "Facet"
+    ],
+    [
+      -0.012,
+      "Organic",
+      "Tundra"
+    ],
+    [
+      -0.012,
+      "Organic",
+      "Ghost Stripe"
+    ],
+    [
+      -0.012,
+      "Micro Digital",
+      "Facet"
+    ],
+    [
+      -0.012,
+      "Lizard",
+      "Topographic"
+    ],
+    [
+      -0.012,
+      "Lizard",
+      "Quantum Fragment"
+    ],
+    [
+      -0.012,
+      "Geometric",
+      "Ghost Stripe"
+    ],
+    [
+      -0.012,
+      "Geometric",
+      "Dragon Scale"
+    ],
+    [
+      -0.012,
+      "Frostbite",
+      "Phantom"
+    ],
+    [
+      -0.012,
+      "Frostbite",
+      "Macro Digital"
+    ],
+    [
+      -0.012,
+      "Flecktarn",
+      "Obsidian"
+    ],
+    [
+      -0.012,
+      "Facet",
+      "Voronoi"
+    ],
+    [
+      -0.012,
+      "Dragon Scale",
+      "Tessellation"
+    ],
+    [
+      -0.012,
+      "Choco chip",
+      "Tessellation"
+    ],
+    [
+      -0.012,
+      "Brushwood",
+      "Dragon Scale"
+    ],
+    [
+      -0.012,
+      "Brushstroke",
+      "Brushwood"
+    ],
+    [
+      -0.012,
+      "Adaptive Gradient",
+      "Vector"
+    ],
+    [
+      -0.013,
+      "Tiger stripe",
+      "Fractured Slate"
+    ],
+    [
+      -0.013,
+      "Splinter",
+      "Ghost Stripe"
+    ],
+    [
+      -0.013,
+      "Organic",
+      "Topographic"
+    ],
+    [
+      -0.013,
+      "Organic",
+      "Coastal Reef"
+    ],
+    [
+      -0.013,
+      "Organic",
+      "Carbon Mist"
+    ],
+    [
+      -0.013,
+      "Organic",
+      "Brushstroke"
+    ],
+    [
+      -0.013,
+      "Lizard",
+      "Obsidian"
+    ],
+    [
+      -0.013,
+      "Lizard",
+      "Anomaly"
+    ],
+    [
+      -0.013,
+      "Geometric",
+      "Digital Tiger"
+    ],
+    [
+      -0.013,
+      "Distressed Stencil",
+      "Quantum Fragment"
+    ],
+    [
+      -0.013,
+      "Brushwood",
+      "Tessellation"
+    ],
+    [
+      -0.014,
+      "Warpaint",
+      "Ghost Stripe"
+    ],
+    [
+      -0.014,
+      "Stencil Mesh",
+      "Obsidian"
+    ],
+    [
+      -0.014,
+      "Sandstorm",
+      "Distressed Stencil"
+    ],
+    [
+      -0.014,
+      "Organic",
+      "Stormcloud"
+    ],
+    [
+      -0.014,
+      "Organic",
+      "Geometric"
+    ],
+    [
+      -0.014,
+      "Frostbite",
+      "Anomaly"
+    ],
+    [
+      -0.015,
+      "Voronoi",
+      "Vector"
+    ],
+    [
+      -0.015,
+      "Spray Paint",
+      "Obsidian"
+    ],
+    [
+      -0.015,
+      "Splinter",
+      "Digital Splinter"
+    ],
+    [
+      -0.015,
+      "Splinter",
+      "Choco chip"
+    ],
+    [
+      -0.015,
+      "Shatterwave",
+      "Monolith"
+    ],
+    [
+      -0.015,
+      "Shattered Glass",
+      "Circuit"
+    ],
+    [
+      -0.015,
+      "Sandstone",
+      "Tessellation"
+    ],
+    [
+      -0.015,
+      "Mosaic",
+      "Tessellation"
+    ],
+    [
+      -0.015,
+      "Lizard",
+      "Voronoi"
+    ],
+    [
+      -0.015,
+      "Lizard",
+      "Shatterwave"
+    ],
+    [
+      -0.015,
+      "Lizard",
+      "Digital Splinter"
+    ],
+    [
+      -0.015,
+      "Geometric",
+      "Choco chip"
+    ],
+    [
+      -0.015,
+      "Frostbite",
+      "Facet"
+    ],
+    [
+      -0.015,
+      "Digital Tiger",
+      "Fractured Slate"
+    ],
+    [
+      -0.015,
+      "Coastal Reef",
+      "Adaptive Gradient"
+    ],
+    [
+      -0.016,
+      "Tiger stripe",
+      "Brushwood"
+    ],
+    [
+      -0.016,
+      "Splinter",
+      "Dragon Scale"
+    ],
+    [
+      -0.016,
+      "Marshland",
+      "Shattered Glass"
+    ],
+    [
+      -0.016,
+      "Lizard",
+      "Hexagonal"
+    ],
+    [
+      -0.016,
+      "Frostbite",
+      "Vector"
+    ],
+    [
+      -0.016,
+      "Frostbite",
+      "Shatterwave"
+    ],
+    [
+      -0.016,
+      "Frostbite",
+      "Quantum Fragment"
+    ],
+    [
+      -0.017,
+      "Tiger stripe",
+      "Rainfall"
+    ],
+    [
+      -0.017,
+      "Sandstone",
+      "Fractured Slate"
+    ],
+    [
+      -0.017,
+      "Organic",
+      "Micro Digital"
+    ],
+    [
+      -0.017,
+      "Organic",
+      "Flecktarn"
+    ],
+    [
+      -0.017,
+      "Marshland",
+      "Obsidian"
+    ],
+    [
+      -0.017,
+      "Macro Digital",
+      "Hexagonal"
+    ],
+    [
+      -0.017,
+      "Geometric",
+      "Hexagonal"
+    ],
+    [
+      -0.018,
+      "Tiger stripe",
+      "Two tone"
+    ],
+    [
+      -0.018,
+      "Splinter",
+      "Warpaint"
+    ],
+    [
+      -0.018,
+      "Splinter",
+      "Hexagonal"
+    ],
+    [
+      -0.018,
+      "Sandstorm",
+      "Digital Tiger"
+    ],
+    [
+      -0.018,
+      "Macro Digital",
+      "Warpaint"
+    ],
+    [
+      -0.018,
+      "Digital",
+      "Coastal Reef"
+    ],
+    [
+      -0.018,
+      "Digital",
+      "Anomaly"
+    ],
+    [
+      -0.019,
+      "Volcanic",
+      "Distressed Stencil"
+    ],
+    [
+      -0.019,
+      "Two tone",
+      "Sandstone"
+    ],
+    [
+      -0.019,
+      "Stormcloud",
+      "Obsidian"
+    ],
+    [
+      -0.019,
+      "Splinter",
+      "Spectral"
+    ],
+    [
+      -0.019,
+      "Organic",
+      "Quantum Fragment"
+    ],
+    [
+      -0.019,
+      "Dragon Scale",
+      "Shatterwave"
+    ],
+    [
+      -0.019,
+      "Digital Splinter",
+      "Fractured Slate"
+    ],
+    [
+      -0.019,
+      "Digital",
+      "Hexagonal"
+    ],
+    [
+      -0.019,
+      "Digital",
+      "Facet"
+    ],
+    [
+      -0.019,
+      "Brushwood",
+      "Macro Digital"
+    ],
+    [
+      -0.02,
+      "Reptilian",
+      "Digital Tiger"
+    ],
+    [
+      -0.02,
+      "Organic",
+      "Marshland"
+    ],
+    [
+      -0.02,
+      "Geometric",
+      "Spectral"
+    ],
+    [
+      -0.02,
+      "Geometric",
+      "Mosaic"
+    ],
+    [
+      -0.021,
+      "Splinter",
+      "Mosaic"
+    ],
+    [
+      -0.021,
+      "Reptilian",
+      "Macro Digital"
+    ],
+    [
+      -0.021,
+      "Organic",
+      "Splinter"
+    ],
+    [
+      -0.021,
+      "Organic",
+      "Spectral"
+    ],
+    [
+      -0.021,
+      "Organic",
+      "Sandstorm"
+    ],
+    [
+      -0.021,
+      "Lizard",
+      "Phantom"
+    ],
+    [
+      -0.021,
+      "Geometric",
+      "Warpaint"
+    ],
+    [
+      -0.021,
+      "Dragon Scale",
+      "Warpaint"
+    ],
+    [
+      -0.021,
+      "Distressed Stencil",
+      "Tessellation"
+    ],
+    [
+      -0.021,
+      "Choco chip",
+      "Sandstone"
+    ],
+    [
+      -0.022,
+      "Volcanic",
+      "Tessellation"
+    ],
+    [
+      -0.022,
+      "Tiger stripe",
+      "Shattered Glass"
+    ],
+    [
+      -0.022,
+      "Shattered Glass",
+      "Monolith"
+    ],
+    [
+      -0.022,
+      "Hexagonal",
+      "Circuit"
+    ],
+    [
+      -0.022,
+      "Digital Tiger",
+      "Tessellation"
+    ],
+    [
+      -0.022,
+      "Digital Tiger",
+      "Obsidian"
+    ],
+    [
+      -0.022,
+      "Digital Splinter",
+      "Anomaly"
+    ],
+    [
+      -0.023,
+      "Warpaint",
+      "Distressed Stencil"
+    ],
+    [
+      -0.023,
+      "Two tone",
+      "Digital Splinter"
+    ],
+    [
+      -0.023,
+      "Tiger stripe",
+      "Digital Tiger"
+    ],
+    [
+      -0.023,
+      "Fractured Slate",
+      "Obsidian"
+    ],
+    [
+      -0.023,
+      "Digital",
+      "Lizard"
+    ],
+    [
+      -0.024,
+      "Two tone",
+      "Vector"
+    ],
+    [
+      -0.024,
+      "Two tone",
+      "Anomaly"
+    ],
+    [
+      -0.024,
+      "Tessellation",
+      "Circuit"
+    ],
+    [
+      -0.024,
+      "Organic",
+      "Hexagonal"
+    ],
+    [
+      -0.024,
+      "Organic",
+      "Adaptive Gradient"
+    ],
+    [
+      -0.024,
+      "Digital Tiger",
+      "Voronoi"
+    ],
+    [
+      -0.024,
+      "Choco chip",
+      "Ghost Stripe"
+    ],
+    [
+      -0.025,
+      "Sandstorm",
+      "Fractured Slate"
+    ],
+    [
+      -0.025,
+      "Macro Digital",
+      "Ghost Stripe"
+    ],
+    [
+      -0.025,
+      "Lizard",
+      "Volcanic"
+    ],
+    [
+      -0.025,
+      "Choco chip",
+      "Macro Digital"
+    ],
+    [
+      -0.026,
+      "Warpaint",
+      "Circuit"
+    ],
+    [
+      -0.026,
+      "Volcanic",
+      "Voronoi"
+    ],
+    [
+      -0.026,
+      "Tessellation",
+      "Shatterwave"
+    ],
+    [
+      -0.026,
+      "Sandstorm",
+      "Digital Splinter"
+    ],
+    [
+      -0.026,
+      "Sandstone",
+      "Voronoi"
+    ],
+    [
+      -0.026,
+      "Dragon Scale",
+      "Mosaic"
+    ],
+    [
+      -0.026,
+      "Brushstroke",
+      "Obsidian"
+    ],
+    [
+      -0.026,
+      "Brushstroke",
+      "Digital Tiger"
+    ],
+    [
+      -0.027,
+      "Tundra",
+      "Obsidian"
+    ],
+    [
+      -0.027,
+      "Lizard",
+      "Ghost Stripe"
+    ],
+    [
+      -0.027,
+      "Digital",
+      "Mosaic"
+    ],
+    [
+      -0.028,
+      "Volcanic",
+      "Adaptive Gradient"
+    ],
+    [
+      -0.028,
+      "Splinter",
+      "Coastal Reef"
+    ],
+    [
+      -0.028,
+      "Organic",
+      "Warpaint"
+    ],
+    [
+      -0.028,
+      "Mosaic",
+      "Circuit"
+    ],
+    [
+      -0.028,
+      "Geometric",
+      "Volcanic"
+    ],
+    [
+      -0.028,
+      "Geometric",
+      "Macro Digital"
+    ],
+    [
+      -0.028,
+      "Brushstroke",
+      "Sandstone"
+    ],
+    [
+      -0.029,
+      "Coastal Reef",
+      "Hexagonal"
+    ],
+    [
+      -0.03,
+      "Two tone",
+      "Tundra"
+    ],
+    [
+      -0.03,
+      "Ghost Stripe",
+      "Obsidian"
+    ],
+    [
+      -0.03,
+      "Distressed Stencil",
+      "Obsidian"
+    ],
+    [
+      -0.03,
+      "Distressed Stencil",
+      "Hexagonal"
+    ],
+    [
+      -0.03,
+      "Brushstroke",
+      "Coastal Reef"
+    ],
+    [
+      -0.031,
+      "Splinter",
+      "Macro Digital"
+    ],
+    [
+      -0.032,
+      "Splinter",
+      "Volcanic"
+    ],
+    [
+      -0.032,
+      "Sandstorm",
+      "Voronoi"
+    ],
+    [
+      -0.033,
+      "Sandstone",
+      "Digital Tiger"
+    ],
+    [
+      -0.033,
+      "Geometric",
+      "Coastal Reef"
+    ],
+    [
+      -0.033,
+      "Coastal Reef",
+      "Tessellation"
+    ],
+    [
+      -0.034,
+      "Organic",
+      "Mosaic"
+    ],
+    [
+      -0.034,
+      "Brushwood",
+      "Circuit"
+    ],
+    [
+      -0.035,
+      "Organic",
+      "Monolith"
+    ],
+    [
+      -0.035,
+      "Multiscale",
+      "Obsidian"
+    ],
+    [
+      -0.036,
+      "Warpaint",
+      "Obsidian"
+    ],
+    [
+      -0.036,
+      "Macro Digital",
+      "Mosaic"
+    ],
+    [
+      -0.036,
+      "Digital Tiger",
+      "Adaptive Gradient"
+    ],
+    [
+      -0.036,
+      "Circuit",
+      "Obsidian"
+    ],
+    [
+      -0.036,
+      "Choco chip",
+      "Shattered Glass"
+    ],
+    [
+      -0.037,
+      "Tiger stripe",
+      "Dragon Scale"
+    ],
+    [
+      -0.037,
+      "Fractured Slate",
+      "Voronoi"
+    ],
+    [
+      -0.038,
+      "Distressed Stencil",
+      "Mosaic"
+    ],
+    [
+      -0.039,
+      "Tiger stripe",
+      "Ghost Stripe"
+    ],
+    [
+      -0.04,
+      "Brushwood",
+      "Distressed Stencil"
+    ],
+    [
+      -0.042,
+      "Sandstorm",
+      "Warpaint"
+    ],
+    [
+      -0.043,
+      "Digital Tiger",
+      "Macro Digital"
+    ],
+    [
+      -0.044,
+      "Volcanic",
+      "Obsidian"
+    ],
+    [
+      -0.044,
+      "Organic",
+      "Shattered Glass"
+    ],
+    [
+      -0.047,
+      "Coastal Reef",
+      "Obsidian"
+    ],
+    [
+      -0.048,
+      "Tiger stripe",
+      "Brushstroke"
+    ],
+    [
+      -0.048,
+      "Splinter",
+      "Sandstone"
+    ],
+    [
+      -0.048,
+      "Geometric",
+      "Sandstone"
+    ],
+    [
+      -0.049,
+      "Obsidian",
+      "Monolith"
+    ],
+    [
+      -0.049,
+      "Coastal Reef",
+      "Voronoi"
+    ],
+    [
+      -0.052,
+      "Two tone",
+      "Coastal Reef"
+    ],
+    [
+      -0.054,
+      "Macro Digital",
+      "Obsidian"
+    ],
+    [
+      -0.055,
+      "Two tone",
+      "Digital Tiger"
+    ],
+    [
+      -0.055,
+      "Macro Digital",
+      "Adaptive Gradient"
+    ],
+    [
+      -0.057,
+      "Macro Digital",
+      "Voronoi"
+    ],
+    [
+      -0.057,
+      "Macro Digital",
+      "Fractured Slate"
+    ],
+    [
+      -0.059,
+      "Obsidian",
+      "Spectral"
+    ],
+    [
+      -0.068,
+      "Adaptive Gradient",
+      "Monolith"
+    ],
+    [
+      -0.074,
+      "Two tone",
+      "Volcanic"
+    ],
+    [
+      -0.088,
+      "Dragon Scale",
+      "Macro Digital"
+    ],
+    [
+      -0.097,
+      "Two tone",
+      "Spectral"
+    ],
+    [
+      -0.118,
+      "Two tone",
+      "Macro Digital"
+    ],
+    [
+      -0.129,
+      "Two tone",
+      "Monolith"
+    ],
+    [
+      -0.131,
+      "Lizard",
+      "Digital Tiger"
+    ],
+    [
+      -0.336,
+      "Sandstorm",
+      "Facet"
+    ]
+  ],
+  "settings": {
+    "seeds": [
+      42,
+      97,
+      211
+    ],
+    "scale": 69,
+    "rotation": 0,
+    "colors": [
+      "#e8e8e8",
+      "#a0a0a0",
+      "#585858",
+      "#181818"
+    ]
+  },
+  "notes": "Equal-size palette pairs matched by minimum total Euclidean CIELAB distance; no usage weighting. Correlations are spatial pixel Pearson correlations, not perceptual similarity."
+}

@@ -1,11 +1,43 @@
 {
   "advanced.py": {
     "originalSHA256": "7eaa6295253e8d8207fe2872d1d7b964a05db8b98ef969c71f90f0b6b4c19fce",
-    "patchedSHA256": "f184c10a05421c744ec922bda154e48de5b4108ab1866b2027e9546d5e14519b",
-    "previousSHA256": "5c4a859c685e89cf2a514af42f25ea1a07425c55d6919faba551d40e6e77ac82"
+    "patchedSHA256": "cbdcf0b97ab5cec7062e0559cd15d208fee324a034afe728be50a3245ab17bdb",
+    "previousSHA256": "5c4a859c685e89cf2a514af42f25ea1a07425c55d6919faba551d40e6e77ac82",
+    "acceptedSHA256": [
+      "f184c10a05421c744ec922bda154e48de5b4108ab1866b2027e9546d5e14519b",
+      "5c4a859c685e89cf2a514af42f25ea1a07425c55d6919faba551d40e6e77ac82",
+      "c5955c374e48edb71e15bb4c69274504f1c14f2754e303c65f95a16b7cfa9086"
+    ]
   },
   "markings.py": {
     "originalSHA256": "e3cccb42dc8dcbfcf91830da4614822c4554a113ab0333504760f0be132e6638",
     "patchedSHA256": "3625fcafb360b087ddcf2e5bbf2a154e3737ea4e88c77f49fe5e9e05146abcaf"
+  },
+  "engine.py": {
+    "originalSHA256": "694889af7c2b1acdd63ceea71dd8aeb63c1bd983c09139423a10636f6ff1c072",
+    "patchedSHA256": "9ff003f555ce95aeb0582d6e9d83e18702183ef159ca38e02df88b9e73237cc6"
+  },
+  "catalog.py": {
+    "originalSHA256": "52c76045d4e72feaf70544ef93ff09e263f51849e1291f6c0a90362a5ed93141",
+    "patchedSHA256": "9a106381a1eca8b63ea8c3818d50cfce273be159257cd512429fb38ced7f0f6e"
+  },
+  "lab.py": {
+    "originalSHA256": "6533954727454d24b5c9fe274e63690e91a56a39cfb333e6764895a45000a02a",
+    "patchedSHA256": "1a6fd51102c5a1654eba44874473fbe5f89b5d4b25173c83f22cca227b45d75f"
+  },
+  "showcase.py": {
+    "originalSHA256": null,
+    "patchedSHA256": "5cea7ce1e15a0c4e7021bfc06bdd4575eed18acc24745703778247f988b02aff"
+  },
+  "effects.py": {
+    "originalSHA256": null,
+    "patchedSHA256": "88f94ce412a166eed94f84453858221eb364941ad8b717633aa7969da81d9e5f",
+    "acceptedSHA256": [
+      "b728be53ed2ea5198ad6b59c231a52770593c2ab76dd5dbb20274593eb756439"
+    ]
+  },
+  "workshop.py": {
+    "originalSHA256": null,
+    "patchedSHA256": "2e23638f7ea5e5dde5fbfa38db8df0f07b6b3a9e0db7327b55fa7dce3ea6195a"
   }
 }

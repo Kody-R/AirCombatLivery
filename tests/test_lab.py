@@ -11,12 +11,12 @@ from livery.workflows import batch
 from test_advanced import fixture,layer
 
 def test_catalog():
-    assert len(PATTERNS)==52 and len(NEW_PATTERNS)==44 and len(CURATED)==43 and len(SIGNATURES)==20 and len(FINISHES)==12
-    assert len(PALETTES)==50
+    assert len(PATTERNS)==68 and len(NEW_PATTERNS)==60 and len(CURATED)==71 and len(SIGNATURES)==50 and len(FINISHES)==15
+    assert len(PALETTES)==78
     for e in SIGNATURES.values():settings(e['settings'])
 
 def test_distinct_generators():
-    patterns=[generate((96,96),{'pattern':p,'rotation':0}).tobytes() for p in NEW_PATTERNS];assert len(set(patterns))==44
+    patterns=[generate((96,96),{'pattern':p,'rotation':0}).tobytes() for p in NEW_PATTERNS];assert len(set(patterns))==60
 
 @pytest.mark.parametrize('mode',BLENDS)
 def test_hybrid(mode):
@@ -59,7 +59,7 @@ def test_lab_api(tmp_path,monkeypatch):
         body=None if data is None else json.dumps(data).encode() if typ=='application/json' else data
         with urllib.request.urlopen(urllib.request.Request(server.url.rstrip('/')+path,data=body,headers={'Content-Type':typ}),timeout=40) as r:return json.loads(r.read())
     try:
-        c=call('/api/config');assert len(c['signatures'])==20 and len(c['blends'])==6
+        c=call('/api/config');assert len(c['signatures'])==50 and len(c['blends'])==6
         e={'name':'Ghost Protocol','settings':SIGNATURES['Ghost Protocol']['settings']};assert Image.open(io.BytesIO(base64.b64decode(call('/api/pattern',{'settings':e['settings'],'size':64})['png']))).size==(64,64)
         assert Image.open(io.BytesIO(base64.b64decode(call('/api/sheet',{'entries':[e]})['png']))).height==222
         lib={'custom':[e],'favorites':['signature:Ghost Protocol']};assert call('/api/library',lib)['saved'];assert call('/api/library')==lib

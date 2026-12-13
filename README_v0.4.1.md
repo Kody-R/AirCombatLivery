@@ -1,0 +1,47 @@
+# Rebel Livery Studio Mobile v0.4.1 — Camouflage & Showcase Collection
+
+This targeted release audits and expands the v0.4.0 artwork catalog without replacing the aircraft graphics, marking, weathering, material or export studios. Application ID `com.rebel.livery.mobile`, versionCode 5. Same v2 project schema and working GitHub Actions SDK path. No new Android dependencies.
+
+## Catalog changes
+- 68 patterns (52 original + 16 new), 78 palettes (50 original + 28 new), 50 signature appearances (20 original + 30 new), 15 named finishes (12 original + 3 new). Original pattern implementations, palette values, signatures and finish definitions are retained.
+- Four new structural camouflage alternatives and twelve creative game/showcase generators; 20 colorful game-inspired looks and ten premium plated looks. The artwork is original, not copied game artwork.
+- Pattern comparison defaults to a fixed grayscale swatch, with an option to view selected colors. The palette gallery shows raw color chips. Pattern and palette categories, search, paginated signature categories, and a related/legacy collection reduce confusion. Recommended hides designated overlaps; All, favorites and the original names remain available.
+- Gold, silver, rose gold, black chrome, champagne gold, platinum and two-tone plated looks. Select a complete signature in the Signatures tab. Premium single-color palette selection automatically sets Solid and Polished Plating. Finish controls are independently editable. Polished / brushed-look / satin plating use metallicFactor 1.0, roughnessFactor 0.10 / 0.32 / 0.48, and remove the inherited metallic-roughness texture from the edited material only. Brushed-look is a roughness approximation, not directional anisotropic grain. Existing normal maps and other extensions are retained. An explicit later Material Studio roughness/metallic map override may supersede the preset.
+- Standard glTF metallic/roughness values export with the GLB. Local sample, WebGL and CPU photo renderers are approximations; mirror chrome requires environment lighting in an external PBR renderer. PNGs cannot store material properties.
+
+See `docs/CATALOG_AUDIT.md` for the method, findings and decisions. See `INSTALL.md` for updating the existing repository and `TEST_REPORT.md` for verification limits.
+
+## Compatibility
+Existing project layers are unchanged. New generator/finish names require v0.4.1 or the updated optional desktop v1.0.0 engine patch. The desktop patch also retains the v0.3.0 and v0.4.0 weathering/material support. Always export baked GLBs when exchanging with older unpatched releases. The new gallery categories are mobile-only; the patched desktop provides the processing engine and original desktop controls. See `desktop_compat/README.md`.
+
+## Retained v0.4.0 functionality
+
+Offline Android/Kotlin application with authenticated private loopback Python 3.12 processing. This release extends the actual Mobile v0.3.0 project. The application ID (`com.rebel.livery.mobile`), private `studio` data directory, pinned Gradle/Chaquopy configuration, ARM64 default ABI, and user's working SDK path correction are unchanged. Version code 4. The NumPy/Pillow engine retains its SciPy-compatible fallback.
+
+## Photography Studio
+
+Open Photography from the aircraft editing panel or optional toolbar. Choose original source or current committed livery; the latter performs a fresh bake from its layer snapshot, never substitutes an uncommitted draft. Select perspective-like three-quarter or orthographic front/rear/top/bottom/left/right, or custom azimuth/elevation. All CPU photographs are orthographic (including the angled three-quarter view). Adjust light azimuth/elevation, ambient, exposure, zoom and two-axis composition offsets. Choose transparent, studio, runway, hangar, dusk or imported image backdrop. Environment backgrounds are procedural stylized graphics, not photorealistic scenes. Six built-in camera presets and up to 24 saved camera profiles. Import backgrounds through Android picker (PNG/JPEG/WebP; maximum 4 MiB and 2048px, 12 images and 32 MiB total stored PNGs). Remove unwanted backgrounds; profiles pointing to removed backgrounds must be updated.
+
+Quick preview uses a 384px photo and, for current design, 512px paint bake. Final photos use selected width up to the device cap (512/1024/2048); 4:3 image dimensions. The bounded persistent 32 MiB cache reuses rendered image bytes keyed to model, lighting, composition, camera and backdrop; committed layer baking still occurs when needed. CPU renderer is approximate, static triangle geometry with diffuse shading and limited alpha handling; it does not simulate normal, roughness or metallic maps physically. Inspect exported GLBs in a PBR-capable viewer. No Blender, cloud services or external photos are required.
+
+## Material Studio
+
+Select an eligible mesh/material pair; protected pairs remain inspect-only. Preview the original map, current map, or side-by-side comparison. Add a persistent layer with brightness/contrast/saturation, replacement base-color texture, finish, roughness, metallic and normal-map scale. Import individual base-color, roughness, metallic or normal images (PNG/JPEG/WebP, 4 MiB input, up to 1024px and no larger than current material profile); combined embedded map budget 8 MiB. Imported base-color replacement retains the accumulated paint alpha. Roughness/metallic are glTF channels, not a lighting simulation. A normal strength edit requires an existing source normal map or one imported in the same layer. Export raw base-color/normal images or effective grayscale roughness/metallic maps; factors and normal strength are in the package manifest. Selection is by mesh/material pair rather than per-pixel semantic segmentation. UV channel requirements are checked when baking.
+
+Material layers participate in persistent project recovery, hide/show, duplicate, reorder, delete and undo/redo. Base adjustments operate on the accumulated paint in layer order. Explicit PBR overrides are merged after base paint/finish settings; later material overrides win. PBR layers are not opacity-blended; the layer manager disables opacity controls for material edits. To revise scalar settings add a new material layer or remove and recreate the old one. Original buffer data, mesh geometry and excluded primitives are retained; edit operations append new map/material data rather than overwrite original textures.
+
+## Game Asset Export
+
+Choose Game asset wizard from Export or the Photography Studio's output type. Generate single PNG aircraft portraits, card artwork (1000x680), wireframe technical blueprints, or contact sheets of selected views. The ZIP wizard optionally includes the GLB, individual maps, card, blueprint, and contact sheet along with transparent standard-view PNGs and JSON manifest. Select 1–7 standard views. Texture PNGs with identical contents are deduplicated and manifest `textureFiles` maps each used material and channel to its file. The technical sheet represents imported mesh geometry, not aircraft engineering specifications. Custom filenames are sanitized. Save up to 24 export profiles. PNG/ZIP files are saved or shared via Android document picker/share sheet. No external engine-specific conversion or certification is provided.
+
+## Mobile safeguards
+
+Existing one-worker bake queue now supports typed graphics jobs with cooperative cancellation during rendering/blueprint drawing and between asset stages. Job history limit 12 shared across bake/graphics jobs; dismiss completed jobs when needed. Result storage remains bounded; asset ZIPs limited to 128 MiB and native transfer limit 160 MiB. CPU photography checks triangle count (120,000 Lite; 350,000 otherwise) and caps viewer textures at 1024px. Material output budgets account for extra map allocations. These are conservative heuristics; actual peak memory/thermal performance depends on the device and model. Jobs run while app process is alive, not as persistent Android background tasks. A cancelled result is not downloadable; completed PNG/ZIP results are session-only until exported. Cache persists between launches. Some noninterruptible operations (PNG encode/ZIP write, large native numerical operations) can delay cancellation.
+
+## Previous functionality and compatibility
+
+See `README_v0.3.0.md`, `README_v0.2.0.md`, and `README_v0.1.0.md` for the retained paint, appearance library, 39 markings, decal, independent weathering, project, and viewing features. No new mandatory Python dependencies. Desktop engine files in `web/` remain host-test fixtures. v2 project files remain readable within mobile memory limits; new material layers must be rebaked using mobile 0.4.0 or patched desktop 1.0.0. The optional patch supplies engine support, not desktop UI controls. Export a baked GLB for older versions. The application ID and project storage path remain unchanged; debug signing continuity is not guaranteed.
+
+## Build and validation
+
+See INSTALL.md for the existing AirCombatLivery repository update steps and APK build. See TEST_REPORT.md for actual host verification and remaining gates. The APK, Android native runtime, touch UI, and physical Galaxy A16 performance have not been verified here. An Android instrumentation test includes a generated synthetic GLB; no external aircraft model is included in source. The browser test is blocked at localhost navigation in this environment. Use `docs/GALAXY_A16_TEST_PLAN.md` for device acceptance.

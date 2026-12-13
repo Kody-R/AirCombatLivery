@@ -5,37 +5,62 @@
     "__init__.py",
     "assist.py",
     "blender_render.py",
-    "catalog.py",
     "charts.py",
-    "engine.py",
     "fleet.py",
-    "graphics.py",
     "graphics_api.py",
-    "jobs.py",
-    "markings.py",
     "preview_cache.py",
     "production.py",
     "release.py",
-    "rendering.py",
     "repack.py",
     "workflows.py",
     "workspace.py"
   ],
   "modified_engine_modules": [
     "advanced.py",
+    "catalog.py",
+    "engine.py",
+    "graphics.py",
+    "jobs.py",
     "lab.py",
+    "markings.py",
+    "rendering.py",
     "server.py"
   ],
-  "new_engine_module": "numeric.py",
   "mobile_entrypoint": "mobile_server.py",
-  "mobileFoundation": "0.2.0",
-  "mobileFoundationSHA256": "ea0fe81d37244d3475d1b6f50a27ac31dc639934f367a7616ab4f9b68a16353d",
-  "mobileRelease": "0.3.0",
+  "mobileFoundation": "0.6.0",
+  "mobileFoundationSHA256": "1cb98593d01f31de8ea183c5c7cda090c26f2d760b04557836b1efc4132f9b69",
+  "mobileRelease": "0.7.0",
   "mobileExtendedModules": [
+    "livery/effects.py",
     "livery/advanced.py",
-    "livery/markings.py",
+    "livery/rendering.py",
+    "mobile_effects.py",
     "mobile_server.py",
     "mobile_design.py",
-    "mobile_livery.py"
+    "mobile_graphics.py"
+  ],
+  "new_engine_modules": [
+    "effects.py",
+    "numeric.py",
+    "showcase.py",
+    "workshop.py"
+  ],
+  "renderingUpgrade": [
+    "app/src/main/assets/web/viewer.js",
+    "app/src/main/python/livery/rendering.py",
+    "app/src/main/python/mobile_design.py",
+    "app/src/main/python/mobile_graphics.py"
+  ],
+  "workshopUpgrade": [
+    "livery/workshop.py",
+    "livery/effects.py",
+    "livery/advanced.py",
+    "mobile_workshop.py",
+    "mobile_effects.py",
+    "mobile_server.py",
+    "mobile_design.py",
+    "mobile_graphics.py",
+    "app/src/main/assets/web/mobile.js",
+    "app/src/main/assets/web/viewer.js"
   ]
 }

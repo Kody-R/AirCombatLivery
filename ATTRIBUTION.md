@@ -11,3 +11,5 @@ Changes in separately provided F22_Solari_14th_v0.4.0.glb and baked base-color P
 v0.5.0 sample fleet (if separately delivered): the two F-22 derivatives are based on the same model and preserve its CC BY-NC-SA 4.0 license. The camouflage, fictional emblem and serial/tail markings are original artistic paint changes. The original model is not included in the software archive. The included rendering system accepts a user-supplied photo backdrop; no external photographs are bundled.
 
 v0.4.0 mobile sample card and contact sheet (separately provided): rendered from the same original F-22 model with a cosmetic blue-grey base-color change and material settings. Distributed under the original CC BY-NC-SA 4.0 license; not included in the source archive.
+
+v0.6.0 rendering comparison: `docs/rendering_samples/Rebel_v060_Rendering_Comparison.png` shows six CPU-rendered views of the same original F-22 model, with original procedural Mirror Gold, Mirror Silver and Neon Circuit coatings. It is distributed under CC BY-NC-SA 4.0. No aircraft GLB is included in the source archive.

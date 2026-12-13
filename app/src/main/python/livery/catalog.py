@@ -78,3 +78,13 @@ Pale Rider|Spray Paint|Alpine Stone
 Ghost Protocol|Quantum Fragment|Phantom
 Dust Reaper|Flecktarn|Burnt Sand'''.splitlines():
     name,pattern,palette=line.split('|');group=next(g for g,v in GROUPS.items() if palette in v);SIGNATURES[name]={'name':name,'category':group,'palette':palette,'settings':{'pattern':pattern,'colors':CURATED[palette],'scale':72,'rotation':0,'seed':42+len(SIGNATURES),'finish':'Military Matte','contrast':80 if palette in ('Phantom','Obsidian','Blackout','Midnight Blue') else 100}}
+
+# v0.4.1 additions: do not redefine any legacy name or palette.
+from .showcase import NEW_PALETTES, PATTERN_GROUPS, PLATED_FINISHES, LOOKS, LEGACY_VARIANTS, PALETTE_LEGACY
+FAMILIES.update(PATTERN_GROUPS)
+for group,entries in NEW_PALETTES.items():
+    GROUPS[group]=list(entries);CURATED.update(entries)
+FINISHES.update(PLATED_FINISHES)
+for name,pattern,palette,finish,scale in LOOKS:
+    group=next(g for g,v in GROUPS.items() if palette in v)
+    SIGNATURES[name]={'name':name,'category':group,'palette':palette,'settings':{'pattern':pattern,'colors':CURATED[palette],'scale':scale,'rotation':0,'seed':42+len(SIGNATURES),'finish':finish,'contrast':100,'detail':15 if finish in PLATED_FINISHES else 55}}

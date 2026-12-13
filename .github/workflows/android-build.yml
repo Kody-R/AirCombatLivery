@@ -30,6 +30,8 @@ jobs:
         run: |
           for f in app/src/main/assets/web/*.js; do node --input-type=module --check < "$f"; done
           node tests/viewer_scheduler_test.mjs
+          node tests/rendering_studio_test.mjs
+          node tests/camo_sample_test.mjs
       - name: Setup Android SDK
         run: echo "/usr/local/lib/android/sdk/cmdline-tools/latest/bin" >> "$GITHUB_PATH"
       - name: Install Android SDK packages
@@ -53,7 +55,7 @@ jobs:
           "$ANDROID_HOME/build-tools/35.0.0/apksigner" verify --verbose app/build/outputs/apk/debug/app-debug.apk
       - uses: actions/upload-artifact@v6
         with:
-          name: Rebel-Livery-Studio-Mobile-v0.4.0-arm64-debug
+          name: Rebel-Livery-Studio-Mobile-v0.7.0-arm64-debug
           path: app/build/outputs/apk/debug/*.apk
           if-no-files-found: error
       - uses: actions/upload-artifact@v6

@@ -7,7 +7,7 @@ Target: Samsung Galaxy A16, actual RAM/storage variant recorded, ARM64 ABI, Andr
 | A01 | Cold launch | Python loads, native libraries resolve, UI shows Ready within a reasonable measured time, no external network |
 | A02 | Import through Files | Valid GLB selected with SAF, source bytes unchanged, invalid file rejected |
 | A03 | Preview | Orbit, pinch zoom, pan; top/side/front views; fullscreen and back navigation |
-| A04 | Camo gallery | 52 patterns searchable; signature list contains 20; 50 palettes; 12 catalog finishes plus legacy options |
+| A04 | Camo gallery | 68 patterns searchable; signature list contains 50; 78 palettes; 15 catalog finishes plus legacy options |
 | A05 | Draft | Preview sphere/cylinder/panel under six lights; Cancel leaves committed aircraft unchanged |
 | A06 | Multi-material | Explicitly select two material groups and verify separately modeled canopy, radome, gear remain unchanged |
 | A07 | Bake | Balanced 1024px or Lite if memory-constrained; export GLB and inspect in desktop app; compare source SHA-256 |
@@ -69,3 +69,42 @@ Use Balanced 1024px, 30 FPS and 75% render scale initially. Use Lite 512px if me
 | A44 | Native transfers | PNG and ZIP save/share, cancel picker, reopen exported files, rotate during idle and completed jobs. |
 
 Suggested measurements: device model/RAM, Android/WebView versions, input GLB bytes, triangle count, profile, elapsed seconds, before/after RSS (`adb shell dumpsys meminfo com.rebel.livery.mobile`), peak observed RAM, temperature, cancellation latency, success/failure. Test with airplane mode. Host measurements are not a substitute for these physical-device tests.
+
+## v0.5.0 Special Effects acceptance cases (physical device pending)
+
+| ID | Test | Acceptance |
+|---|---|---|
+| A45 | Catalog | All 30 presets, five categories, search, favorites, custom/recent profiles persist offline |
+| A46 | Sample | 128/384px sphere/cylinder/panel, six lights, overlay, animated emission crossfade; reduced motion/battery mode |
+| A47 | Draft | 512px effect preview leaves committed layers unchanged, original comparison, reject final download of draft |
+| A48 | Layers | Add, edit, duplicate, opacity, reorder, hide and undo; restart and verify committed recovery |
+| A49 | Premium | Mirror Gold/Silver/Black Chrome and Oil Slick; inspect metallic/roughness and optional glTF extensions in capable viewer |
+| A50 | Emission | Verify selective emissive PNG has black non-glowing pixels, GLB references valid; native save/share |
+| A51 | Assets | Dark reflection, showroom, collector card, ZIP with emissive map and metadata; preserve original and excluded meshes |
+| A52 | Stress | Repeat 512/1024px bakes, measure elapsed/RSS, cancellation latency, cache hits and temperature; 2048 only if offered |
+| A53 | Interchange | Save new v2 project and rebake in patched desktop v1.0.0; use baked GLB for older engines |
+
+Record actual peak process RSS and WebView memory, not just raw texture bytes. No device run is claimed here.
+
+## v0.6.0 Rendering Studio (unexecuted on device)
+
+| ID | Test | Acceptance |
+|---|---|---|
+| R01 | Settings migration | Open existing v0.5.0 project and settings. Prior toolbar, FPS and layer stack retained; new rendering defaults present. |
+| R02 | Metallic reflections | Bake Mirror Gold, Mirror Silver and a matte comparator. Orbit, rotate environment and compare roughness response. |
+| R03 | HDR bloom | Bake Neon Circuit. Enable bloom and compare threshold/strength; diagnostics indicates HDR path or direct fallback without crash. |
+| R04 | Preview animation | Enable pulse on emissive aircraft; check non-emissive model remains idle, minimize app and enable reduced motion; no persistent drawing while hidden. |
+| R05 | Memory and thermal | Repeat orbit and 10 toggles/resizes (portrait/landscape), record frame time / Android memory / temperature. Enable low memory and battery modes; bloom/pulse disabled, viewport cap applied. |
+| R06 | Photo controls | Generate legacy and studio lighting photos, with/without glow; transparent alpha retained; save and reload profile. |
+| R07 | Source/export | Compare SHA-256 of source and baked GLB before/after toggling viewport settings. No layer modifications or project-format changes. |
+| R08 | Context restoration | Rotate, background/reopen, test WebView loss recovery if reproducible. Verify source and committed project available and no crash. |
+
+
+## v0.7.0 Advanced Skin Workshop test additions (unexecuted physical device)
+
+- Test each of the ten relief types in Lite (512px), then Balanced (1024px); observe color and normal response under Studio and Inspection environments. Record time, free RAM, GPU draw time and thermal/battery state. Verify original checksum and excluded meshes with a desktop validator.
+- Import emissive, metallic, roughness and normal PNG/JPEG/WebP files and exercise invalid/oversize rejection. Draw, erase, invert and threshold a UV illumination mask. Verify no glow outside the mask and source remains intact.
+- Combine three effects; compare weights 0, .5 and 1. Save/reopen a combination, add draft, cancel, and confirm committed project unchanged until Add layer. Check undo/redo and reopen app.
+- Save each rarity, filter a named collection, export JSON through Android SAF, delete/reimport it and check thumbnail/metadata. Import a collection with the same skin name and verify intended replacement. Open a collection-style card from Photography Studio and export its asset ZIP.
+- Run all five animation modes with speed .1/1/3, direction -90/0/90 and intensity 0/.5/1. Turn Android system power saver on/off and switch app battery/low-memory modes. Background and resume app; verify animation and bloom suspend and resume as appropriate. Watch frame pacing and memory. No target FPS guarantee.
+- Test the Android document picker and file share/save flow with `.rebel-skins.json`. Verify Android installation and project compatibility before uninstalling older version.

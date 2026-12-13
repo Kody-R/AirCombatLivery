@@ -15,7 +15,7 @@ PALETTES = {
  'Low visibility':['#a4a9ae','#858e96','#656e76','#bbc0c5'],
  'Choco Chip':['#d6bc8e','#b69a73','#7b5a40','#e6d8b8','#2e2926'],
 }
-from .catalog import CURATED, FINISHES
+from .catalog import CURATED, FINISHES, PLATED_FINISHES
 from .lab import NEW_PATTERNS, LAB_DEFAULT, validate, generate_lab
 PALETTES.update(CURATED)
 PATTERNS=['Organic','Digital','Splinter','Tiger stripe','Geometric','Choco chip','Two tone','Solid']+NEW_PATTERNS
@@ -207,6 +207,8 @@ class GLB:
             f=FINISHES.get(s['finish'])
             p['roughnessFactor']=f[0] if f else {'Matte':1.0,'Satin':.65,'Gloss':.22}[s['finish']]
             if f and f[1] is not None:p['metallicFactor']=f[1]
+            # Plating is an explicit uniform metallic override on selected meshes only.
+            if s['finish'] in PLATED_FINISHES:p.pop('metallicRoughnessTexture',None)
         if chosen!=valid:
             # Only selected mesh primitives receive a cloned material.
             d['materials'][mat]=copy.deepcopy(self.doc['materials'][mat]); m['name']=m.get('name',f'Material {mat}')+' · Rebel Livery'; newmat=len(d['materials']); d['materials'].append(m)

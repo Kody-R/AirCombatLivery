@@ -8,15 +8,17 @@ def install(root):
         target=root/'livery'/name;source=here/name
         digest=lambda p:hashlib.sha256(p.read_bytes()).hexdigest()
         if digest(source)!=hashes['patchedSHA256']:raise ValueError('Patch checksum mismatch: '+name)
-        current=digest(target)
+        current=digest(target) if target.exists() else None
         if current==hashes['patchedSHA256']:continue
-        if current not in (hashes['originalSHA256'],hashes.get('previousSHA256')):raise ValueError('Not exact desktop 1.0.0: '+str(target))
+        if current not in ([hashes['originalSHA256']]+([hashes['previousSHA256']] if 'previousSHA256' in hashes else [])+hashes.get('acceptedSHA256',[])):raise ValueError('Not exact desktop 1.0.0: '+str(target))
+        if hashes['originalSHA256'] is None:
+            targets.append((target,source,None));continue
         backup=target.with_suffix('.py.v100-backup')
-        if current==hashes.get('previousSHA256') and not backup.exists():raise ValueError('Previous patch requires original backup: '+str(backup))
+        if current!=hashes['originalSHA256'] and not backup.exists():raise ValueError('Previous patch requires original backup: '+str(backup))
         if backup.exists() and digest(backup)!=hashes['originalSHA256']:raise ValueError('Backup conflict: '+str(backup))
         targets.append((target,source,backup))
     for target,source,backup in targets:
-        if not backup.exists():shutil.copy2(target,backup)
+        if backup is not None and not backup.exists():shutil.copy2(target,backup)
     for target,source,backup in targets:
         stage=target.with_suffix('.py.patch-tmp');shutil.copy2(source,stage);stage.replace(target)
     print('Compatible engine installed; original .py.v100-backup files retained. Restart desktop studio.')

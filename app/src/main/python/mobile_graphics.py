@@ -15,9 +15,9 @@ from livery.assist import select
 from livery.preview_cache import PreviewCache
 
 MiB=1024**2
-MAPS=('baseColor','roughness','metallic','normal')
-ENVIRONMENTS=('transparent','studio','runway','hangar','dusk','photo')
-PHOTO_PRESETS={'Game portrait':{'view':'three-quarter','environment':'transparent'},'Studio profile':{'view':'left','environment':'studio'},'Runway':{'view':'front','environment':'runway'},'Hangar':{'view':'three-quarter','environment':'hangar'},'Dusk':{'view':'three-quarter','environment':'dusk'},'Top view':{'view':'top','environment':'transparent'}}
+MAPS=('baseColor','roughness','metallic','normal','emissive')
+ENVIRONMENTS=('transparent','studio','runway','hangar','dusk','photo','showroom','reflection')
+PHOTO_PRESETS={'Game portrait':{'view':'three-quarter','environment':'transparent'},'Studio profile':{'view':'left','environment':'studio'},'Runway':{'view':'front','environment':'runway'},'Hangar':{'view':'three-quarter','environment':'hangar'},'Dusk':{'view':'three-quarter','environment':'dusk'},'Top view':{'view':'top','environment':'transparent'},'Premium showroom':{'view':'three-quarter','environment':'showroom','lightAzimuth':-40,'lightElevation':55,'ambient':.58,'exposure':1.15,'cardStyle':'collector'},'Dark reflection':{'view':'three-quarter','environment':'reflection','lightAzimuth':25,'lightElevation':45,'ambient':.27,'exposure':1.2,'cardStyle':'neon'},'Collector portrait':{'view':'left','environment':'reflection','cardStyle':'collector','zoom':1.1}}
 ASSET_TYPES=('photo','card','blueprint','contact','package','texture','comparison')
 
 def number(v,lo,hi):
@@ -79,8 +79,11 @@ def graphics_budget(layers):
 def material_map(g,mat,kind):
     if kind not in MAPS:raise ValueError('Unknown texture channel')
     m=g.doc['materials'][mat];p=m.get('pbrMetallicRoughness',{})
-    info=m.get('normalTexture') if kind=='normal' else p.get('baseColorTexture') if kind=='baseColor' else p.get('metallicRoughnessTexture')
+    info=m.get('emissiveTexture') if kind=='emissive' else m.get('normalTexture') if kind=='normal' else p.get('baseColorTexture') if kind=='baseColor' else p.get('metallicRoughnessTexture')
     im=g.image(g.doc['textures'][info['index']]['source']) if info else None
+    if kind=='emissive':
+        if im is None:raise ValueError('No emissive map on this material')
+        return im
     if kind in ('roughness','metallic'):
         factor=p.get(kind+'Factor',1);channel=im.getchannel('G' if kind=='roughness' else 'B') if im else Image.new('L',(64,64),255)
         return channel.point(lambda x:round(x*factor))
@@ -101,6 +104,9 @@ def photo_options(q,cap):
     if env not in ENVIRONMENTS or forward not in ('+X','-X','+Z','-Z'):raise ValueError('Invalid environment or orientation')
     az=math.radians(number(q.get('lightAzimuth',-35),-360,360));el=math.radians(number(q.get('lightElevation',55),5,90))
     lighting={'direction':[math.sin(az)*math.cos(el),math.sin(el),math.cos(az)*math.cos(el)],'ambient':number(q.get('ambient',.46),0,1),'exposure':number(q.get('exposure',1),.25,2)}
+    enhanced=q.get('studioLighting',False)
+    if type(enhanced) is not bool:raise ValueError('Invalid studio lighting toggle')
+    lighting.update(studioLighting=enhanced,reflectionStrength=number(q.get('reflectionStrength',.8),0,1),environmentRotation=number(q.get('environmentRotation',0),-180,180),photoBloom=number(q.get('photoBloom',0),0,1))
     composition={'zoom':number(q.get('zoom',1),.5,2),'x':number(q.get('x',0),-.35,.35),'y':number(q.get('y',0),-.35,.35)}
     bg=q.get('background','');
     if env=='photo' and not re.fullmatch('[0-9a-f]{64}',bg):raise ValueError('Import and choose a background image')
@@ -133,7 +139,7 @@ class GraphicsLibrary:
                 value=q['value'];photo_options(value,cap);safe=asset_options(value,cap);name=str(q['name']).strip()[:80]
                 if not name:raise ValueError('Enter a preset name')
                 # Store only explicit UI fields; normalized values are checked at use.
-                keys=('view','azimuth','elevation','size','environment','forward','lightAzimuth','lightElevation','ambient','exposure','zoom','x','y','background','filename','views','includeTextures','includeCard','includeBlueprint','includeContact','includeGLB','title','subtitle','source')
+                keys=('view','azimuth','elevation','size','environment','forward','lightAzimuth','lightElevation','ambient','exposure','studioLighting','reflectionStrength','environmentRotation','photoBloom','zoom','x','y','background','filename','views','includeTextures','includeCard','includeBlueprint','includeContact','includeGLB','title','subtitle','source','cardStyle')
                 clean={k:value[k] for k in keys if k in value};d[kind]=[{'name':name,'value':clean}]+[x for x in d[kind] if x['name']!=name];d[kind]=d[kind][:24]
             else:raise ValueError('Unknown preset action')
         else:raise ValueError('Unknown preset category')
@@ -145,6 +151,8 @@ def asset_options(q,cap):
     if not isinstance(views,list) or not 1<=len(views)<=7 or any(v not in VIEWS for v in views):raise ValueError('Choose 1–7 standard views')
     out.update(kind=kind,source=source,filename=safe_name(q.get('filename','aircraft')),views=list(dict.fromkeys(views)),title=str(q.get('title','Aircraft'))[:80],subtitle=str(q.get('subtitle','Rebel Livery Studio'))[:100])
     for k in ('includeTextures','includeCard','includeBlueprint','includeContact','includeGLB'):out[k]=bool(q.get(k,True))
+    out['cardStyle']=q.get('cardStyle','standard')
+    if out['cardStyle'] not in ('standard','collector','neon','collection'):raise ValueError('Invalid card layout')
     if kind in ('texture','comparison'):out.update(material=int(q['material']),mesh=int(q['mesh']),map=q.get('map','baseColor'))
     return out
 
@@ -195,12 +203,24 @@ def produce(g,layers,decode,opts,background,cache,progress):
     def render(view=None,env=None,step=50):
         progress('Rendering '+str(view or opts['view']),step)
         v=opts['view'] if view is None else view;e=opts['environment'] if env is None else env
-        key={'graphicsV':4,'sha':model_key,'view':v,'environment':e,'size':size,'forward':forward,'lighting':opts['lighting'],'composition':opts['composition'],'background':opts['background']}
+        key={'graphicsV':6,'sha':model_key,'view':v,'environment':e,'size':size,'forward':forward,'lighting':opts['lighting'],'composition':opts['composition'],'background':opts['background']}
         data=cache.get(key,lambda:png(preview.render(v,size,forward,e,photo,lighting=opts['lighting'],composition=opts['composition'],checkpoint=lambda:progress('Rendering triangles',step))))
         return Image.open(io.BytesIO(data)).convert('RGBA')
     template={'name':opts['title'],'subtitle':opts['subtitle'],'forward':forward}
+    if opts['cardStyle']!='standard':
+        template.update(background='#161824' if opts['cardStyle']=='neon' else '#211b13',foreground='#92f8ef' if opts['cardStyle']=='neon' else '#f4d28c')
+    if opts['cardStyle']=='collection':
+        from livery.workshop import RARITIES,RARITY_COLORS
+        active={pr.get('material') for mesh in g.doc.get('meshes',[]) for pr in mesh['primitives']}
+        tag=next((g.doc['materials'][i].get('extras',{}).get('rebelWorkshop') for i in sorted(x for x in active if x is not None) if g.doc['materials'][i].get('extras',{}).get('rebelWorkshop')),None) or {}
+        rarity=tag.get('rarity','Common');template.update(background='#151b26',foreground=RARITY_COLORS[RARITIES.index(rarity)] if rarity in RARITIES else '#9ca3af',subtitle=(str(tag.get('collection') or 'Collector')+' / '+rarity+' / '+opts['subtitle'])[:100])
+    def make_card(im):
+        out=card(g,im,template)
+        if opts['cardStyle']!='standard':
+            draw=ImageDraw.Draw(out);ink=template['foreground'];draw.rounded_rectangle((9,9,out.width-10,out.height-10),radius=12,outline=ink,width=3);draw.line((28,70,out.width-28,70),fill=ink,width=2);draw.line((28,548,out.width-28,548),fill=ink,width=2)
+        return out
     if kind=='photo':return png(render())
-    if kind=='card':return png(card(g,render(env='transparent'),template))
+    if kind=='card':return png(make_card(render(env='transparent')))
     if kind=='blueprint':return png(blueprint(g,max(320,size),forward,checkpoint=lambda:progress('Drawing geometry',65)))
     entries=[]
     if kind=='contact':
@@ -221,7 +241,7 @@ def produce(g,layers,decode,opts,background,cache,progress):
             im=render(v,'transparent',48+int(34*i/len(opts['views'])));put('photos/'+name+'-'+v+'.png',png(im))
             if opts['includeContact']:
                 im.thumbnail((320,240));entries.append((v,im,'Orthographic preview'))
-        if opts['includeCard']:put('photos/'+name+'-card.png',png(card(g,render('three-quarter','transparent',83),template)))
+        if opts['includeCard']:put('photos/'+name+'-card.png',png(make_card(render('three-quarter','transparent',83))))
         if opts['includeBlueprint']:put('photos/'+name+'-blueprint.png',png(blueprint(g,max(320,size),forward,checkpoint=lambda:progress('Drawing blueprint',86))))
         if entries:put('photos/'+name+'-contact.png',png(sheet(entries,opts['title'])))
         if opts['includeTextures']:
@@ -235,5 +255,5 @@ def produce(g,layers,decode,opts,background,cache,progress):
                     if key not in seen:
                         seen[key]=f'textures/material-{mat}-{kind}.png';put(seen[key],data)
                     map_files[f'{mat}:{kind}']=seen[key]
-        z.writestr('manifest.json',json.dumps({'version':'0.4.0','source':opts['source'],'renderer':'Approximate CPU orthographic; not full PBR','files':files,'materialFactors':g.doc.get('materials',[]),'textureFiles':map_files,'geometryValidation':validate_export(g,original),'asset':g.doc.get('asset',{})},indent=2))
+        z.writestr('manifest.json',json.dumps({'version':'0.7.0','source':opts['source'],'renderer':'Approximate CPU orthographic; not full PBR','lighting':opts['lighting'],'files':files,'materialFactors':g.doc.get('materials',[]),'textureFiles':map_files,'geometryValidation':validate_export(g,original),'asset':g.doc.get('asset',{})},indent=2))
     return buf.getvalue()

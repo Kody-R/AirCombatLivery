@@ -1,21 +1,29 @@
-# v0.4.0 — Aircraft Graphics Studio verification report
+# v0.7.0 — Advanced Skin Workshop test report
 
-## Host tests
+## Completed host verification
 
-Final command: `REBEL_NUMPY_ONLY=1 F22_TEST_GLB=/mnt/data/f-22_raptor_-_fighter_jet_-_free.glb DESKTOP_V100_ZIP=/mnt/data/Rebel_Livery_Studio_v1.0.0.zip python -m pytest -q`.
+- Full Python regression suite: **318 passed in 244.63 seconds** (312 inherited + 6 new), with `REBEL_NUMPY_ONLY=1`, `DESKTOP_V100_ZIP` and `F22_TEST_GLB` set to the genuine desktop v1.0.0 archive and original F-22 source. Host Python 3.13.5; Android Python 3.12 build remains unverified. The six workshop tests additionally passed in a focused run before final sample/normal refinements (6 passed in 26.08s). The final full suite includes those refinements.
+- New tests cover deterministic distinct relief normals and raised/recessed inversion, cancellation, sequential effects mixing, custom emissive map/tint/threshold-mask processing, roughness/metallic and generated normal GLB export, protected surface rejection, project/draft/source isolation, persistent preview cache, collector file import/export and card artwork, animation preference validation, exact desktop engine interchange. A separate check verified custom normal replacement pixels and all six rarity levels.
+- Real F-22 workshop bake: 1024px Neon Circuit + Hologrid with Carbon fiber relief and Legendary collection metadata, approximately 7.02s on host. Both emissive and normal maps generated at 1024x1024; structural validator passed, original source SHA-256 and excluded mesh definitions unchanged. This is not a Galaxy A16 benchmark. Original source is attributed in ATTRIBUTION.md.
+- All frontend JS syntax checks, viewer scheduler, camouflage sample and rendering studio Node tests passed after system battery-saver changes. Rendering studio checks include animation policy, viewport budget, bloom pass ordering and cleanup; GL test doubles do not verify GPU output.
+- Native OpenGL ES 3.2 Mesa shader test: updated aircraft vertex and fragment shaders plus bloom/composite shaders compile/link. Composite sample readback changed from [212,86,43,255] to [218,113,43,255] with bloom enabled. Native shader compilation is not a full animation-mode pixel test or Android performance validation.
+- Static HTML validation: no duplicate IDs or missing literal JS control IDs. Android instrumentation test expanded (workshop config, control presence and test fixture relief layer) but not executed here.
+- All 156 source files from v0.6.0 remain present. GitHub build workflow identical except artifact version. Application ID unchanged; versionCode 8. No new Android runtime dependencies. New sample sheets generated from actual procedural engine.
 
-**277 passed in 61.74 seconds (exit code 0)** on host Python 3.13. This includes 268 inherited tests and nine additional graphics tests. The optional actual F-22 and exact desktop v1.0.0 source fixtures were supplied locally. These external fixtures are not bundled; tests requiring them skip if omitted in GitHub Actions. An initial run found two optional desktop-patch failures caused by the Android numerical import. The patch was corrected to use desktop SciPy and both tests passed, followed by the full successful rerun.
+## Reproduce
 
-New coverage: transparent rendering, persistent image-cache hit, custom camera and background, camera/export profile persistence, original vs modified material maps, imported base/normal images, scalar PBR changes, protected target rejection, pure PBR edit preserving base texture, .livery roundtrip, desktop material-layer interchange, asset ZIP manifest and GLB checks, cancel/no partial output, image-size limits, actual F-22 photo. Existing project, artwork, marking, weathering, production and engine tests pass. JavaScript module syntax, unique HTML IDs and literal control references, Node viewer scheduler and sample tests passed. Android instrumentation has been expanded with a synthetic GLB fixture and authenticated import/material/photo/PNG/source preservation checks; it is supplied but not executed here.
+```bash
+python -m pip install -r requirements-test.txt
+REBEL_NUMPY_ONLY=1 python -m pytest -q
+for f in app/src/main/assets/web/*.js; do node --input-type=module --check < "$f"; done
+node tests/viewer_scheduler_test.mjs
+node tests/rendering_studio_test.mjs
+node tests/camo_sample_test.mjs
+python tests/native_shader_smoke.py app/src/main/assets/web/viewer.js # optional Linux EGL/Mesa
+python scripts/workshop_samples.py
+```
+Set `DESKTOP_V100_ZIP` and `F22_TEST_GLB` for conditional tests; these original files are not bundled, so ordinary GitHub runs may skip them.
 
-## Actual F-22 host demonstration
+## Unverified / limitations
 
-The actual source GLB was read through the mobile source validator, painted with a blue-grey solid layer and explicit roughness 0.45 / metallic 0.18, then exported at a 1024px texture resolution. Three camera views at 512px, card artwork, blueprint, contact sheet, per-material maps and GLB produced a ZIP with 19 entries (9,003,536 bytes). Elapsed time was 8.63 seconds; peak process RSS was approximately 287.3 MiB on this host (including imports and preparation). ZIP integrity and GLB structural validation passed; all excluded meshes and source SHA-256 were unchanged. The demonstration is not an Android benchmark. No third-party aircraft model is included in the source archive. Generated sample card/contact images are separately supplied under the original model's CC BY-NC-SA 4.0 license; see ATTRIBUTION.md.
-
-## Remaining validation / limits
-
-- Android SDK and native ARM64 device were unavailable here: v0.4.0 APK compilation, Kotlin compilation, Android instrumentation, native PNG/ZIP save/share and Galaxy A16 physical performance are not verified. GitHub workflow retains the successful SDK path fix. Gradle wrapper bootstrap is unchanged.
-- Chromium smoke test again failed before UI execution with `net::ERR_BLOCKED_BY_ADMINISTRATOR` on localhost; no bypass attempted. No claim of tested touch controls or on-device screenshots.
-- CPU photography is approximate orthographic rendering, with simplified environment backdrops and diffuse shading; no full PBR lighting or engineering-accurate drawings. Verify material appearance in a PBR-capable viewer. New material editing uses mesh/material selection with validated targets; no per-pixel semantic protection. Normal strength requires existing source normal map or import in same layer. Material overrides apply after paint/finish and are not opacity blended. Existing UV/geometry limitations remain.
-- 2048px photos are device-dependent; high-resolution material bakes may be rejected by aggregate map budgets. Graphics cancellation is cooperative. CPU render triangle limits and bounded caches are heuristic safeguards; real phone performance may differ substantially. App process must remain alive. No actual A16 timings or GPU benchmark claimed; physical acceptance plan included.
-- The version-2 schema is retained. Extended `materialEdit` and `wearOnly` layers need current mobile engine or optional patched desktop v1.0.0; older engines may render them incorrectly. The compatibility patch provides engine support, not desktop UI editing. Preserve originals and export baked GLB for older applications. Debug APK signing continuity is not guaranteed.
+Chromium local browser smoke test failed before loading the app (`net::ERR_BLOCKED_BY_ADMINISTRATOR` on loopback URL). No Android SDK available here: APK, actual Android WebView, native document picker, power saver state, touchscreen mask drawing and physical Galaxy A16 measurements remain unverified. Follow the device testing plan. No promise of real device FPS. Surface relief is tangent-space normal mapping, not actual mesh displacement; the offline CPU photographer does not evaluate full normal/MR maps. The normal/imported MR texture cap is 1024px even under Performance profile; animation is viewport-only and is a procedural modulation of static emissive maps, not exported animation. Collection files include appearance settings and maps only. Effects blend sequentially; material-wide map overrides replace rather than alpha-blend existing normal and MR maps. Desktop patch provides baking, not mobile GUI. Preflight texture budget estimates output size, not peak memory. This is an Android Studio source release, not a compiled APK.
