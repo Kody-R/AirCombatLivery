@@ -16,8 +16,9 @@ from livery.preview_cache import PreviewCache
 
 MiB=1024**2
 MAPS=('baseColor','roughness','metallic','normal','emissive')
-ENVIRONMENTS=('transparent','studio','runway','hangar','dusk','photo','showroom','reflection')
+ENVIRONMENTS=('transparent','studio','runway','hangar','dusk','photo','showroom','reflection','auto-showroom','garage')
 PHOTO_PRESETS={'Game portrait':{'view':'three-quarter','environment':'transparent'},'Studio profile':{'view':'left','environment':'studio'},'Runway':{'view':'front','environment':'runway'},'Hangar':{'view':'three-quarter','environment':'hangar'},'Dusk':{'view':'three-quarter','environment':'dusk'},'Top view':{'view':'top','environment':'transparent'},'Premium showroom':{'view':'three-quarter','environment':'showroom','lightAzimuth':-40,'lightElevation':55,'ambient':.58,'exposure':1.15,'cardStyle':'collector'},'Dark reflection':{'view':'three-quarter','environment':'reflection','lightAzimuth':25,'lightElevation':45,'ambient':.27,'exposure':1.2,'cardStyle':'neon'},'Collector portrait':{'view':'left','environment':'reflection','cardStyle':'collector','zoom':1.1}}
+PHOTO_PRESETS.update({'Automotive showroom':{'view':'three-quarter','environment':'auto-showroom','studioLighting':True,'cardStyle':'car-show','exposure':1.1},'Classic garage':{'view':'left','environment':'garage','studioLighting':True,'cardStyle':'car-show','ambient':.4}})
 ASSET_TYPES=('photo','card','blueprint','contact','package','texture','comparison')
 
 def number(v,lo,hi):
@@ -152,7 +153,7 @@ def asset_options(q,cap):
     out.update(kind=kind,source=source,filename=safe_name(q.get('filename','aircraft')),views=list(dict.fromkeys(views)),title=str(q.get('title','Aircraft'))[:80],subtitle=str(q.get('subtitle','Rebel Livery Studio'))[:100])
     for k in ('includeTextures','includeCard','includeBlueprint','includeContact','includeGLB'):out[k]=bool(q.get(k,True))
     out['cardStyle']=q.get('cardStyle','standard')
-    if out['cardStyle'] not in ('standard','collector','neon','collection'):raise ValueError('Invalid card layout')
+    if out['cardStyle'] not in ('standard','collector','neon','collection','car-show'):raise ValueError('Invalid card layout')
     if kind in ('texture','comparison'):out.update(material=int(q['material']),mesh=int(q['mesh']),map=q.get('map','baseColor'))
     return out
 
@@ -203,7 +204,7 @@ def produce(g,layers,decode,opts,background,cache,progress):
     def render(view=None,env=None,step=50):
         progress('Rendering '+str(view or opts['view']),step)
         v=opts['view'] if view is None else view;e=opts['environment'] if env is None else env
-        key={'graphicsV':6,'sha':model_key,'view':v,'environment':e,'size':size,'forward':forward,'lighting':opts['lighting'],'composition':opts['composition'],'background':opts['background']}
+        key={'graphicsV':8,'sha':model_key,'view':v,'environment':e,'size':size,'forward':forward,'lighting':opts['lighting'],'composition':opts['composition'],'background':opts['background']}
         data=cache.get(key,lambda:png(preview.render(v,size,forward,e,photo,lighting=opts['lighting'],composition=opts['composition'],checkpoint=lambda:progress('Rendering triangles',step))))
         return Image.open(io.BytesIO(data)).convert('RGBA')
     template={'name':opts['title'],'subtitle':opts['subtitle'],'forward':forward}
@@ -214,6 +215,7 @@ def produce(g,layers,decode,opts,background,cache,progress):
         active={pr.get('material') for mesh in g.doc.get('meshes',[]) for pr in mesh['primitives']}
         tag=next((g.doc['materials'][i].get('extras',{}).get('rebelWorkshop') for i in sorted(x for x in active if x is not None) if g.doc['materials'][i].get('extras',{}).get('rebelWorkshop')),None) or {}
         rarity=tag.get('rarity','Common');template.update(background='#151b26',foreground=RARITY_COLORS[RARITIES.index(rarity)] if rarity in RARITIES else '#9ca3af',subtitle=(str(tag.get('collection') or 'Collector')+' / '+rarity+' / '+opts['subtitle'])[:100])
+    if opts['cardStyle']=='car-show':template.update(background='#18212b',foreground='#f0cb84',subtitle=('CUSTOM PAINT SHOW / '+opts['subtitle'])[:100])
     def make_card(im):
         out=card(g,im,template)
         if opts['cardStyle']!='standard':
@@ -255,5 +257,5 @@ def produce(g,layers,decode,opts,background,cache,progress):
                     if key not in seen:
                         seen[key]=f'textures/material-{mat}-{kind}.png';put(seen[key],data)
                     map_files[f'{mat}:{kind}']=seen[key]
-        z.writestr('manifest.json',json.dumps({'version':'0.7.0','source':opts['source'],'renderer':'Approximate CPU orthographic; not full PBR','lighting':opts['lighting'],'files':files,'materialFactors':g.doc.get('materials',[]),'textureFiles':map_files,'geometryValidation':validate_export(g,original),'asset':g.doc.get('asset',{})},indent=2))
+        z.writestr('manifest.json',json.dumps({'version':'0.9.0','source':opts['source'],'renderer':'Approximate CPU orthographic; not full PBR','lighting':opts['lighting'],'files':files,'materialFactors':g.doc.get('materials',[]),'textureFiles':map_files,'geometryValidation':validate_export(g,original),'asset':g.doc.get('asset',{})},indent=2))
     return buf.getvalue()

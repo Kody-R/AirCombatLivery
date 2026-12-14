@@ -19,6 +19,9 @@ from livery.advanced import Scene
 from livery.markings import weather
 from livery.rendering import Preview
 from mobile_workshop import Collections
+from mobile_automotive import PaintLibrary
+from livery.hybrid import catalog as hybrid_catalog
+from livery.automotive import PRESETS as AUTO_PRESETS,LAYOUTS as AUTO_LAYOUTS,RANGES as AUTO_RANGES,carrier as auto_carrier
 from livery.workshop import RELIEFS,RARITIES
 from mobile_effects import EffectsLibrary,validate_layers,layers_for
 from livery.effects import PRESETS as EFFECT_PRESETS,CATEGORIES as EFFECT_CATEGORIES,RANGES as EFFECT_RANGES,ENVIRONMENTS as EFFECT_ENVIRONMENTS
@@ -91,13 +94,19 @@ def limited_layers(g,layers,cap,resolution):
         if l.get('enabled',True) and l.get('specialEffect',{}).get('workshop'):
             w=l['specialEffect']['workshop'];maps=w.get('maps',{});n=int(w.get('relief','None')!='None' or 'normal' in maps)+int('roughness' in maps or 'metallic' in maps)+int('emissive' in maps or bool(w.get('mix')))
             extra+=min(resolution,1024)**2*4*n
+    for l in layers:
+        a=l.get('specialEffect',{}).get('automotive')
+        if a and l.get('enabled',True):
+            extra+=resolution**2*4*(1+int(bool(a.get('orangePeel')) or a.get('hybrid',{}).get('relief','None')!='None'))
+            if a.get('hybrid') and resolution>1024:raise ValueError('Hybrid coating limited to 1024px on mobile')
+            if a.get('layout','None')!='None' and resolution>1024:raise ValueError('Spatial automotive graphics limited to 1024px on mobile')
     if check['estimatedRGBABytes']+extra>32*MiB:raise ValueError('Combined output exceeds mobile texture budget; use lower quality.')
     return layers
 
 class MobileServer(ThreadingHTTPServer):
     daemon_threads=True
     def __init__(self,root,web,total=4096,available=1800,low_ram=False):
-        super().__init__(('127.0.0.1',0),Handler);self.root=Path(root);self.root.mkdir(parents=True,exist_ok=True);self.web=Path(web);self.token=secrets.token_hex(32);self.lock=threading.RLock();self.queue=GraphicsQueue();self.graphics=GraphicsLibrary(self.root);self.effects=EffectsLibrary(self.root);self.collections=Collections(self.root);self.cache=PreviewCache(self.root/'preview-cache',limit=24*MiB);self.recovery_error=None;self.workspace=Workspace(self.root/'workspace');self.raw=None;self.g=None;self.report=None;self.name='';self.sha=None;self.layers=[];self.rev=None;self.total=int(total);self.available=int(available);self.low_ram=bool(low_ram);self.library=DesignLibrary(self.root);self.artwork=ArtworkLibrary(self.root);self.job_revisions={};self.draft_cache=DraftCache(self.root/'draft-cache');self.undo=[];self.redo=[];self.draft_jobs=set();self.profile_path=self.root/'profile.json';self.profile='Balanced'
+        super().__init__(('127.0.0.1',0),Handler);self.root=Path(root);self.root.mkdir(parents=True,exist_ok=True);self.web=Path(web);self.token=secrets.token_hex(32);self.lock=threading.RLock();self.queue=GraphicsQueue();self.graphics=GraphicsLibrary(self.root);self.effects=EffectsLibrary(self.root);self.automotive=PaintLibrary(self.root);self.collections=Collections(self.root);self.cache=PreviewCache(self.root/'preview-cache',limit=24*MiB);self.recovery_error=None;self.workspace=Workspace(self.root/'workspace');self.raw=None;self.g=None;self.report=None;self.name='';self.sha=None;self.layers=[];self.rev=None;self.total=int(total);self.available=int(available);self.low_ram=bool(low_ram);self.library=DesignLibrary(self.root);self.artwork=ArtworkLibrary(self.root);self.job_revisions={};self.draft_cache=DraftCache(self.root/'draft-cache');self.undo=[];self.redo=[];self.draft_jobs=set();self.profile_path=self.root/'profile.json';self.profile='Balanced'
         try:self.profile=json.loads(self.profile_path.read_text())['profile']
         except (OSError,ValueError,KeyError):pass
         if self.profile not in PROFILES:self.profile='Balanced'
@@ -180,13 +189,17 @@ class Handler(BaseHTTPRequestHandler):
         try:
             if p in ASSETS:
                 path=s.web/ASSETS[p];return self.send(path.read_bytes(),mimetypes.guess_type(path)[0] or 'application/octet-stream')
-            if p=='/api/config':return self.send({'mobileVersion':'0.7.0','workshopReliefs':RELIEFS,'workshopRarities':RARITIES,'effectPresets':EFFECT_PRESETS,'effectCategories':EFFECT_CATEGORIES,'effectRanges':EFFECT_RANGES,'effectEnvironments':EFFECT_ENVIRONMENTS,'photoPresets':PHOTO_PRESETS,'photoViews':list(VIEWS),'materialMaps':MAPS,'markings':INSIGNIA,'markingCategories':CATEGORIES,'anchors':list(ANCHORS),'wearPresets':WEAR_PRESETS,'wearKeys':WEAR_KEYS,'patterns':PATTERNS,'palettes':PALETTES,'signatures':SIGNATURES,'finishes':list(dict.fromkeys(['Original','Matte','Gloss',*FINISHES])),'defaults':{**DEFAULT,**LAB_DEFAULT},'families':FAMILIES,'paletteGroups':{'Classic': [p for p in PALETTES if not any(p in names for names in GROUPS.values())],**GROUPS},'legacyPatterns':LEGACY_VARIANTS,'legacyPalettes':PALETTE_LEGACY,'platedFinishes':list(PLATED_FINISHES),'profiles':PROFILES})
+            if p=='/api/config':return self.send({'mobileVersion':'0.9.0','hybridPresets':hybrid_catalog(),'automotivePresets':AUTO_PRESETS,'automotiveLayouts':AUTO_LAYOUTS,'automotiveRanges':AUTO_RANGES,'workshopReliefs':RELIEFS,'workshopRarities':RARITIES,'effectPresets':EFFECT_PRESETS,'effectCategories':EFFECT_CATEGORIES,'effectRanges':EFFECT_RANGES,'effectEnvironments':EFFECT_ENVIRONMENTS,'photoPresets':PHOTO_PRESETS,'photoViews':list(VIEWS),'materialMaps':MAPS,'markings':INSIGNIA,'markingCategories':CATEGORIES,'anchors':list(ANCHORS),'wearPresets':WEAR_PRESETS,'wearKeys':WEAR_KEYS,'patterns':PATTERNS,'palettes':PALETTES,'signatures':SIGNATURES,'finishes':list(dict.fromkeys(['Original','Matte','Gloss',*FINISHES])),'defaults':{**DEFAULT,**LAB_DEFAULT},'families':FAMILIES,'paletteGroups':{'Classic': [p for p in PALETTES if not any(p in names for names in GROUPS.values())],**GROUPS},'legacyPatterns':LEGACY_VARIANTS,'legacyPalettes':PALETTE_LEGACY,'platedFinishes':list(PLATED_FINISHES),'profiles':PROFILES})
             if p=='/api/jobs':return self.send([{**j,'draft':j['id'] in s.draft_jobs} for j in s.queue.list()])
             if p=='/api/workshop/collections':
                 with s.lock:return self.send(s.collections.read())
             m=re.fullmatch(r'/api/download/collection/([0-9a-f]{32})',p)
             if m:
                 with s.lock:return self.send(s.collections.export(m[1]))
+            if p=='/api/automotive/library':
+                with s.lock:return self.send(s.automotive.read())
+            if p in ('/api/automotive/package','/api/download/automotive/00000000000000000000000000000000'):
+                with s.lock:return self.send(s.automotive.package())
             if p=='/api/effects/library':
                 with s.lock:return self.send(s.effects.read())
             if p=='/api/graphics/library':
@@ -209,7 +222,7 @@ class Handler(BaseHTTPRequestHandler):
                 with s.lock:return self.send(s.artwork.image(m[1]),'image/png')
             m=re.fullmatch(r'/api/project/thumb/([0-9a-f]{32})',p)
             if m:return self.send(s.workspace.thumbnail(m[1]),'image/png')
-            if p=='/api/performance':return self.send({'previewCacheHits':s.cache.hits,'previewCacheMisses':s.cache.misses,'previewCacheBytes':sum(f.stat().st_size for f in s.cache.root.glob('*.png')),'effectCacheHits':s.effects.cache.hits,'effectCacheBytes':sum(f.stat().st_size for f in s.effects.cache.root.glob('*.png')),'photoCacheHits':s.graphics.cache.hits,'photoCacheBytes':sum(f.stat().st_size for f in s.graphics.cache.root.glob('*.png')),'draftCacheHits':s.draft_cache.hits,'draftCacheBytes':sum(f.stat().st_size for f in s.draft_cache.root.glob('*.glb'))})
+            if p=='/api/performance':return self.send({'previewCacheHits':s.cache.hits,'previewCacheMisses':s.cache.misses,'previewCacheBytes':sum(f.stat().st_size for f in s.cache.root.glob('*.png')),'automotiveCacheHits':s.automotive.cache.hits,'automotiveCacheBytes':sum(f.stat().st_size for f in s.automotive.cache.root.glob('*.png')),'effectCacheHits':s.effects.cache.hits,'effectCacheBytes':sum(f.stat().st_size for f in s.effects.cache.root.glob('*.png')),'photoCacheHits':s.graphics.cache.hits,'photoCacheBytes':sum(f.stat().st_size for f in s.graphics.cache.root.glob('*.png')),'draftCacheHits':s.draft_cache.hits,'draftCacheBytes':sum(f.stat().st_size for f in s.draft_cache.root.glob('*.glb'))})
             if p=='/api/state':
                 with s.lock:return self.send(s.state())
             if p=='/api/source':
@@ -252,6 +265,8 @@ class Handler(BaseHTTPRequestHandler):
                     return self.send(s.artwork.upload(raw,unquote(self.headers.get('X-Artwork-Name','Artwork.png'))))
                 q=json.loads(raw)
                 if p=='/api/workshop/collections':return self.send(s.collections.change(q))
+                if p=='/api/automotive/library':return self.send(s.automotive.change(q))
+                if p=='/api/automotive/preview':return self.send(s.automotive.preview(q),'image/png')
                 if p=='/api/effects/library':return self.send(s.effects.change(q))
                 if p=='/api/effects/preview':return self.send(s.effects.preview(q),'image/png')
                 if p=='/api/graphics/library':return self.send(s.graphics.change(q,s.cap))
@@ -278,13 +293,16 @@ class Handler(BaseHTTPRequestHandler):
                     project=s.workspace.load(q['id']);data,project=project_decode(json.dumps(project).encode());return self.send(s.import_data(data,project['name'],project))
                 if s.g is None:raise ValueError('Import an aircraft first')
                 if q.get('sha256')!=s.sha:raise ValueError('Aircraft changed; reopen the editor')
+                if p in ('/api/automotive/add','/api/automotive/draft'):
+                    q={**q,'name':q['formula']['preset']+' automotive','effect':auto_carrier(q['formula'])};p='/api/effects/draft' if p.endswith('draft') else '/api/effects/add'
                 if p in ('/api/effects/add','/api/effects/draft'):
                     layers=s.layers+layers_for(s.g,s.report,q,s.resolution)
                     limited_layers(s.g,[{**l,'enabled':True,'group_enabled':True} for l in layers],s.cap,s.resolution)
                     if p=='/api/effects/draft':
                         layers=limited_layers(s.g,layers,s.cap,512);j=s.queue.submit(s.g,layers,mobile_decode,s.name+' (effect draft)',False,runner=s.draft_cache.runner(s.sha,s.queue.runner));s.draft_jobs.add(j['id']);return self.send(j)
                     s.commit_layers(layers)
-                    try:s.effects.change({'action':'recent','effect':q['effect']})
+                    try:
+                        if 'automotive' not in q['effect']:s.effects.change({'action':'recent','effect':q['effect']})
                     except ValueError:pass # bounded library must not invalidate committed project
                     return self.send(s.state())
                 if p=='/api/material/add':

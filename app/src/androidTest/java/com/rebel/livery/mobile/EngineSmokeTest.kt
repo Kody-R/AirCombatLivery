@@ -29,7 +29,7 @@ class EngineSmokeTest {
         }
         assertEquals(403,fetch("api/config",false).first)
         val config=JSONObject(fetch("api/config",true).second)
-        assertEquals("0.7.0",config.getString("mobileVersion"))
+        assertEquals("0.9.0",config.getString("mobileVersion"))
         val library=JSONObject(fetch("api/library",true).second)
         assertTrue(library.getJSONObject("preferences").has("fps"))
         assertTrue(library.getJSONObject("preferences").has("environmentStrength"))
@@ -42,6 +42,9 @@ class EngineSmokeTest {
         assertEquals(7,config.getJSONArray("photoViews").length())
         assertEquals(5,config.getJSONArray("materialMaps").length())
         assertEquals(30,config.getJSONObject("effectPresets").length())
+        assertEquals(100,config.getJSONObject("automotivePresets").length())
+        assertEquals(16,config.getJSONObject("hybridPresets").length())
+        assertEquals(13,config.getJSONArray("automotiveLayouts").length())
         assertEquals(11,config.getJSONArray("workshopReliefs").length())
         assertEquals(6,config.getJSONArray("workshopRarities").length())
         assertTrue(JSONObject(fetch("api/graphics/library",true).second).has("exports"))
@@ -68,7 +71,7 @@ class EngineSmokeTest {
             var editorReady=false
             instrumentation.runOnMainSync {
                 fun locate(v:android.view.View):WebView? {if(v is WebView)return v;if(v is ViewGroup)for(i in 0 until v.childCount)locate(v.getChildAt(i))?.let{return it};return null}
-                locate(activity.window.decorView)?.evaluateJavascript("['layerDialog','draftAircraft','paletteGallery','savePrefs','undoBtn','markingStudio','weatherStudio','tapPlacement','markGallery','wearSliders','photoStudio','materialStudio','assetWizard','generateAsset','materialCommit','backgroundFile','effectsStudio','effectGallery','effectCommit','renderEnvironment','renderBloom','renderAnimate','photoStudioLighting','photoBloom','workshopPanel','wsMaskCanvas','wsGallery','renderAnimationMode'].every(id=>!!document.getElementById(id))") { editorReady=it=="true";controls.countDown() } ?: controls.countDown()
+                locate(activity.window.decorView)?.evaluateJavascript("['layerDialog','draftAircraft','paletteGallery','savePrefs','undoBtn','markingStudio','weatherStudio','tapPlacement','markGallery','wearSliders','photoStudio','materialStudio','assetWizard','generateAsset','materialCommit','backgroundFile','effectsStudio','effectGallery','effectCommit','renderEnvironment','renderBloom','renderAnimate','photoStudioLighting','photoBloom','workshopPanel','wsMaskCanvas','wsGallery','renderAnimationMode','autoStudio','autoGallery','autoDraft','autoCommit','autoExport','hybridPanel','hybridPreset','hybridEnabled','hybridRelief','hybridEffect'].every(id=>!!document.getElementById(id))") { editorReady=it=="true";controls.countDown() } ?: controls.countDown()
             }
             assertTrue(controls.await(10,TimeUnit.SECONDS))
             assertTrue("Mobile editor controls should exist",editorReady)
@@ -93,6 +96,10 @@ class EngineSmokeTest {
         assertTrue(effect.getJSONArray("layers").getJSONObject(effect.getJSONArray("layers").length()-1).has("specialEffect"))
         val sample=req("api/effects/preview", """{"effect":{"preset":"Mirror Gold"},"size":128,"shape":"sphere"}""".toByteArray())
         assertArrayEquals(byteArrayOf(137.toByte(),80,78,71),sample.copyOfRange(0,4))
+        val paintSample=req("api/automotive/preview", """{"formula":{"preset":"Candy Apple Red"},"size":128}""".toByteArray())
+        assertArrayEquals(byteArrayOf(137.toByte(),80,78,71),paintSample.copyOfRange(0,4))
+        val painted=jsonReq("api/automotive/add",JSONObject("""{"sha256":"$sha","chosen":[[0,0]],"formula":{"preset":"Venom Shift","orangePeel":0.4}}"""))
+        assertTrue(painted.getJSONArray("layers").getJSONObject(painted.getJSONArray("layers").length()-1).getJSONObject("specialEffect").has("automotive"))
         val photo=jsonReq("api/graphics/submit",JSONObject("""{"sha256":"$sha","kind":"photo","source":"current","size":256,"view":"top","studioLighting":true,"photoBloom":0.4}"""))
         val id=photo.getString("id");val deadline=System.currentTimeMillis()+120000
         var finished=false

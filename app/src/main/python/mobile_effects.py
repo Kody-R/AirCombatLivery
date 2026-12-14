@@ -42,5 +42,5 @@ def validate_layers(g,report,layers):
 
 def layers_for(g,report,q,resolution):
     effect=normalize(q['effect']);groups=select(report,q['chosen']);s=settings({'pattern':'Solid','colors':effect['colors'],'finish':'Original','detail':0,'protect_dark':False,'opacity':q.get('opacity',100),'resolution':resolution});out=[]
-    for mat,meshes in groups.items():out.append({'name':str(q.get('name',effect['preset']))[:100],'material':mat,'meshes':meshes,'enabled':True,'mode':'UV','zone':'All','settings':s,'strokes':[],'specialEffect':copy.deepcopy(effect)})
+    for mat,meshes in groups.items():out.append({'name':str(q.get('name',effect.get('automotive',{}).get('preset',effect['preset'])))[:100],'material':mat,'meshes':meshes,'enabled':True,'mode':'UV','zone':'All','settings':s,'strokes':[],'specialEffect':copy.deepcopy(effect)})
     validate_layers(g,report,out);return out

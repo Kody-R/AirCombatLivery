@@ -15,7 +15,7 @@ def studio_radiance(d,roughness,environment='studio',rotation=0):
     sky,floor,power={
         'studio':((.42,.53,.69),(.07,.09,.12),1.),'runway':((.65,.85,1.25),(.24,.20,.15),.9),
         'hangar':((.18,.23,.30),(.09,.075,.06),1.2),'dusk':((.18,.25,.52),(.055,.035,.035),1.4),
-        'showroom':((.72,.75,.78),(.28,.28,.28),.75),'reflection':((.035,.045,.07),(.012,.012,.012),1.7)
+        'auto-showroom':((.78,.82,.88),(.22,.22,.24),1.5),'garage':((.28,.24,.20),(.13,.10,.08),1.2),'showroom':((.72,.75,.78),(.28,.28,.28),.75),'reflection':((.035,.045,.07),(.012,.012,.012),1.7)
     }.get(environment,((.42,.53,.69),(.07,.09,.12),1.))
     y=np.clip((d[...,1]+.25)/.8,0,1);y=y*y*(3-2*y);out=np.asarray(floor)+(np.asarray(sky)-floor)*y[...,None]
     width=105*(1-r*r)+2*r*r;amp=(1-r)**.7*.85+.15
@@ -29,6 +29,12 @@ def studio_surface(norm,direction,mat,environment,rotation=0):
     env=studio_radiance(ref,rough,environment,rotation);diff=studio_radiance(norm,1,environment,rotation);f=.04+.96*(1-facing)**5
     coat=float(ext.get('KHR_materials_clearcoat',{}).get('clearcoatFactor',0));cr=float(ext.get('KHR_materials_clearcoat',{}).get('clearcoatRoughnessFactor',0));iri=float(ext.get('KHR_materials_iridescence',{}).get('iridescenceFactor',0));hue=.5+.5*np.cos(2*np.pi*(np.array([0,.33,.67])+facing[:,None]*1.45))
     tint=(1-metal)*diff*.46+metal*env*.85;add=(1-metal)*env*f[:,None]*.35+coat*studio_radiance(ref,max(.04,cr),environment,rotation)*.08+iri*hue*(1-facing[:,None])*.2
+    auto=mat.get('extras',{}).get('rebelAutomotive')
+    if auto:
+        from .effects import rgb
+        metal=float(auto['metallic']);rough=float(auto['roughness']);env=studio_radiance(ref,rough,environment,rotation);tint=(1-metal)*diff*.46+metal*env*.85
+        shift=np.asarray([rgb(c)/255 for c in auto['shiftColors']]);t=(1-facing)*(len(shift)-1);i=np.minimum(t.astype(int),len(shift)-2);hue=shift[i]*(1-(t-i)[:,None])+shift[i+1]*(t-i)[:,None];weight=auto['shift']*(1-facing[:,None])*.65*auto.get('opacity',1);tint*=1-weight;add+=hue*weight*.65
+        add+=rgb(auto['pearlColor'])/255*auto['pearl']*(1-facing[:,None])*.18
     return tint,add
 
 class Preview:
@@ -96,15 +102,15 @@ class Preview:
             from PIL import ImageOps
             bg=ImageOps.fit(photo.convert('RGBA'),(w,h))
         else:
-            colors={'studio':((80,97,115),(27,36,45)),'hangar':((37,44,50),(90,94,92)),'runway':((142,160,175),(70,74,78)),'dusk':((94,90,112),(35,39,49)),'showroom':((105,106,114),(26,27,34)),'reflection':((17,24,37),(5,9,15))}
+            colors={'studio':((80,97,115),(27,36,45)),'hangar':((37,44,50),(90,94,92)),'runway':((142,160,175),(70,74,78)),'dusk':((94,90,112),(35,39,49)),'auto-showroom':((145,151,163),(29,32,38)),'garage':((65,54,45),(30,27,25)),'showroom':((105,106,114),(26,27,34)),'reflection':((17,24,37),(5,9,15))}
             if environment not in colors:raise ValueError('Unknown environment')
             a,b=colors[environment];arr=np.repeat(np.linspace(a,b,h,dtype=np.uint8)[:,None,:],w,axis=1);bg=Image.fromarray(arr).convert('RGBA');d=ImageDraw.Draw(bg)
-            if environment in ('showroom','reflection'):
+            if environment in ('showroom','reflection','auto-showroom'):
                 for x in (w*.15,w*.85):d.rounded_rectangle((int(x-w*.026),h//12,int(x+w*.026),int(h*.54)),radius=max(2,w//60),fill='#a8b2c6' if environment=='showroom' else '#3c5778')
                 d.line((0,int(h*.82),w,int(h*.82)),fill='#727d8d' if environment=='showroom' else '#25354e',width=max(1,w//300))
-            if environment in ('hangar','runway'):
+            if environment in ('hangar','runway','garage'):
                 for i in range(-3,4):d.line((w/2,h*.56,w/2+i*w*.35,h),fill='#737c82',width=1)
-                if environment=='hangar':
+                if environment in ('hangar','garage'):
                     for x in range(0,w,max(1,w//6)):d.line((x,0,x,h*.56),fill='#545d65',width=3)
         bg.alpha_composite(im)
         # Optional photographic highlight glow. Preserve transparent PNG alpha exactly;

@@ -165,7 +165,23 @@ def bake(glb,layers,decode_image=lambda x:None,scene=None,progress=None):
                 from .effects import textures
                 if s['opacity']<=0:continue
                 if layer.get('mode','UV')!='UV' or layer.get('zone','All')!='All':raise ValueError('Effects require UV-space layers')
-                pat,em=textures(size,layer['specialEffect'],lambda:progress('Baking effect texture tiles',pct));colored=pat.convert('RGBA');colored.putalpha(result.getchannel('A'));result=Image.blend(result,colored,s['opacity']/100);painted=True;effect_edit=(layer['specialEffect'],em,s['opacity']/100);continue
+                auto=layer['specialEffect'].get('automotive');prepared=None
+                if auto is not None:
+                    from .automotive import full_maps,normalize as normalize_auto
+                    auto=normalize_auto(auto);xyz=None
+                    if auto['layout']!='None':
+                        if scene is None:scene=Scene(glb)
+                        if coords is None:
+                            raster=scene.raster(mat,meshes,size,with_normals=need_normals,checkpoint=lambda:progress('Projecting automotive graphics',pct));coords,coverage,report=raster[:3];normals=raster[3] if need_normals else None
+                        if report.get('overlap_texels',0)>max(16,report.get('covered_texels',1)*.02):raise ValueError('Automotive spatial graphics require non-overlapping UVs; repack or use a solid layout')
+                        xyz=orient(coords,auto).astype(np.float32)
+                        # Normalize each aircraft axis independently for consistent stripe widths.
+                        span=scene.span/scene.unit
+                        if auto['forward'].endswith('X'):span=span[[2,1,0]]
+                        xyz/=np.maximum(span,1e-9)
+                    all_maps=full_maps(size,auto,lambda:progress('Baking automotive paint tiles',pct),xyz);prepared=all_maps[:3];pat,em=prepared[0],all_maps[3]
+                else:pat,em=textures(size,layer['specialEffect'],lambda:progress('Baking effect texture tiles',pct))
+                colored=pat.convert('RGBA');colored.putalpha(result.getchannel('A'));result=Image.blend(result,colored,s['opacity']/100);painted=True;effect_edit=(layer['specialEffect'],em,s['opacity']/100,prepared);continue
             if layer.get('materialEdit') is not None:
                 opts=layer['materialEdit'];material_edits.append(opts)
                 if layer.get('imported') or layer.get('adjustment'):
@@ -228,7 +244,7 @@ def bake(glb,layers,decode_image=lambda x:None,scene=None,progress=None):
             from .effects import attach
             pi=next(i for i,pr in enumerate(glb.doc['meshes'][meshes[0]]['primitives']) if pr.get('material')==mat)
             target=current.doc['meshes'][meshes[0]]['primitives'][pi]['material']
-            progress('Encoding effect material and emissive map',5+int(80*done/total));out,_=attach(current,target,meshes,*effect_edit,checkpoint=lambda:progress('Encoding workshop maps',5+int(80*done/total)));current=GLB(out)
+            progress('Encoding effect material and emissive map',5+int(80*done/total));out,_=attach(current,target,meshes,*effect_edit[:3],prepared=effect_edit[3],checkpoint=lambda:progress('Encoding workshop maps',5+int(80*done/total)));current=GLB(out)
         if material_edits:
             from .graphics import edit_material
             # The original primitive index is stable even when a prior paint operation cloned its material.

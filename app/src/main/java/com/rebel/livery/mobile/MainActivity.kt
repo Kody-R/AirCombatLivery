@@ -33,7 +33,7 @@ internal object EngineHost {
     @Volatile private var session: Session? = null
     @Synchronized fun start(context: Context): Session {
         session?.let { return it }
-        val web = File(context.filesDir, "web-0.7.0").apply { mkdirs() }
+        val web = File(context.filesDir, "web-0.9.0").apply { mkdirs() }
         listOf("index.html", "mobile.js", "mobile.css", "viewer.js", "camo-sample.js").forEach { name ->
             context.assets.open("web/$name").use { source -> File(web, name).outputStream().use { source.copyTo(it) } }
         }
@@ -141,8 +141,8 @@ class MainActivity : Activity() {
                 else 0 }
         }
         @JavascriptInterface fun transfer(kind:String,id:String,name:String,share:Boolean) {
-            if(kind !in listOf("job","project","png","zip","collection") || !id.matches(Regex("[0-9a-f]{32}")))return
-            val suffix=when(kind){"job"->".glb";"project"->".livery";"png"->".png";"collection"->".rebel-skins.json";else->".zip"}
+            if(kind !in listOf("job","project","png","zip","collection","automotive") || !id.matches(Regex("[0-9a-f]{32}")))return
+            val suffix=when(kind){"job"->".glb";"project"->".livery";"png"->".png";"collection"->".rebel-skins.json";"automotive"->".rebel-paints.json";else->".zip"}
             val safe=name.removeSuffix(suffix).replace(Regex("[^A-Za-z0-9 _.-]"),"_").trim('.',' ').take(90).ifEmpty { "aircraft" }+suffix
             runOnUiThread { if(!isDestroyed)prepareTransfer(kind,id,safe,share) }
         }
@@ -150,7 +150,7 @@ class MainActivity : Activity() {
     private fun prepareTransfer(kind:String,id:String,name:String,share:Boolean) {
         if(transferBusy){toast("Finish the current save first");return}
         val s=session ?: return;transferBusy=true;status("Preparing export…")
-        val mime=when(kind){"job"->"model/gltf-binary";"project","collection"->"application/json";"png"->"image/png";else->"application/zip"}
+        val mime=when(kind){"job"->"model/gltf-binary";"project","collection","automotive"->"application/json";"png"->"image/png";else->"application/zip"}
         val route=if(kind=="png"||kind=="zip")"asset" else kind
         io.execute {
             var result:File?=null

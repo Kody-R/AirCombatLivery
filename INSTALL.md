@@ -1,10 +1,10 @@
-# Install / update Rebel Livery Studio Mobile v0.7.0
+# Install / update Rebel Livery Studio Mobile v0.9.0
 
 This is source, not a precompiled APK. The existing `AirCombatLivery` GitHub repo can continue building ARM64. Preserve important `.livery` projects by exporting them first, especially before uninstalling any previous APK. GitHub debug signing keys can change; signature mismatch requires a compatible signing key or uninstall/reinstall (private data deleted).
 
 ## Termux update (existing repository)
 
-Download `Rebel_Livery_Studio_Mobile_v0.7.0.zip` into Downloads. Use your existing clone (adjust directory only if you renamed it):
+Download `Rebel_Livery_Studio_Mobile_v0.9.0.zip` into Downloads. Use your existing clone (adjust directory only if you renamed it):
 
 ```bash
 cd ~/Rebel_Livery_Studio_Mobile_v0.1.0
@@ -15,14 +15,14 @@ git pull --ff-only origin main
 Proceed only if the working tree is clean and pull succeeds. Then:
 
 ```bash
-unzip -q ~/storage/downloads/Rebel_Livery_Studio_Mobile_v0.7.0.zip -d ~/rebel-update-v070
-cp -a ~/rebel-update-v070/Rebel_Livery_Studio_Mobile_v0.7.0/. .
+unzip -q ~/storage/downloads/Rebel_Livery_Studio_Mobile_v0.9.0.zip -d ~/rebel-update-v090
+cp -a ~/rebel-update-v090/Rebel_Livery_Studio_Mobile_v0.9.0/. .
 git add -A
-git commit -m "Rebel Livery Studio Mobile v0.7.0"
+git commit -m "Rebel Livery Studio Mobile v0.9.0"
 git push origin main
 ```
 
-Open https://github.com/kody-r/AirCombatLivery/actions and select Build ARM64 Android APK. Download `Rebel-Livery-Studio-Mobile-v0.7.0-arm64-debug` after successful compilation, extract app-debug.apk, install with Android Files. App ID remains `com.rebel.livery.mobile`; versionCode 8. On initial clone use `git clone` or the original upload instructions in INSTALL_v0.4.1.md. Workflow retains `echo "/usr/local/lib/android/sdk/cmdline-tools/latest/bin" >> "$GITHUB_PATH"` (avoids obsolete SDK tools action). GitHub downloads build dependencies; app itself processes offline.
+Open https://github.com/kody-r/AirCombatLivery/actions and select Build ARM64 Android APK. Download `Rebel-Livery-Studio-Mobile-v0.9.0-arm64-debug` after successful compilation, extract app-debug.apk, install with Android Files. App ID remains `com.rebel.livery.mobile`; versionCode 10. On initial clone use `git clone` or the original upload instructions in INSTALL_v0.4.1.md. Workflow retains `echo "/usr/local/lib/android/sdk/cmdline-tools/latest/bin" >> "$GITHUB_PATH"` (avoids obsolete SDK tools action). GitHub downloads build dependencies; app itself processes offline.
 
 ## Local Android Studio build
 
@@ -52,3 +52,16 @@ With exact desktop v1.0.0 closed, run `py -3.12 desktop_compat\install_patch.py 
 8. Settings → Rendering Studio: enable animated emissive preview and select Pulse, Plasma, Circuit, Spectrum or Lava. Set speed, direction and intensity. Animation modulates the emissive regions in the viewport; it does not move geometry or export animated textures. Android system power saver, app battery saver, low memory and reduced-motion policy suspend aircraft animation. Animated sphere preview remains a simple pulse.
 
 Back up collector collections separately from `.livery` files. Uninstalling the app deletes both from private storage. APK build and native transfer still require verification on Android.
+
+## Automotive Paint Studio
+
+1. Import an aircraft and select eligible surfaces. Open Automotive Paint Studio from the editing panel or enable Auto paint in Settings > toolbar. The gallery is divided into ten families of ten built-in presets.
+2. Choose a paint, then adjust base, undercoat, pearl, flake and up to four shift colors; adjust flake density/size, candy depth, pearl strength, clearcoat coverage, clearcoat gloss, base roughness and orange peel. The preview updates at 128px and 384px; change the sample light angle to inspect highlights.
+3. Select a graphics layout and correct forward axis (+X for the supplied F-22 test aircraft). Graphics use normalized aircraft coordinates. Independent graphic metallic/roughness maps and color settings are available. Use None on overlapping UV models, or uniquely repack the model on desktop first. Mobile spatial graphics cap is 1024px.
+4. Choose Draft aircraft for a noncommitted 512px preview, Save paint layer to commit, or Save & preview. Reopen an automotive layer from Layers > Edit automotive paint; existing opacity, duplicate, delete, reorder and undo remain available.
+5. Save a named formula, mark a built-in preset as favorite, and export your saved formulas through Android's document picker. Import `.rebel-paints.json` (up to 1 MiB from UI). Packages contain saved paint formulas, not geometry. Matching formula names replace previous entries.
+6. In Settings > Rendering Studio choose Automotive showroom or Classic garage. Orbit the aircraft to see angle-dependent shift and glints; glints are disabled in low-memory and power-saving modes. In Photography select an automotive preset or car-show card style. Export individual baked textures through Materials, or generate a ZIP including GLB, texture maps and card artwork.
+7. Export projects, collector collections and automotive formulas separately before uninstalling. The optional desktop v1.0.0 engine patch supports baking the new automotive layers, not the mobile interface or shader. See the test report for limits.
+
+## Hybrid upgrade
+Open Automotive Paint Studio, expand Hybrid Livery Workshop, select a starter or enable hybrid manually. For hybrid bakes select Lite or Balanced (512/1024). Use Save formula to retain the combination; portable paint packages include hybrid fields. Older unpatched desktop versions should receive baked GLBs; the included checksum-verified desktop compatibility patch supports hybrid baking.

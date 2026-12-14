@@ -4,13 +4,13 @@ from livery.engine import settings, PATTERNS, PALETTES
 from livery.fleet import atomic
 
 DEFAULT_PREFS={'fps':30,'scale':1.0,'battery':False,'lowMemory':False,'toolbar':['importBtn','camoBtn','surfaceBtn','projectsBtn','exportBtn'],'panelExpanded':True,'environment':'Studio','environmentStrength':.8,'environmentRotation':0,'exposure':1.,'bloom':False,'bloomStrength':.45,'bloomThreshold':1.,'animateEffects':False,'animationMode':'Pulse','animationSpeed':1.,'animationDirection':0.,'animationIntensity':.7}
-TOOLS=['importBtn','camoBtn','surfaceBtn','projectsBtn','exportBtn','layersBtn','compareQuick','markingsBtn','weatherBtn','photoBtn','materialBtn','effectsBtn']
+TOOLS=['importBtn','camoBtn','surfaceBtn','projectsBtn','exportBtn','layersBtn','compareQuick','markingsBtn','weatherBtn','photoBtn','materialBtn','effectsBtn','autoBtn']
 
 def preferences(q):
     p={**DEFAULT_PREFS,**q};out={k:p[k] for k in DEFAULT_PREFS}
     if p['fps'] not in (15,30,60) or p['scale'] not in (.5,.75,1,1.5):raise ValueError('Invalid rendering preferences')
     if any(type(p[k]) is not bool for k in ('battery','lowMemory','panelExpanded','bloom','animateEffects')):raise ValueError('Invalid toggle')
-    if p['environment'] not in ('Studio','Daylight','Overcast','Hangar','Dusk','Inspection','Dark showroom'):raise ValueError('Invalid environment')
+    if p['environment'] not in ('Studio','Daylight','Overcast','Hangar','Dusk','Inspection','Dark showroom','Automotive showroom','Classic garage'):raise ValueError('Invalid environment')
     for k,lo,hi in [('environmentStrength',0,1),('environmentRotation',-180,180),('exposure',.25,2),('bloomStrength',0,1),('bloomThreshold',.25,4)]:
         if type(p[k]) not in (int,float) or not lo<=p[k]<=hi:raise ValueError('Invalid '+k)
     if p['animationMode'] not in ('Pulse','Plasma','Circuit','Spectrum','Lava'):raise ValueError('Invalid animation mode')
@@ -94,7 +94,7 @@ class DraftCache:
         from livery.engine import GLB
         from livery.workspace import validate_export
         def run(model,layers,decoder,progress):
-            key=hashlib.sha256(json.dumps(['mobile-0.7.0',BACKEND,sha,layers],sort_keys=True).encode()).hexdigest();path=self.root/(key+'.glb')
+            key=hashlib.sha256(json.dumps(['mobile-0.9.0',BACKEND,sha,layers],sort_keys=True).encode()).hexdigest();path=self.root/(key+'.glb')
             try:
                 progress('Checking draft cache',5);data=path.read_bytes();validate_export(GLB(data),model);os.utime(path,None);self.hits+=1;return data,[],[]
             except (OSError,ValueError,KeyError,IndexError,TypeError):self.misses+=1

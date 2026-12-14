@@ -67,6 +67,10 @@ def normalize(q):
     if not 0<=out['seed']<=2147483647:raise ValueError('Seed out of range')
     out['selective']=bool(q.get('selective',True));out['overlay']=q.get('overlay','None');out['environment']=q.get('environment','Studio')
     if out['overlay'] not in ['None',*PATTERNS] or out['environment'] not in ENVIRONMENTS:raise ValueError('Invalid overlay or lighting')
+    if "automotive" in q:
+        from .automotive import normalize as auto_normalize, carrier
+        a=auto_normalize(q["automotive"]);out.update(carrier(a));out["automotive"]=a
+        if "workshop" in q:raise ValueError("Use separate automotive and workshop layers")
     if "workshop" in q:
         from .workshop import normalize_workshop
         out["workshop"]=normalize_workshop(q["workshop"])
@@ -75,6 +79,9 @@ def normalize(q):
 def textures(size,q,checkpoint=None):
     """Generate full-resolution UV base and selective sRGB emissive map, 128-row work tiles."""
     q=normalize(q);w,h=map(int,size)
+    if 'automotive' in q:
+        from .automotive import full_maps
+        base,_,_,em=full_maps(size,q['automotive'],checkpoint);return base,em
     if min(w,h)<1 or max(w,h)>2048:raise ValueError('Effect textures limited to 2048px')
     checkpoint=checkpoint or (lambda:None);rng=np.random.default_rng(q['seed']);phase=rng.uniform(0,6.283,4);cols=np.stack([rgb(c) for c in q['colors']]);hi=rgb(q['highlight']);base=np.empty((h,w,3),np.uint8);emit=np.empty_like(base) if q['emission'] else None
     k=q['motif'];s=q['scale'];a=math.radians(q['direction']);pi=np.pi
@@ -156,7 +163,7 @@ def sample(q,size=256,shape='panel'):
     if em is not None:c+=np.asarray(em,np.float32)*min(2,q['emission'])*.65
     out=np.full((size,size,3),[21,30,41],np.uint8);out[mask]=np.uint8(np.clip(c[mask],0,255));return Image.fromarray(out)
 
-def attach(g,target,meshes,q,em,opacity,checkpoint=None):
+def attach(g,target,meshes,q,em,opacity,checkpoint=None,prepared=None):
     """Clone the selected material and append only new buffers. Other users stay untouched."""
     from .engine import encode, png
     d=copy.deepcopy(g.doc);b=bytearray(g.binary);m=copy.deepcopy(d['materials'][target]);p=m.setdefault('pbrMetallicRoughness',{});ext=m.setdefault('extensions',{});q=normalize(q)
@@ -183,6 +190,9 @@ def attach(g,target,meshes,q,em,opacity,checkpoint=None):
     if 'workshop' in q:
         from .workshop import attach_maps
         attach_maps(d,b,m,p,q,checkpoint)
+    if 'automotive' in q:
+        from .automotive import attach_maps as auto_attach
+        auto_attach(d,b,m,p,q['automotive'],checkpoint,prepared,opacity)
     m.setdefault('extras',{})['rebelSpecialEffect']={'preset':q['preset'],'previewEnvironment':q['environment']};m['name']=m.get('name','Material')+' · '+q['preset'];idx=len(d['materials']);d['materials'].append(m)
     for mi in meshes:
         for pr in d['meshes'][mi]['primitives']:

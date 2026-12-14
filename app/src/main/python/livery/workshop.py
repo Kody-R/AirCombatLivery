@@ -34,7 +34,7 @@ def normalize_workshop(q):
     if not isinstance(mix,list) or len(mix)>2:raise ValueError('At most two secondary effects')
     items=[]
     for item in mix:
-        if not isinstance(item,dict) or not isinstance(item.get('effect'),dict) or 'workshop' in item['effect']:raise ValueError('Nested combinations not supported')
+        if not isinstance(item,dict) or not isinstance(item.get('effect'),dict) or 'workshop' in item['effect'] or 'automotive' in item['effect']:raise ValueError('Nested combinations not supported')
         items.append({'effect':normalize(item['effect']),'weight':number(item.get('weight',.5),0,1)})
     color=q.get('glowColor','#FFFFFF');rgb(color)
     return {'relief':relief,'depth':number(q.get('depth',.65),0,1),'surfaceBlend':number(q.get('surfaceBlend',.7),0,1),'frequency':number(q.get('frequency',1),.5,3),'rarity':rarity,'collection':collection,'maps':dict(maps),'mix':items,'glowColor':color,'tintGlow':bool(q.get('tintGlow',False)),'maskThreshold':number(q.get('maskThreshold',0),0,.99),'maskInvert':bool(q.get('maskInvert',False))}

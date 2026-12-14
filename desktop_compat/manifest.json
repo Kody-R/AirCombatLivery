@@ -1,12 +1,14 @@
 {
   "advanced.py": {
     "originalSHA256": "7eaa6295253e8d8207fe2872d1d7b964a05db8b98ef969c71f90f0b6b4c19fce",
-    "patchedSHA256": "cbdcf0b97ab5cec7062e0559cd15d208fee324a034afe728be50a3245ab17bdb",
+    "patchedSHA256": "35c44a554dcca8783daa5140a16382264002cdf67d98242b98b807bf73a1fabc",
     "previousSHA256": "5c4a859c685e89cf2a514af42f25ea1a07425c55d6919faba551d40e6e77ac82",
     "acceptedSHA256": [
       "f184c10a05421c744ec922bda154e48de5b4108ab1866b2027e9546d5e14519b",
       "5c4a859c685e89cf2a514af42f25ea1a07425c55d6919faba551d40e6e77ac82",
-      "c5955c374e48edb71e15bb4c69274504f1c14f2754e303c65f95a16b7cfa9086"
+      "c5955c374e48edb71e15bb4c69274504f1c14f2754e303c65f95a16b7cfa9086",
+      "cbdcf0b97ab5cec7062e0559cd15d208fee324a034afe728be50a3245ab17bdb",
+      "5ba0fa5a6d21b0e46969f6b84498b6ccf225ee2ae8c5339ed7691c1743163f5a"
     ]
   },
   "markings.py": {
@@ -31,13 +33,29 @@
   },
   "effects.py": {
     "originalSHA256": null,
-    "patchedSHA256": "88f94ce412a166eed94f84453858221eb364941ad8b717633aa7969da81d9e5f",
+    "patchedSHA256": "dab6d7a05eacac1030a8bcbd21a5736ba03215f79f0cf592b2426904f5fff352",
     "acceptedSHA256": [
-      "b728be53ed2ea5198ad6b59c231a52770593c2ab76dd5dbb20274593eb756439"
+      "b728be53ed2ea5198ad6b59c231a52770593c2ab76dd5dbb20274593eb756439",
+      "88f94ce412a166eed94f84453858221eb364941ad8b717633aa7969da81d9e5f",
+      "7ea84d823263a6167b3cd002931b7e251ddd58f1eaf4597d25a7a849f1e5cba4"
     ]
   },
   "workshop.py": {
     "originalSHA256": null,
-    "patchedSHA256": "2e23638f7ea5e5dde5fbfa38db8df0f07b6b3a9e0db7327b55fa7dce3ea6195a"
+    "patchedSHA256": "2aa4b271fbeef9b89f6eab881fcf27294192ad2d77c663b4556dff87e39a8836",
+    "acceptedSHA256": [
+      "2e23638f7ea5e5dde5fbfa38db8df0f07b6b3a9e0db7327b55fa7dce3ea6195a"
+    ]
+  },
+  "automotive.py": {
+    "originalSHA256": null,
+    "patchedSHA256": "67d5762869eae648ba45e3d36089172f81f9920741424eeb575c580124a33362",
+    "acceptedSHA256": [
+      "ed4e828b3b5ad22f18001cb00b918378f4b2f89b6c487a140006a6626b756843"
+    ]
+  },
+  "hybrid.py": {
+    "originalSHA256": null,
+    "patchedSHA256": "c08ba52549345d7c9eccbf2dd2d229a8f254259d8448e0d907cad5ad05283154"
   }
 }

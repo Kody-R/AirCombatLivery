@@ -13,3 +13,7 @@ v0.5.0 sample fleet (if separately delivered): the two F-22 derivatives are base
 v0.4.0 mobile sample card and contact sheet (separately provided): rendered from the same original F-22 model with a cosmetic blue-grey base-color change and material settings. Distributed under the original CC BY-NC-SA 4.0 license; not included in the source archive.
 
 v0.6.0 rendering comparison: `docs/rendering_samples/Rebel_v060_Rendering_Comparison.png` shows six CPU-rendered views of the same original F-22 model, with original procedural Mirror Gold, Mirror Silver and Neon Circuit coatings. It is distributed under CC BY-NC-SA 4.0. No aircraft GLB is included in the source archive.
+
+The v0.8.0 aircraft comparison in `docs/automotive_samples/Rebel_v080_Aircraft_Comparison.png` depicts the same CC BY-NC-SA 4.0 F-22 model with six original cosmetic automotive coatings. This derived image is distributed under CC BY-NC-SA 4.0. The original GLB is not bundled. The standalone procedural sample catalog/layouts are original generated software outputs.
+
+The v0.9.0 aircraft comparison in `docs/hybrid_samples/Rebel_v090_Aircraft_Comparison.png` depicts four original cosmetic hybrid coatings on the same F-22 model. The derived image remains CC BY-NC-SA 4.0. The original aircraft GLB is not included in this source archive.

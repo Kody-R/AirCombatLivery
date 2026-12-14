@@ -27,9 +27,9 @@
     "server.py"
   ],
   "mobile_entrypoint": "mobile_server.py",
-  "mobileFoundation": "0.6.0",
-  "mobileFoundationSHA256": "1cb98593d01f31de8ea183c5c7cda090c26f2d760b04557836b1efc4132f9b69",
-  "mobileRelease": "0.7.0",
+  "mobileFoundation": "0.7.0",
+  "mobileFoundationSHA256": "1821fe8560354043d626e12633019c8d632123b98575ea32144234e23ce52027",
+  "mobileRelease": "0.8.0",
   "mobileExtendedModules": [
     "livery/effects.py",
     "livery/advanced.py",
@@ -43,7 +43,8 @@
     "effects.py",
     "numeric.py",
     "showcase.py",
-    "workshop.py"
+    "workshop.py",
+    "automotive.py"
   ],
   "renderingUpgrade": [
     "app/src/main/assets/web/viewer.js",
@@ -62,5 +63,17 @@
     "mobile_graphics.py",
     "app/src/main/assets/web/mobile.js",
     "app/src/main/assets/web/viewer.js"
+  ],
+  "automotiveUpgrade": [
+    "livery/automotive.py",
+    "mobile_automotive.py",
+    "livery/effects.py",
+    "livery/advanced.py",
+    "livery/rendering.py",
+    "mobile_server.py",
+    "mobile_design.py",
+    "mobile_graphics.py",
+    "app/src/main/assets/web/viewer.js",
+    "app/src/main/assets/web/mobile.js"
   ]
 }

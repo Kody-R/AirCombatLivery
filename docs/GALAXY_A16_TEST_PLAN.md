@@ -108,3 +108,20 @@ Record actual peak process RSS and WebView memory, not just raw texture bytes. N
 - Save each rarity, filter a named collection, export JSON through Android SAF, delete/reimport it and check thumbnail/metadata. Import a collection with the same skin name and verify intended replacement. Open a collection-style card from Photography Studio and export its asset ZIP.
 - Run all five animation modes with speed .1/1/3, direction -90/0/90 and intensity 0/.5/1. Turn Android system power saver on/off and switch app battery/low-memory modes. Background and resume app; verify animation and bloom suspend and resume as appropriate. Watch frame pacing and memory. No target FPS guarantee.
 - Test the Android document picker and file share/save flow with `.rebel-skins.json`. Verify Android installation and project compatibility before uninstalling older version.
+
+## v0.8.0 automotive paint validation (physical device pending)
+
+- Back up a `.livery`, collector JSON and paint formula JSON before installing. Verify version 0.8.0 and offline startup. Start Balanced, 30 FPS, 75% render scale, low-memory enabled. Record Android/WebView versions, free RAM and storage, process RSS via `adb shell dumpsys meminfo com.rebel.livery.mobile` (if adb available), preview latency, bake time and any Android low-memory restart.
+- Open Automotive Paint Studio. Browse all ten families, search, choose favorites, save and reload a custom formula. Export with native document picker and reimport. Reopen the app and verify persisted formulas. Check paint sample preview cancellation during rapid slider changes.
+- Bake Racing Red, Candy Apple Red, Diamond White, Venom Shift, Disco Silver, Liquid Gold and Matte Graphite at 512/1024. Verify source checksum and excluded surfaces. Export base color, metallic, roughness and orange-peel normal maps. Compare on compatible external GLB renderer. Try 2048 only if device/profile budget permits; verify controlled refusal if over budget.
+- Test all twelve graphics on uniquely unwrapped model, confirm axes; expect overlapping UV rejection on original F-22. Validate material map differences between graphics and main paint. Cancel spatial bake and verify no committed source modification.
+- Disable low-memory for Showcase if RAM permits. Orbit chameleon and flake coatings under Automotive showroom and Classic garage. Inspect shift and sparkle, enable system power saver and confirm sparkle stops. Verify prior emissive animation, bloom, context recovery and existing controls. Measure frame responsiveness; do not infer real A16 performance from host tests.
+- Generate photography and car-show card, asset ZIP, and restore a saved automotive project. Verify native save/share, app lifecycle, network offline. Record expected vs actual results; this plan has not been executed on a physical A16.
+
+## v0.9.0 Hybrid Livery checks
+- Open Automotive Paint Studio, expand Hybrid Livery Workshop, load Metallic Woodland; confirm 128px and 384px samples update.
+- Change palette, custom HEX colors, pattern scale, coating and relief; save formula, restart and reload. Export/import formula package.
+- With Lite/Balanced, draft Candy Carbon and Neon Digital; verify original compare and no committed changes. Add layer, export GLB and inspect its base, MR, normal and emissive maps.
+- Test cancel during accent and relief generation; ensure prior final export remains. Confirm hybrid >1024px rejects with actionable error.
+- Verify protected components, undo/redo, existing non-hybrid projects and native transfers. Inspect GPU sparkle and pigment shift with power saving enabled/disabled.
+- Record actual peak memory, bake time, frame pacing and thermal behavior on device; host benchmarks are not phone measurements.
